@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYScrollView android:tag="layout/im_empty_tips_component_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/div1" android:tag="binding_1" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_icon" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textColor="@color/message_input_text" android:id="@id/tv_tips1" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/iv_icon" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/common_color_9" android:gravity="center" android:id="@id/tv_tips2" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginRight="30.0dp" android:layout_below="@id/tv_tips1" android:layout_centerHorizontal="true" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tv_func" android:tag="binding_5" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_marginBottom="15.0dp" android:layout_below="@id/tv_tips2" android:layout_centerHorizontal="true" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYScrollView>

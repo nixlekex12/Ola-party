@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center_vertical" android:id="@id/contentTv" android:background="@drawable/bg_voter_entrance" android:layout_width="wrap_content" android:layout_height="18.0dp" android:text="@string/tips_voter_entrance_content" android:paddingStart="26.0dp" android:paddingEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/icImg" android:background="@drawable/ic_voter_entrance" android:layout_width="20.0dp" android:layout_height="20.0dp" app:layout_constraintBottom_toBottomOf="@id/contentTv" app:layout_constraintStart_toStartOf="@id/contentTv" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/icMore" android:background="@drawable/ic_voter_entrance_more" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginEnd="5.0dp" app:layout_constraintBottom_toBottomOf="@id/contentTv" app:layout_constraintEnd_toEndOf="@id/contentTv" app:layout_constraintTop_toTopOf="@id/contentTv" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

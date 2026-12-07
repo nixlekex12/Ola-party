@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center" android:id="@id/rl_track_channel" android:background="@drawable/bg_follow_channel_user" android:layout_width="90.0dp" android:layout_height="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.game.base.widget.GameDownloadingView android:id="@id/downloadingView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.yy.weight.image.RoundImageView android:id="@id/iv_icon" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_centerVertical="true" app:borderRadius="3.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/iv_icon" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

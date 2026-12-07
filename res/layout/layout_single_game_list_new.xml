@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.game.gamemodule.simplegame.single.list.widget.CustomViewPager android:id="@id/vp_single_game" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    <com.yy.game.gamemodule.simplegame.single.list.widget.SingleGameItemAnimView android:layout_gravity="center_horizontal" android:id="@id/single_game_item_anim" android:layout_width="228.0dp" android:layout_height="166.0dp" android:layout_marginTop="73.0dp" />
+    <com.yy.appbase.widget.barrage.BarrageShowView android:id="@id/single_game_barrage_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="52.0dp" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/indicator_container" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginBottom="16.0dp" android:rotationY="@integer/locale_rotate_icon" />
+</merge>

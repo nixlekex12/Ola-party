@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout style="@style/DialogStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout style="@style/DialogStyle">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_marginBottom="18.0dp" style="@style/DialogContentLayoutStyle">
+            <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/message" android:text="@string/tips_invite_take_seat" style="@style/DialogTitleMsgText" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/mask_check_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp">
+                <CheckBox android:layout_gravity="center_vertical" android:id="@id/checkbox" android:background="@drawable/invite_checkbox_bg" android:layout_width="@dimen/dist_14dp" android:layout_height="@dimen/dist_14dp" android:button="@null" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_mask_entry" android:lines="1" android:singleLine="true" android:layout_marginStart="6.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="19.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/btn_ok" android:paddingLeft="15.0dp" android:paddingRight="10.0dp" android:layout_alignParentRight="true" android:contentDescription="dialog_ok_btn" android:layout_alignParentEnd="true" style="@style/Dialog_Right_Button_Style" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/btn_cancel" android:layout_toLeftOf="@id/btn_ok" android:contentDescription="dialog_no_btn" android:layout_toStartOf="@id/btn_ok" style="@style/Dialog_Left_Button_Style" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

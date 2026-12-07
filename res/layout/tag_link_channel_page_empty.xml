@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ff999999" android:layout_gravity="center" android:id="@id/emptyTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="48.0dp" android:text="@string/short_tips_link_channel_empty" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/emptyCreateBtn" android:background="@drawable/btn_green_round" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:minWidth="128.0dp" android:text="@string/tip_channel_create_channel_group" android:textAllCaps="true" android:drawableStart="@drawable/bbs_icon_create_channel" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

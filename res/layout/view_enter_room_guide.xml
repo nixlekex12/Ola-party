@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_interaction_guide" android:scaleType="centerCrop" />
+    <com.yy.weight.viewpager.YYViewPager android:id="@id/verg_pager" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="400.0dp" android:layout_centerInParent="true" />
+    <com.yy.hiyo.channel.plugins.party3d.threedguide.EnterRoomGuideIndicator android:id="@id/verg_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_20dp" android:layout_alignBottom="@id/verg_pager" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/verg_close" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:layout_marginTop="27.0dp" android:src="@drawable/icon_3d_interaction_guide" android:layout_below="@id/verg_pager" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

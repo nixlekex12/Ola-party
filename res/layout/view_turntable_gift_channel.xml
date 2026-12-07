@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/rv_turntable_gift" android:layout_width="43.0dp" android:layout_height="43.0dp" android:src="@drawable/turntable_default" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/rv_turntable_x" android:background="@drawable/turnable_x" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-20.0dp" android:layout_marginTop="25.0dp" android:layout_toRightOf="@id/rv_turntable_gift" android:layout_marginStart="-20.0dp" android:layout_toEndOf="@id/rv_turntable_gift" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_turntable_gift_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" android:layout_toRightOf="@id/rv_turntable_x" android:layout_toEndOf="@id/rv_turntable_x" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

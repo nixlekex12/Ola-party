@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYScrollView android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingBottom="100.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.yy.base.memoryrecycle.views.YYImageView android:background="@drawable/bg_discover_nearby_empty_auth" android:layout_width="280.0dp" android:layout_height="280.0dp" android:layout_marginTop="40.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+                <com.yy.weight.image.RoundImageView android:id="@id/lsne_logo" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="145.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" app:borderRadius="20.0dp" app:type="round" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#333333" android:gravity="center" android:id="@id/lsne_text" android:layout_width="240.0dp" android:layout_height="wrap_content" android:layout_marginTop="135.0dp" android:layout_below="@id/lsne_logo" android:layout_centerHorizontal="true" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:gravity="center" android:id="@id/lsne_text2" android:layout_width="280.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/lsne_text" android:layout_centerHorizontal="true" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/lsne_open" android:background="@drawable/bg_discover_nearby_action" android:layout_width="wrap_content" android:layout_height="36.0dp" android:layout_marginTop="26.0dp" android:layout_below="@id/lsne_text2" android:layout_centerHorizontal="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+            </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

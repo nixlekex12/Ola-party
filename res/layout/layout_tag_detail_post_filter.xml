@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_999999" android:id="@id/filterTitleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_tag_detail_post_filter" android:layout_marginStart="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_999999" android:id="@id/filterInfoTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_tag_detail_post_filter_all" android:drawablePadding="4.0dp" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/filterTitleTv" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/filterIconIv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_bbs_post_filter" android:layout_marginEnd="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/tabDivider" android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" />
+</merge>

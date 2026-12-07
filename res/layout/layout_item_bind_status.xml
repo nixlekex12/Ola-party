@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/icon_status" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_40dp" android:layout_marginStart="@dimen/dist_10dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_999999" android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/black" android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_3dp" />
+        <FrameLayout android:id="@id/reject_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <com.yy.weight.image.RoundImageView android:id="@id/reject_img" android:layout_width="90.0dp" android:layout_height="90.0dp" app:borderRadius="5.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/reject_sample" android:background="#99000000" android:layout_width="90.0dp" android:layout_height="90.0dp" android:text="@string/login_change_bind_view_order_demo" app:radius="5.0dp" />
+        </FrameLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

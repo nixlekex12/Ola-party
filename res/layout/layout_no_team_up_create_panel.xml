@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/bgTeamUpCard" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_channel_make_team_up_card" app:borderRadius="@dimen/dist_8dp" app:cornerBottomLeft="true" app:cornerBottomRight="true" app:cornerTopLeft="true" app:cornerTopRight="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_16dp" android:text="@string/tips_create_team_up_room_channel" android:layout_marginStart="@dimen/dist_11dp" app:layout_constraintStart_toStartOf="@id/bgTeamUpCard" app:layout_constraintTop_toTopOf="@id/bgTeamUpCard" />
+    <com.yy.hiyo.channel.plugins.general.teamup.ui.CreateTeamUpCardBtnView android:id="@id/emptyCreateBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_13dp" android:layout_marginStart="@dimen/dist_11dp" app:layout_constraintBottom_toBottomOf="@id/bgTeamUpCard" app:layout_constraintStart_toStartOf="@id/bgTeamUpCard" />
+</merge>

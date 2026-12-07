@@ -1,0 +1,201 @@
+.class public final Lcom/yy/hiyo/search/NSearchService$h;
+.super Lcom/yy/hiyo/proto/callback/d;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/search/NSearchService;->l(Ljava/lang/String;Lcom/yy/hiyo/proto/callback/k;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/yy/hiyo/proto/callback/d<",
+        "Lnet/ihago/bbs/srv/mgr/SearchTagRes;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Lcom/yy/hiyo/proto/callback/k;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/yy/hiyo/proto/callback/k<",
+            "Lnet/ihago/bbs/srv/mgr/SearchTagRes;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field final synthetic f:Lcom/yy/hiyo/search/NSearchService;
+
+
+# direct methods
+.method constructor <init>(Lcom/yy/hiyo/proto/callback/k;Lcom/yy/hiyo/search/NSearchService;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yy/hiyo/proto/callback/k<",
+            "Lnet/ihago/bbs/srv/mgr/SearchTagRes;",
+            ">;",
+            "Lcom/yy/hiyo/search/NSearchService;",
+            ")V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/yy/hiyo/search/NSearchService$h;->d:Lcom/yy/hiyo/proto/callback/k;
+
+    iput-object p2, p0, Lcom/yy/hiyo/search/NSearchService$h;->f:Lcom/yy/hiyo/search/NSearchService;
+
+    invoke-direct {p0}, Lcom/yy/hiyo/proto/callback/d;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic m(Lcom/yy/hiyo/search/NSearchService;Lnet/ihago/bbs/srv/mgr/SearchTagRes;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/yy/hiyo/search/NSearchService$h;->o(Lcom/yy/hiyo/search/NSearchService;Lnet/ihago/bbs/srv/mgr/SearchTagRes;)V
+
+    return-void
+.end method
+
+.method private static final o(Lcom/yy/hiyo/search/NSearchService;Lnet/ihago/bbs/srv/mgr/SearchTagRes;)V
+    .locals 1
+
+    const-string v0, "this$0"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "$message"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p0}, Lcom/yy/hiyo/search/NSearchService;->c(Lcom/yy/hiyo/search/NSearchService;)Lcom/yy/hiyo/search/base/data/NSearchModuleData;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/search/base/data/NSearchModuleData;->getNTopicResultList()Lcom/yy/base/event/kvo/list/a;
+
+    move-result-object p0
+
+    iget-object p1, p1, Lnet/ihago/bbs/srv/mgr/SearchTagRes;->list:Ljava/util/List;
+
+    invoke-virtual {p0, p1}, Lcom/yy/base/event/kvo/list/a;->d(Ljava/util/Collection;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public f(ZLjava/lang/String;I)Z
+    .locals 0
+    .param p2    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    iget-object p1, p0, Lcom/yy/hiyo/search/NSearchService$h;->d:Lcom/yy/hiyo/proto/callback/k;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1, p2, p3}, Lcom/yy/hiyo/proto/callback/k;->u(Ljava/lang/String;I)V
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public g(Z)Z
+    .locals 2
+
+    iget-object p1, p0, Lcom/yy/hiyo/search/NSearchService$h;->d:Lcom/yy/hiyo/proto/callback/k;
+
+    if-eqz p1, :cond_0
+
+    const v0, 0x7f111cce
+
+    invoke-static {v0}, Lcom/yy/base/utils/x0;->k(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/16 v1, 0x63
+
+    invoke-virtual {p1, v0, v1}, Lcom/yy/hiyo/proto/callback/k;->u(Ljava/lang/String;I)V
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public bridge synthetic l(Ljava/lang/Object;JLjava/lang/String;)V
+    .locals 0
+
+    check-cast p1, Lnet/ihago/bbs/srv/mgr/SearchTagRes;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/yy/hiyo/search/NSearchService$h;->n(Lnet/ihago/bbs/srv/mgr/SearchTagRes;JLjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public n(Lnet/ihago/bbs/srv/mgr/SearchTagRes;JLjava/lang/String;)V
+    .locals 3
+    .param p1    # Lnet/ihago/bbs/srv/mgr/SearchTagRes;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    const-string v0, "message"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p2, p3}, Lcom/yy/hiyo/proto/r;->u(J)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    iget-object v1, p0, Lcom/yy/hiyo/search/NSearchService$h;->f:Lcom/yy/hiyo/search/NSearchService;
+
+    new-instance v2, Lcom/yy/hiyo/search/j;
+
+    invoke-direct {v2, v1, p1}, Lcom/yy/hiyo/search/j;-><init>(Lcom/yy/hiyo/search/NSearchService;Lnet/ihago/bbs/srv/mgr/SearchTagRes;)V
+
+    invoke-static {v0, v2}, Lcom/yy/base/thread/c;->b(ILjava/lang/Runnable;)Z
+
+    iget-object v0, p0, Lcom/yy/hiyo/search/NSearchService$h;->d:Lcom/yy/hiyo/proto/callback/k;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/yy/hiyo/proto/callback/k;->w(Lcom/squareup/wire/AndroidMessage;JLjava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p1, p0, Lcom/yy/hiyo/search/NSearchService$h;->d:Lcom/yy/hiyo/proto/callback/k;
+
+    if-eqz p1, :cond_1
+
+    long-to-int p3, p2
+
+    invoke-virtual {p1, p4, p3}, Lcom/yy/hiyo/proto/callback/k;->u(Ljava/lang/String;I)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method

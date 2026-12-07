@@ -1,0 +1,7 @@
+.class public Lcom/tencent/tcr/sdk/hide/h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static a:Landroid/content/Context;

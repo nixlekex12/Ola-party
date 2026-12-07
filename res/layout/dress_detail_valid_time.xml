@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dist_40dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:id="@id/product_price_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/product_price_icon" android:layout_width="@dimen/dist_18dp" android:layout_height="@dimen/dist_18dp" android:src="@drawable/icon_currency_crystal" android:layout_marginEnd="@dimen/dist_3dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="24.0sp" android:textColor="@color/black" android:id="@id/product_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/dist_15dp" />
+</merge>

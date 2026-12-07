@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/icon_card_bg" android:layout_width="match_parent" android:layout_height="96.0dp" android:layout_marginBottom="10.0dp" app:borderRadius="6.0dp" app:cornerBottomLeft="true" app:cornerBottomRight="true" app:cornerTopLeft="true" app:cornerTopRight="true" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/game_download_view_holder" android:layout_width="match_parent" android:layout_height="96.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="match_parent" android:layout_height="40.0dp" android:src="@drawable/shape_game_with_user_shadow" android:layout_alignBottom="@id/icon_card_bg" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp" android:maxLines="1" android:layout_alignBottom="@id/icon_card_bg" android:layout_marginStart="10.0dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="horizontal" android:id="@id/icon_layout" android:layout_width="wrap_content" android:layout_height="22.0dp" android:layout_below="@id/icon_card_bg">
+        <com.yy.weight.image.CircleImageView android:id="@id/mIvUserIcon2" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginStart="37.0dp" app:border_color="#ffffffff" app:border_width="2.0dp" />
+        <com.yy.weight.image.CircleImageView android:id="@id/mIvUserIcon1" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginStart="19.0dp" app:border_color="#ffffffff" app:border_width="2.0dp" />
+        <com.yy.weight.image.CircleImageView android:id="@id/mIvUserIcon0" android:layout_width="22.0dp" android:layout_height="22.0dp" app:border_color="#ffffffff" app:border_width="2.0dp" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#4d000000" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/mTvPlayCount" android:layout_width="wrap_content" android:layout_height="22.0dp" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/icon_card_bg" android:layout_marginStart="8.5dp" android:layout_toEndOf="@id/icon_layout" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:background="@color/common_window_grey_bg" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" app:from_source="layout_history_record_page" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#b3b8c6" android:gravity="center_vertical" android:id="@id/deleteBtn" android:background="@drawable/room_record_clear_btn_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="@string/room_record_page_clear_btn" android:drawablePadding="@dimen/dist_5dp" android:drawableStart="@drawable/icon_room_record_clear" android:paddingStart="24.0dp" android:paddingEnd="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</merge>

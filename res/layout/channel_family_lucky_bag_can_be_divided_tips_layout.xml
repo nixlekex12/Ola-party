@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_lucky_bag_can_be_divided_up_arrow" android:layout_marginStart="31.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffffff" android:background="@drawable/shape_family_lucky_bag_can_be_divided_tips_bg" android:padding="8.0dp" android:layout_width="148.0dp" android:layout_height="wrap_content" android:text="Give the members a pat on the back" android:layout_marginEnd="10.0dp" />
+</merge>

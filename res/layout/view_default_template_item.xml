@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/shape_select_template_item" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_icon" android:layout_width="45.0dp" android:layout_height="45.0dp" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginBottom="@dimen/dist_10dp" android:scaleType="centerCrop" android:layout_marginStart="@dimen/dist_10dp" app:border_color="@color/white" app:border_width="@dimen/dist_2dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_18sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/tv_description" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dist_11dp" android:layout_marginEnd="@dimen/dist_11dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/dist_15dp" android:layout_height="@dimen/dist_15dp" android:src="@drawable/icon_right_arrow_white" android:scaleType="centerCrop" android:layout_marginEnd="@dimen/dist_10dp" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/bg" android:background="@color/color_black_50" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/countDownIcon" android:layout_width="58.0dp" android:layout_height="75.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iconInnerPk" android:background="@drawable/icon_inner_pk_start" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.56" />
+</merge>

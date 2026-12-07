@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/top_bg" android:background="@color/color_black_50" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:alpha="0.0" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/ll_content" android:background="@color/white" android:layout_width="match_parent" android:layout_height="355.0dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/st_tab" android:layout_width="0.0dp" android:layout_height="53.0dp" android:layout_weight="1.0" app:tl_indicator_color="@color/color_ffc102" app:tl_indicator_height="3.0dp" app:tl_indicator_width="30.0dp" app:tl_indicator_width_equal_title="true" app:tl_textBold="BOTH" app:tl_textSelectColor="@color/color_ffc102" app:tl_textUnselectColor="#999999" app:tl_textsize="15.0sp" />
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/search_iv" android:visibility="gone" android:layout_width="@dimen/dist_28dp" android:layout_height="@dimen/dist_28dp" android:src="@drawable/icon_room_online_search" android:scaleType="centerCrop" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.weight.viewpager.YYViewPager android:id="@id/vp_view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

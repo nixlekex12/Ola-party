@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/stb_title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" app:layout_constraintTop_toTopOf="parent" app:titleSize="@dimen/size_20sp" />
+    <com.yy.base.memoryrecycle.views.YYScrollView android:background="@color/common_window_grey_bg" android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/stb_title_bar">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_match_gender" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/stb_title_bar" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/summary_matching_gender" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/color_999999" android:gravity="center" android:id="@id/tv_match_gender" android:text="@string/sex_all" android:includeFontPadding="false" android:layout_marginEnd="?listSpaceLineGap" style="?listTextSubHeadOneLine" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_solo_show_setting" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:visibility="gone" android:layout_height="58.0dp" android:layout_below="@id/stb_title_bar" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/tips_solo_show_setting_description" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYView android:id="@id/solo_show_setting_red_point" android:background="@drawable/shape_update_profile_red_point" android:layout_width="13.0dp" android:layout_height="13.0dp" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_set_language" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:visibility="gone" android:layout_height="58.0dp" android:layout_below="@id/stb_title_bar" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/short_tips_setting_page_language" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/color_999999" android:gravity="center" android:id="@id/current_language" android:includeFontPadding="false" android:layout_marginEnd="?listSpaceLineGap" style="?listTextSubHeadOneLine" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_notification" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/ll_match_gender" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/message_notification" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_black_list" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/ll_follows_us" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/black_list" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_privacy" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/ll_download_under_wifi" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_setting_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy" style="@style/style_setting_item_text" />
+                    <com.yy.base.memoryrecycle.views.YYView android:id="@id/setting_privacy_red_point" android:background="@drawable/shape_update_profile_red_point" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginTop="5.0dp" android:layout_toRightOf="@id/tv_setting_privacy" android:layout_toEndOf="@id/tv_setting_privacy" />
+                </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.weight.YYPlaceHolderView android:id="@id/security_row" style="@style/style_setting_item" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_follows_us" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/ll_privacy" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <com.yy.base.memoryrecycle.views.YYTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_follows_us_on_sns" style="@style/style_setting_item_text" />
+                    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:layout_alignParentRight="true" android:layout_marginEnd="6.0dp" android:layout_alignParentEnd="true">
+                        <com.yy.base.imageloader.view.RecycleImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@drawable/ico_share_facebook" />
+                        <com.yy.base.imageloader.view.RecycleImageView android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginLeft="5.0dp" android:src="@drawable/ico_share_ins" android:layout_marginStart="5.0dp" />
+                    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+                </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_pwd_manage" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_pwd_manage" android:text="@string/setting_phone_password_item_title" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYView android:layout_width="0.0dp" android:layout_height="10.0dp" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_game_prefer_setting" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:visibility="gone" android:layout_height="58.0dp" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/entrance_game_prefer_setting" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYView android:id="@id/game_prefer_setting_red_point" android:background="@drawable/shape_update_profile_red_point" android:layout_width="13.0dp" android:layout_height="13.0dp" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_game_source" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:visibility="gone" android:layout_height="58.0dp" android:layout_below="@id/ll_black_list" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/title_source_manager_setting" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_clear_cache" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/ll_black_list" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/clear_cache" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/color_999999" android:gravity="center" android:id="@id/tv_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_marginStart="?listSpaceLineGap" android:layout_marginEnd="?listSpaceLineGap" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/llCodeRate" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:visibility="gone" android:layout_height="58.0dp" android:layout_below="@id/ll_clear_cache" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/radio_audience_live_mode" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_about" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_below="@id/ll_clear_cache" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:text="@string/about" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_switch_account" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:layout_marginTop="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tvSwitchAccount" android:text="@string/setting_switch_account_item_title" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_logout" android:background="@drawable/setting_item_selector" android:paddingRight="@dimen/dist_15dp" android:layout_height="58.0dp" android:paddingEnd="@dimen/dist_15dp" style="@style/style_setting_item">
+                <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_logout" android:text="@string/sign_out" style="@style/style_setting_item_text" />
+                <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

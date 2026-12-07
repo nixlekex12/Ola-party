@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="#999999" android:gravity="start|center" android:id="@id/titleCount" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_below="@id/container" android:paddingStart="18.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/titleCount">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/listView" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_fans_follow_page" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

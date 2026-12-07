@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="#f9f9f9" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Spinner android:textSize="12.0sp" android:ellipsize="end" android:id="@id/spinner" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="8.0dp" android:maxLines="1" />
+            <com.yy.base.memoryrecycle.views.YYEditText android:id="@id/save_name" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="音效保存的文件名" />
+            <com.yy.base.memoryrecycle.views.YYButton android:id="@id/save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="音效保存" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="22.0sp" android:textColor="#000000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="编码码率" />
+            <RadioGroup android:orientation="horizontal" android:id="@id/rg_codingrate" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RadioButton android:textColor="#333333" android:id="@id/rb_40kbps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="40kbps" />
+                <RadioButton android:textColor="#333333" android:id="@id/rb_24kbps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="24kbps" />
+            </RadioGroup>
+            <com.yy.hiyo.ktvtool.yinxiao.EffectEditView android:orientation="vertical" android:id="@id/preset_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+            <com.yy.hiyo.ktvtool.yinxiao.EffectEditView android:orientation="vertical" android:id="@id/reverb_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+            <com.yy.hiyo.ktvtool.yinxiao.EffectEditView android:orientation="vertical" android:id="@id/compressor_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="match_parent" android:layout_height="176.0dp" android:src="@drawable/redpacket_head_bg" android:scaleType="fitXY" android:adjustViewBounds="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/img_redpackage" android:layout_width="101.0dp" android:layout_height="96.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/redpacket_hold" android:scaleType="centerInside" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0dp" android:textColor="@color/color_bc511e" android:gravity="center" android:id="@id/tv_content" android:layout_width="270.0dp" android:layout_height="36.0dp" android:layout_marginTop="10.0dp" android:maxLines="2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_redpackage" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

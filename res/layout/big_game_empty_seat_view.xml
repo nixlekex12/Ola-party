@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bg_game_circle" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/big_empty_seat" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:layout_width="@dimen/dist_13dp" android:layout_height="@dimen/dist_13dp" android:src="@drawable/icon_join_game" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

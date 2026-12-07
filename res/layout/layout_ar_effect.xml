@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="@color/white" android:id="@id/tvSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tip_switch" android:drawableTop="@drawable/icon_switch" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="@color/white" android:id="@id/tvBeauty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:text="@string/beautify" android:drawableTop="@drawable/icon_beauty" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="@color/white" android:id="@id/tvFilter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:text="@string/filter" android:drawableTop="@drawable/icon_filter" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="@color/white" android:id="@id/tvMask" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:text="@string/mask" android:drawableTop="@drawable/icon_mask" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

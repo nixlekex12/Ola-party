@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseBasicUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/content_layout" android:background="@drawable/bg_c_basic_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginStart="@dimen/basic_pc_msg_margin_start">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/basic_pc_puretext_size" android:textColor="@color/basic_pc_puretext_color" android:id="@id/tv_c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/basic_pc_msg_content_max_width" android:lineSpacingExtra="2.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/divide_line" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:id="@id/layout_reply_count" android:background="@drawable/bg_basic_pb_reply_count" android:paddingTop="4.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_c_text" app:layout_constraintWidth_max="@dimen/basic_pc_msg_content_max_width" app:layout_constraintWidth_min="80.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:id="@id/tv_reply_count" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_go_to_more" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    <com.yy.hiyo.component.publicscreen.widge.GroupMsgStatusView android:id="@id/channel_msg_item_status_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/content_layout" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

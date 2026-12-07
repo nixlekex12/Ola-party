@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="92.0dp" android:layout_height="92.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/iv_cover" android:layout_width="92.0dp" android:layout_height="92.0dp" android:scaleType="centerCrop" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_name" android:background="@color/transparent" android:layout_width="80.0dp" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+</merge>

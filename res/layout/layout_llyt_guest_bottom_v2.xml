@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/llyt_guest_bottom" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="70.0dp" android:layout_alignParentBottom="true" android:paddingStart="15.0dp" android:paddingEnd="@dimen/dist_15dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="42.0dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/ll_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.hiyo.relation.base.follow.view.FollowView android:id="@id/follow_view_new" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="5.0dp" app:follow_bg="@drawable/shape_bg_profile_follow_base" app:follow_bold="true" app:follow_each_bg="@drawable/profile_selector_bg_chat_new" app:follow_each_text_color="@color/black" app:follow_img="@drawable/icon_profile_add_friend" app:follow_img_size="24.0dp" app:follow_text="has_follow_text" app:follow_text_color="@color/black" app:follow_text_size="16.0sp" app:following_bg="@drawable/profile_selector_bg_chat_new" app:following_text_color="@color/black" />
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_chat_new" android:background="@drawable/profile_selector_bg_chat_new" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="5.0dp">
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_chat" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_chat2" android:scaleType="centerCrop" />
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_chat_new" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_chat" android:includeFontPadding="false" android:layout_marginStart="6.0dp" />
+                </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/ll_old" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_chat" android:background="@drawable/profile_selector_bg_chat" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="3.0">
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" android:src="@drawable/profile_icon_hi" />
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_chat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:text="@string/profile_chat_capital" />
+                </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.hiyo.relation.base.follow.view.FollowView android:id="@id/follow_view" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_weight="3.0" android:layout_marginStart="10.0dp" app:follow_bg="@drawable/select_ffc102_bg_v2" app:follow_each_bg="@drawable/select_99d3d3d3_bg_v2" app:follow_text="has_follow_text" app:follow_text_size="16.0sp" app:following_bg="@drawable/select_99d3d3d3_bg_v2" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:orientation="vertical" android:layout_width="60.0dp" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="40.0dp" android:textColor="@color/indexbar_letter_color" android:gravity="center" android:id="@id/dialog_letter_hint_textview" android:background="@drawable/shape_dialog_letter_hint_background" android:layout_width="60.0dp" android:layout_height="60.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/iv_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.hiyo.channel.plugins.micup.panel.widget.MicUpCircleProgressBar android:layout_gravity="center" android:id="@id/iv_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/view_svga" android:layout_width="84.0dp" android:layout_height="84.0dp" app:loopCount="1" />
+</merge>

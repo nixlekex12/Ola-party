@@ -1,0 +1,585 @@
+.class public final Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;
+.super Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverWithFollowHolder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverWithFollowHolder<",
+        "Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final B:Landroid/view/ViewGroup;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final C:I
+
+.field private final D:Lcom/yy/weight/image/RoundImageView;
+
+.field private final E:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+.field private final F:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/ViewGroup;I)V
+    .locals 12
+    .param p1    # Landroid/view/ViewGroup;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "parent"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x4
+
+    const/4 v6, 0x0
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move v3, p2
+
+    invoke-direct/range {v1 .. v6}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverWithFollowHolder;-><init>(Landroid/view/ViewGroup;IZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    iput-object p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->B:Landroid/view/ViewGroup;
+
+    iput p2, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->C:I
+
+    iget-object p1, p0, Landroidx/recyclerview/widget/RecyclerView$a0;->itemView:Landroid/view/View;
+
+    const p2, 0x7f090285
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    move-object v0, p1
+
+    check-cast v0, Lcom/yy/weight/image/RoundImageView;
+
+    iput-object v0, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->D:Lcom/yy/weight/image/RoundImageView;
+
+    iget-object p1, p0, Landroidx/recyclerview/widget/RecyclerView$a0;->itemView:Landroid/view/View;
+
+    const p2, 0x7f0904bd
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    iput-object p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->E:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    iget-object p1, p0, Landroidx/recyclerview/widget/RecyclerView$a0;->itemView:Landroid/view/View;
+
+    const p2, 0x7f0904da
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    iput-object p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->F:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    new-instance v3, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2$1;
+
+    invoke-direct {v3, p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2$1;-><init>(Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;)V
+
+    const-wide/16 v1, 0x0
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x0
+
+    invoke-static/range {v0 .. v5}, Lcom/yy/weight/extensions/k;->k(Landroid/view/View;JLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->K()Lcom/yy/weight/image/RoundImageView;
+
+    move-result-object v6
+
+    new-instance v9, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2$2;
+
+    invoke-direct {v9, p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2$2;-><init>(Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;)V
+
+    const-wide/16 v7, 0x0
+
+    const/4 v10, 0x1
+
+    const/4 v11, 0x0
+
+    invoke-static/range {v6 .. v11}, Lcom/yy/weight/extensions/k;->k(Landroid/view/View;JLkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+
+    const-string p2, "channelUsers"
+
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object p2, Lcom/yy/base/utils/FontUtils$FontType;->HagoNumber:Lcom/yy/base/utils/FontUtils$FontType;
+
+    invoke-static {p1, p2}, Lcom/yy/weight/extensions/k;->D(Landroid/widget/TextView;Lcom/yy/base/utils/FontUtils$FontType;)V
+
+    return-void
+.end method
+
+.method public static final synthetic W(Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;Z)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->Y(Z)V
+
+    return-void
+.end method
+
+.method private final Y(Z)V
+    .locals 9
+
+    iget p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->C:I
+
+    const/4 v0, 0x2
+
+    const/4 v1, 0x6
+
+    if-ne p1, v0, :cond_0
+
+    const/16 v2, 0x8b
+
+    goto :goto_0
+
+    :cond_0
+    if-ne p1, v1, :cond_1
+
+    const/16 v2, 0xca
+
+    goto :goto_0
+
+    :cond_1
+    const/16 v2, 0x77
+
+    :goto_0
+    const-string v3, "1"
+
+    if-ne p1, v0, :cond_2
+
+    new-instance p1, Lcom/yy/hiyo/channel/base/EntryInfo;
+
+    sget-object v0, Lcom/yy/hiyo/channel/base/FirstEntType;->IM:Lcom/yy/hiyo/channel/base/FirstEntType;
+
+    const-string v4, "3"
+
+    invoke-direct {p1, v0, v4, v3}, Lcom/yy/hiyo/channel/base/EntryInfo;-><init>(Lcom/yy/hiyo/channel/base/FirstEntType;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_2
+    const-string v0, "7"
+
+    if-ne p1, v1, :cond_3
+
+    new-instance p1, Lcom/yy/hiyo/channel/base/EntryInfo;
+
+    sget-object v3, Lcom/yy/hiyo/channel/base/FirstEntType;->DISCOVER_TAB:Lcom/yy/hiyo/channel/base/FirstEntType;
+
+    const-string v4, "2"
+
+    invoke-direct {p1, v3, v0, v4}, Lcom/yy/hiyo/channel/base/EntryInfo;-><init>(Lcom/yy/hiyo/channel/base/FirstEntType;Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_3
+    new-instance p1, Lcom/yy/hiyo/channel/base/EntryInfo;
+
+    sget-object v4, Lcom/yy/hiyo/channel/base/FirstEntType;->DISCOVER_TAB:Lcom/yy/hiyo/channel/base/FirstEntType;
+
+    invoke-direct {p1, v4, v0, v3}, Lcom/yy/hiyo/channel/base/EntryInfo;-><init>(Lcom/yy/hiyo/channel/base/FirstEntType;Ljava/lang/String;Ljava/lang/String;)V
+
+    :goto_1
+    invoke-virtual {p0}, Lcom/yy/appbase/ui/adapter/BaseItemBinder$ViewHolder;->getData()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+
+    invoke-virtual {v0}, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;->j()Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;->baseInfo:Lcom/yy/hiyo/channel/base/bean/ChannelInfo;
+
+    invoke-virtual {v0}, Lcom/yy/hiyo/channel/base/bean/ChannelInfo;->getChannelId()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/yy/hiyo/channel/base/EnterParam;->of(Ljava/lang/String;)Lcom/yy/hiyo/channel/base/EnterParam$b;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Lcom/yy/hiyo/channel/base/EnterParam$b;->Z(I)Lcom/yy/hiyo/channel/base/EnterParam$b;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lcom/yy/hiyo/channel/base/EnterParam$b;->a0(Lcom/yy/hiyo/channel/base/EntryInfo;)Lcom/yy/hiyo/channel/base/EnterParam$b;
+
+    move-result-object p1
+
+    const-string v0, "73"
+
+    invoke-virtual {p1, v0}, Lcom/yy/hiyo/channel/base/EnterParam$b;->h0(Ljava/lang/String;)Lcom/yy/hiyo/channel/base/EnterParam$b;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Lcom/yy/hiyo/channel/base/EnterParam$b;->e0(Z)Lcom/yy/hiyo/channel/base/EnterParam$b;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/channel/base/EnterParam$b;->V()Lcom/yy/hiyo/channel/base/EnterParam;
+
+    move-result-object p1
+
+    const-string v0, "of(data.channel.baseInfo\u2026\n                .build()"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {}, Lcom/yy/appbase/service/ServiceManagerProxy;->d()Lcom/yy/appbase/service/c0;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;)V
+
+    const-class v2, Lcom/yy/hiyo/channel/base/t;
+
+    invoke-interface {v0, v2}, Lcom/hgrouter/service/a;->U(Ljava/lang/Class;)Lcom/hgrouter/service/b;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/yy/hiyo/channel/base/t;
+
+    invoke-interface {v0, p1}, Lcom/yy/hiyo/channel/base/t;->zd(Lcom/yy/hiyo/channel/base/EnterParam;)V
+
+    iget p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->C:I
+
+    if-ne p1, v1, :cond_4
+
+    const/16 p1, 0x1d
+
+    const/16 v1, 0x1d
+
+    goto :goto_2
+
+    :cond_4
+    const/16 p1, 0x17
+
+    const/16 v1, 0x17
+
+    :goto_2
+    sget-object v0, Lcom/yy/hiyo/bbs/bussiness/discovery/hiido/b;->a:Lcom/yy/hiyo/bbs/bussiness/discovery/hiido/b;
+
+    invoke-virtual {p0}, Lcom/yy/appbase/ui/adapter/BaseItemBinder$ViewHolder;->getData()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/base/bean/c;->g()J
+
+    move-result-wide v2
+
+    invoke-virtual {p0}, Lcom/yy/appbase/ui/adapter/BaseItemBinder$ViewHolder;->getData()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/base/bean/c;->h()Lcom/yy/appbase/kvo/UserInfoKS;
+
+    move-result-object p1
+
+    iget-wide v4, p1, Lcom/yy/appbase/kvo/UserInfoKS;->uid:J
+
+    invoke-virtual {p0}, Lcom/yy/appbase/ui/adapter/BaseItemBinder$ViewHolder;->getData()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/base/bean/c;->f()Ljava/lang/String;
+
+    move-result-object v6
+
+    iget v8, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->C:I
+
+    const-string v7, "2"
+
+    invoke-virtual/range {v0 .. v8}, Lcom/yy/hiyo/bbs/bussiness/discovery/hiido/b;->k(IJJLjava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic O(Lcom/yy/hiyo/bbs/base/bean/c;)V
+    .locals 0
+
+    check-cast p1, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+
+    invoke-virtual {p0, p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->X(Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;)V
+
+    return-void
+.end method
+
+.method public X(Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;)V
+    .locals 6
+    .param p1    # Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "data"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverWithFollowHolder;->O(Lcom/yy/hiyo/bbs/base/bean/c;)V
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->F()Lcom/yy/base/memoryrecycle/views/YYImageView;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/yy/weight/extensions/k;->E(Landroid/view/View;)V
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, Lcom/yy/hiyo/bbs/f1;->b(Z)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->A()Lcom/yy/weight/YYPlaceHolderView;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/yy/weight/YYPlaceHolderView;->getContentView()Landroid/view/View;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    invoke-static {p1}, Lcom/yy/weight/extensions/k;->E(Landroid/view/View;)V
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->E()Lcom/yy/base/memoryrecycle/views/YYView;
+
+    move-result-object p1
+
+    :goto_0
+    invoke-static {p1}, Lcom/yy/weight/extensions/k;->Y(Landroid/view/View;)V
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->A()Lcom/yy/weight/YYPlaceHolderView;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/yy/weight/YYPlaceHolderView;->getContentView()Landroid/view/View;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_2
+
+    invoke-static {v1}, Lcom/yy/weight/extensions/k;->Y(Landroid/view/View;)V
+
+    :cond_2
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->E()Lcom/yy/base/memoryrecycle/views/YYView;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/yy/weight/extensions/k;->E(Landroid/view/View;)V
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/base/bean/c;->h()Lcom/yy/appbase/kvo/UserInfoKS;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lcom/yy/appbase/kvo/UserInfoKS;->avatar:Ljava/lang/String;
+
+    if-nez v1, :cond_3
+
+    const-string v1, ""
+
+    :cond_3
+    iget-object v2, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->D:Lcom/yy/weight/image/RoundImageView;
+
+    const/16 v3, 0xfc
+
+    const/16 v4, 0x52
+
+    invoke-static {v1, v3, v4, v0}, Lcom/yy/appbase/extensions/CommonExtensionsKt;->B(Ljava/lang/String;IIZ)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Lcom/yy/base/imageloader/g;->Q(Landroid/widget/ImageView;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->E:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;->j()Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;->baseInfo:Lcom/yy/hiyo/channel/base/bean/ChannelInfo;
+
+    iget-object v1, v1, Lcom/yy/hiyo/channel/base/bean/ChannelInfo;->name:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;->j()Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;->dynamicInfo:Lcom/yy/hiyo/channel/base/bean/ChannelDynamicInfo;
+
+    iget-wide v0, v0, Lcom/yy/hiyo/channel/base/bean/ChannelDynamicInfo;->onlines:J
+
+    const-wide/16 v2, 0x0
+
+    const-string v4, "channelUsers"
+
+    cmp-long v5, v0, v2
+
+    if-lez v5, :cond_4
+
+    iget-object v0, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->F:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;->j()Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;
+
+    move-result-object p1
+
+    iget-object p1, p1, Lcom/yy/hiyo/channel/base/bean/ChannelDetailInfo;->dynamicInfo:Lcom/yy/hiyo/channel/base/bean/ChannelDynamicInfo;
+
+    iget-wide v1, p1, Lcom/yy/hiyo/channel/base/bean/ChannelDynamicInfo;->onlines:J
+
+    invoke-static {v1, v2}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->F:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    invoke-static {p1, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_4
+    iget-object p1, p0, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->F:Lcom/yy/base/memoryrecycle/views/YYTextView;
+
+    invoke-static {p1, v4}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p1}, Lcom/yy/weight/extensions/k;->E(Landroid/view/View;)V
+
+    :goto_1
+    return-void
+.end method
+
+.method public onViewAttach()V
+    .locals 4
+
+    invoke-super {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverWithFollowHolder;->onViewAttach()V
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->G()Lcom/opensource/svgaplayer/SVGAImageView;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/yy/weight/extensions/k;->Y(Landroid/view/View;)V
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->G()Lcom/opensource/svgaplayer/SVGAImageView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/opensource/svgaplayer/SVGAImageView;->m()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    sget-object v0, Lcom/yy/hiyo/dyres/api/DyResLoader;->a:Lcom/yy/hiyo/dyres/api/DyResLoader;
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->G()Lcom/opensource/svgaplayer/SVGAImageView;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/yy/hiyo/bbs/e1;->p:Lcom/yy/hiyo/dyres/inner/d;
+
+    const-string v3, "people_avator_in_channel_wave"
+
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v0, v1, v2, v3}, Lcom/yy/hiyo/dyres/api/DyResLoader;->m(Lcom/opensource/svgaplayer/SVGAImageView;Lcom/yy/hiyo/dyres/inner/d;Z)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onViewDetach()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverWithFollowHolder;->onViewDetach()V
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->G()Lcom/opensource/svgaplayer/SVGAImageView;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/yy/weight/extensions/k;->J(Landroid/view/View;)V
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->G()Lcom/opensource/svgaplayer/SVGAImageView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/opensource/svgaplayer/SVGAImageView;->m()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/BaseDiscoverHolder;->G()Lcom/opensource/svgaplayer/SVGAImageView;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/opensource/svgaplayer/SVGAImageView;->v()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public bridge synthetic setData(Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;
+
+    invoke-virtual {p0, p1}, Lcom/yy/hiyo/bbs/bussiness/discovery/holder/DiscoverChannelUserHolderV2;->X(Lcom/yy/hiyo/bbs/bussiness/discovery/bean/c;)V
+
+    return-void
+.end method
+
+.method public z()I
+    .locals 1
+
+    const v0, 0x7f0c03a6
+
+    return v0
+.end method

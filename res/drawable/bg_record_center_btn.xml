@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <size android:height="@dimen/dist_60dp" android:width="@dimen/dist_60dp" />
+                </shape>
+            </item>
+            <item android:left="@dimen/dist_18dp" android:top="@dimen/dist_18dp" android:right="@dimen/dist_18dp" android:bottom="@dimen/dist_18dp">
+                <shape android:shape="rectangle">
+                    <size android:height="@dimen/dist_24dp" android:width="@dimen/dist_24dp" />
+                    <solid android:color="#f24a1e" />
+                    <corners android:radius="@dimen/dist_6dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_enabled="false">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <size android:height="@dimen/dist_60dp" android:width="@dimen/dist_60dp" />
+                </shape>
+            </item>
+            <item android:left="@dimen/dist_18dp" android:top="@dimen/dist_18dp" android:right="@dimen/dist_18dp" android:bottom="@dimen/dist_18dp">
+                <shape android:shape="rectangle">
+                    <size android:height="@dimen/dist_24dp" android:width="@dimen/dist_24dp" />
+                    <solid android:color="#7ff24a1e" />
+                    <corners android:radius="@dimen/dist_6dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

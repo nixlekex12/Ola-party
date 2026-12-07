@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sync-adapter android:accountType="com.live.party.sync.account.type" android:contentAuthority="com.live.party.account.provider" android:userVisible="true" android:supportsUploading="false" android:allowParallelSyncs="true" android:isAlwaysSyncable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

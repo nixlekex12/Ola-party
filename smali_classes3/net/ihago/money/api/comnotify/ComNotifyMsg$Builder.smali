@@ -1,0 +1,146 @@
+.class public final Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;
+.super Lcom/squareup/wire/Message$Builder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/ihago/money/api/comnotify/ComNotifyMsg;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/squareup/wire/Message$Builder<",
+        "Lnet/ihago/money/api/comnotify/ComNotifyMsg;",
+        "Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private _uri_value:I
+
+.field public header:Lcommon/Header;
+
+.field public out_side:Lnet/ihago/money/api/comnotify/OutSideMsg;
+
+.field public pop_notify:Lnet/ihago/money/api/comnotify/PopNotifyMsg;
+
+.field public toast:Lnet/ihago/money/api/comnotify/ToastMsg;
+
+.field public uri:Lnet/ihago/money/api/comnotify/NotifyUri;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/squareup/wire/Message$Builder;-><init>()V
+
+    return-void
+.end method
+
+.method static synthetic access$002(Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;I)I
+    .locals 0
+
+    iput p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->_uri_value:I
+
+    return p1
+.end method
+
+
+# virtual methods
+.method public bridge synthetic build()Lcom/squareup/wire/Message;
+    .locals 1
+
+    invoke-virtual {p0}, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->build()Lnet/ihago/money/api/comnotify/ComNotifyMsg;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public build()Lnet/ihago/money/api/comnotify/ComNotifyMsg;
+    .locals 9
+
+    new-instance v8, Lnet/ihago/money/api/comnotify/ComNotifyMsg;
+
+    iget-object v1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->header:Lcommon/Header;
+
+    iget-object v2, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->uri:Lnet/ihago/money/api/comnotify/NotifyUri;
+
+    iget v3, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->_uri_value:I
+
+    iget-object v4, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->pop_notify:Lnet/ihago/money/api/comnotify/PopNotifyMsg;
+
+    iget-object v5, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->out_side:Lnet/ihago/money/api/comnotify/OutSideMsg;
+
+    iget-object v6, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->toast:Lnet/ihago/money/api/comnotify/ToastMsg;
+
+    invoke-super {p0}, Lcom/squareup/wire/Message$Builder;->buildUnknownFields()Lokio/ByteString;
+
+    move-result-object v7
+
+    move-object v0, v8
+
+    invoke-direct/range {v0 .. v7}, Lnet/ihago/money/api/comnotify/ComNotifyMsg;-><init>(Lcommon/Header;Lnet/ihago/money/api/comnotify/NotifyUri;ILnet/ihago/money/api/comnotify/PopNotifyMsg;Lnet/ihago/money/api/comnotify/OutSideMsg;Lnet/ihago/money/api/comnotify/ToastMsg;Lokio/ByteString;)V
+
+    return-object v8
+.end method
+
+.method public header(Lcommon/Header;)Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;
+    .locals 0
+
+    iput-object p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->header:Lcommon/Header;
+
+    return-object p0
+.end method
+
+.method public out_side(Lnet/ihago/money/api/comnotify/OutSideMsg;)Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;
+    .locals 0
+
+    iput-object p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->out_side:Lnet/ihago/money/api/comnotify/OutSideMsg;
+
+    return-object p0
+.end method
+
+.method public pop_notify(Lnet/ihago/money/api/comnotify/PopNotifyMsg;)Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;
+    .locals 0
+
+    iput-object p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->pop_notify:Lnet/ihago/money/api/comnotify/PopNotifyMsg;
+
+    return-object p0
+.end method
+
+.method public toast(Lnet/ihago/money/api/comnotify/ToastMsg;)Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;
+    .locals 0
+
+    iput-object p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->toast:Lnet/ihago/money/api/comnotify/ToastMsg;
+
+    return-object p0
+.end method
+
+.method public uri(Lnet/ihago/money/api/comnotify/NotifyUri;)Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;
+    .locals 1
+
+    iput-object p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->uri:Lnet/ihago/money/api/comnotify/NotifyUri;
+
+    sget-object v0, Lnet/ihago/money/api/comnotify/NotifyUri;->UNRECOGNIZED:Lnet/ihago/money/api/comnotify/NotifyUri;
+
+    if-eq p1, v0, :cond_0
+
+    invoke-virtual {p1}, Lnet/ihago/money/api/comnotify/NotifyUri;->getValue()I
+
+    move-result p1
+
+    iput p1, p0, Lnet/ihago/money/api/comnotify/ComNotifyMsg$Builder;->_uri_value:I
+
+    :cond_0
+    return-object p0
+.end method

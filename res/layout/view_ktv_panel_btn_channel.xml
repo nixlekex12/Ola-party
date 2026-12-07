@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/rlyt_btn_parent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_loading" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+        <Space android:id="@id/view_space" android:layout_width="10.0dp" android:layout_height="10.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.hiyo.wallet.base.giftbox.GiftSweepImageView android:id="@id/ktv_sweep_img" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="-50.0dp" android:src="@drawable/game_result_light_icon" android:scaleType="centerInside" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

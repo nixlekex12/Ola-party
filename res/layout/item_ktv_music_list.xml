@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/musicListBandLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/musicListBand" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textStyle="bold" android:textColor="#0b0505" android:gravity="center" android:id="@id/musicListBandNum" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/musicListHeaderLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/musicListBandLayout" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.weight.image.CircleImageView android:id="@id/musicListAvatar" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end|bottom" android:id="@id/musicListSex" android:layout_width="12.0dp" android:layout_height="12.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#0b0505" android:id="@id/musicListName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/musicListHeaderLayout" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/musicListMedal" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginStart="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/musicListName" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:id="@id/musicListLike" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:background="@drawable/icon_reply_normal" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/musicListLike" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="69.0dp" android:layout_marginStart="50.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

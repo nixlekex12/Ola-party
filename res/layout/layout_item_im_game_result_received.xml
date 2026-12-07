@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.im.ui.widget.ImTimeTextView android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/content" android:paddingLeft="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="115.0dp" android:layout_below="@id/tv_time" android:layout_alignWithParentIfMissing="true" android:paddingStart="15.0dp" android:layout_marginEnd="115.0dp">
+        <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/iv_user_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_avatar_default_female" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" app:circleimageview_layout_width_height="25.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_txt_msg" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_alignTop="@id/iv_user_avatar" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" android:layout_marginStart="5.0dp" android:layout_marginEnd="9.0dp" android:layout_toEndOf="@id/iv_user_avatar" style="@style/im_chat_receive_msg" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

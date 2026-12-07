@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:background="@color/color_ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_333333" android:layout_gravity="start|center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_13dp" android:layout_marginBottom="@dimen/dist_13dp" android:text="@string/title_bbs_all_comments" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" app:fontFamily="sans-serif-medium" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleFrameLayout android:id="@id/bfl_root" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tips_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="9.0dp" android:layout_marginRight="8.0dp" android:layout_marginBottom="9.0dp" android:maxWidth="224.0dp" android:maxLines="3" android:includeFontPadding="false" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+</com.yy.weight.bubble.BubbleFrameLayout>

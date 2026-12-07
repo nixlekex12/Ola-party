@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/ll_top" android:layout_width="match_parent" android:layout_height="@dimen/dist_48dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/closeBtn" android:padding="@dimen/dist_10dp" android:layout_width="@dimen/dist_48dp" android:layout_height="@dimen/dist_48dp" android:src="@drawable/icon_nav_back" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#0b0505" android:gravity="start" android:layout_gravity="center" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:textAlignment="viewStart" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.weight.YYPlaceHolderView android:id="@id/pageHolder" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

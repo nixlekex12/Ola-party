@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_33000000_11_stroke" android:layout_width="wrap_content" android:layout_height="22.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_icon" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_teamup_card" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/teamup_tools_card" android:paddingEnd="8.0dp" android:layout_marginStart="3.0dp" android:layout_marginEnd="2.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

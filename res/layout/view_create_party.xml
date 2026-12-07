@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@drawable/bg_channel_create_partt_f3f4f7" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textStyle="bold" android:textColor="#0b0505" android:id="@id/createPartyTv" android:background="@drawable/bg_channel_create_partt_f3f4f7" android:paddingTop="@dimen/dist_10dp" android:paddingBottom="@dimen/dist_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_channel_create_party_btn" android:drawableLeft="@drawable/icon_im_channel_create_party" android:drawablePadding="2.0dp" android:paddingStart="@dimen/dist_25dp" android:paddingEnd="@dimen/dist_25dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/yy/hiyo/channel/component/channellist/ui/s;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/u;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/hiyo/channel/component/channellist/ui/LiveDataLayoutV2;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/hiyo/channel/component/channellist/ui/LiveDataLayoutV2;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/channel/component/channellist/ui/s;->a:Lcom/yy/hiyo/channel/component/channellist/ui/LiveDataLayoutV2;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChanged(Ljava/lang/Object;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/hiyo/channel/component/channellist/ui/s;->a:Lcom/yy/hiyo/channel/component/channellist/ui/LiveDataLayoutV2;
+
+    check-cast p1, Ljava/lang/Long;
+
+    invoke-static {v0, p1}, Lcom/yy/hiyo/channel/component/channellist/ui/LiveDataLayoutV2;->r3(Lcom/yy/hiyo/channel/component/channellist/ui/LiveDataLayoutV2;Ljava/lang/Long;)V
+
+    return-void
+.end method

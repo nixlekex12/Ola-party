@@ -1,0 +1,51 @@
+.class Lcom/yy/game/main/moudle/gameinfo/data/f$o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/game/main/moudle/gameinfo/data/f;->T(Lcom/yy/hiyo/game/base/bean/GameInfo;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/yy/hiyo/game/base/bean/GameInfo;
+
+.field final synthetic b:Lcom/yy/game/main/moudle/gameinfo/data/f;
+
+
+# direct methods
+.method constructor <init>(Lcom/yy/game/main/moudle/gameinfo/data/f;Lcom/yy/hiyo/game/base/bean/GameInfo;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/game/main/moudle/gameinfo/data/f$o;->b:Lcom/yy/game/main/moudle/gameinfo/data/f;
+
+    iput-object p2, p0, Lcom/yy/game/main/moudle/gameinfo/data/f$o;->a:Lcom/yy/hiyo/game/base/bean/GameInfo;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/yy/game/main/moudle/gameinfo/data/f$o;->b:Lcom/yy/game/main/moudle/gameinfo/data/f;
+
+    iget-object v1, p0, Lcom/yy/game/main/moudle/gameinfo/data/f$o;->a:Lcom/yy/hiyo/game/base/bean/GameInfo;
+
+    invoke-virtual {v0, v1}, Lcom/yy/game/main/moudle/gameinfo/data/f;->T(Lcom/yy/hiyo/game/base/bean/GameInfo;)V
+
+    return-void
+.end method

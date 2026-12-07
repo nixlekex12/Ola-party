@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/panel_shade" android:background="@drawable/game_list_panel_shade" android:layout_width="match_parent" android:layout_height="20.0dp" app:layout_constraintBottom_toTopOf="@id/list_panel" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/list_panel" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:text="@string/title_voice_room_game_list" android:layout_marginStart="20.0dp" />
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_activity" android:layout_width="match_parent" android:layout_height="215.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:overScrollMode="never" app:from_source="voice_room_activity_list_panel_channel" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

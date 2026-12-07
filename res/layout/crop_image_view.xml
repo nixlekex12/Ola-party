@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ImageView_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+    <com.yy.hiyo.camera.camera.utils.cropper.cropwindow.CropOverlayView android:id="@id/CropOverlayView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

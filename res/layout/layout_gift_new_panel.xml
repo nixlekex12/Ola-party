@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/tv_click_cancel" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/ll_above_panel_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_hide_panel" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <com.yy.appbase.ui.widget.banner.Banner android:id="@id/activity_container" android:layout_width="130.0dp" android:layout_height="38.0dp" android:layout_marginBottom="@dimen/dist_5dp" android:layout_marginEnd="@dimen/dist_10dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.hiyo.wallet.prop.common.pannel.expiration.ui.UserGiftExpirationView android:id="@id/user_gift_expiration" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.yy.hiyo.wallet.prop.common.pannel.ui.decs.NewGiftDecsContainer android:id="@id/gift_decs_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.yy.hiyo.wallet.prop.common.pannel.ui.receiver.NewGiftReceiverHeaderView android:id="@id/gift_receiver_header_view" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.yy.hiyo.wallet.prop.common.pannel.ui.receiver.InnerPKGiftReceiverHeaderView android:id="@id/gift_pk_receiver_header_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="bottom" android:id="@id/cl_panel" android:background="#191c28" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.hiyo.wallet.prop.common.pannel.ui.pagecontainer.NewGiftViewPageContainer android:id="@id/gift_panel_container" android:layout_width="0.0dp" android:layout_height="335.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/gift_panel_bottom_buttons_ly" android:layout_width="match_parent" android:layout_height="58.0dp" app:layout_constraintBottom_toBottomOf="@id/gift_panel_container">
+            <com.yy.hiyo.wallet.prop.common.pannel.ui.bottom.NewGiftBottomContainer android:id="@id/gift_panel_bottom_buttons" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.appbase.ui.widget.status.LoadingStatusLayout android:id="@id/lsl_loading" android:visibility="gone" android:layout_width="409.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:loading_res="gift_loading.svga" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/refreshView" android:visibility="gone" android:layout_width="409.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#66ffffff" android:gravity="center_horizontal" android:id="@id/errorTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tips_gif_load_error_by_network" android:layout_marginStart="60.0dp" android:layout_marginEnd="@dimen/dist_60dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textStyle="bold" android:textColor="@color/color_050505" android:gravity="center" android:id="@id/refreshTv" android:background="@drawable/shape_bg_gift_refresh" android:layout_width="wrap_content" android:layout_height="@dimen/dist_28dp" android:layout_marginTop="@dimen/dist_20dp" android:text="@string/gift_panel_refresh" android:paddingStart="@dimen/dist_12dp" android:paddingEnd="@dimen/dist_12dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

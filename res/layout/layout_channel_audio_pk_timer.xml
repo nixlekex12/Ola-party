@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="58.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/audio_pk_last_timer_tv" android:visibility="gone" android:layout_width="150.0dp" android:layout_height="50.0dp" android:layout_marginBottom="@dimen/dist_8dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <com.yy.hiyo.channel.plugins.audiopk.widget.theme.ThemeImageView android:id="@id/audio_pk_timer_bg_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitXY" android:layout_alignTop="@id/audio_pk_timer_tv" android:layout_alignBottom="@id/audio_pk_timer_tv" android:layout_alignStart="@id/audio_pk_timer_tv" android:layout_alignEnd="@id/audio_pk_timer_tv" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/audio_pk_timer_tv" android:paddingTop="0.0dp" android:paddingBottom="0.0dp" android:layout_width="wrap_content" android:layout_height="16.0dp" android:minWidth="42.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:paddingStart="@dimen/dist_11dp" android:paddingEnd="@dimen/dist_11dp" />
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.record.common.mtv.lyric.widget.EdgeTransparentView android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" app:edge_position="top|bottom" app:edge_width="10.0dp">
+        <com.yy.hiyo.record.common.mtv.lyric.widget.MTVLyricView android:id="@id/lyric_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.yy.hiyo.record.common.mtv.lyric.widget.EdgeTransparentView>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="21.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/song_name" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="30.0dp" android:shadowColor="#7f000000" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="4.0" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="21.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/no_lyric_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_60dp" android:minHeight="30.0dp" android:text="@string/tip_no_lyric" android:shadowColor="#7f000000" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="4.0" android:layout_marginStart="30.0dp" android:layout_marginEnd="30.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

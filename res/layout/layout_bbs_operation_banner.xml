@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_opereation" android:layout_width="match_parent" android:layout_height="200.0dp" android:scaleType="centerCrop" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

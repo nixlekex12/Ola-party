@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:card_view="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/share_image_container" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <androidx.cardview.widget.CardView android:id="@id/cv_content" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" card_view:cardCornerRadius="5.0dp" card_view:cardElevation="0.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_cancel" android:padding="10.0dp" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="55.0dp" android:src="@drawable/ic_share_dialog_cancel" android:layout_below="@id/cv_content" android:layout_centerHorizontal="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

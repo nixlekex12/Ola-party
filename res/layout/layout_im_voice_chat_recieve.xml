@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.im.ui.widget.ImTimeTextView android:gravity="center_horizontal" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:maxLines="1" android:layout_centerHorizontal="true" />
+    <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/iv_user_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_avatar_default_female" android:scaleType="centerCrop" android:layout_below="@id/tv_time" android:layout_marginStart="15.0dp" android:layout_alignParentStart="true" app:circleimageview_layout_width_height="25.0dp" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/postHolder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_alignTop="@id/iv_user_avatar" android:layout_marginStart="4.0dp" android:layout_marginEnd="115.0dp" android:layout_toEndOf="@id/iv_user_avatar" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/voice_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/postHolder" android:layout_marginStart="4.0dp" android:layout_toEndOf="@id/iv_user_avatar" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

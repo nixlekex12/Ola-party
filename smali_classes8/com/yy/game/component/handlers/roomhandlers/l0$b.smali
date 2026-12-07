@@ -1,0 +1,80 @@
+.class public final Lcom/yy/game/component/handlers/roomhandlers/l0$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yy/game/component/handlers/roomhandlers/l0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x11
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field private a:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "code"
+    .end annotation
+.end field
+
+.field private b:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "msg"
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field final synthetic c:Lcom/yy/game/component/handlers/roomhandlers/l0;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yy/game/component/handlers/roomhandlers/l0;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/yy/game/component/handlers/roomhandlers/l0$b;->c:Lcom/yy/game/component/handlers/roomhandlers/l0;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string p1, ""
+
+    iput-object p1, p0, Lcom/yy/game/component/handlers/roomhandlers/l0$b;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/yy/game/component/handlers/roomhandlers/l0$b;->a:I
+
+    return-void
+.end method
+
+.method public final b(Ljava/lang/String;)V
+    .locals 1
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/yy/game/component/handlers/roomhandlers/l0$b;->b:Ljava/lang/String;
+
+    return-void
+.end method

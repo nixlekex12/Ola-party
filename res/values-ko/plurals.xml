@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d명 친구</item>
+        <item quantity="one">%d명 친구</item>
+        <item quantity="other">%d명 친구</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d개 항목</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">&lt;font color=#ffd800>%d&lt;/font>명친구를초월했습니다.</item>
+        <item quantity="one">&lt;font color=#ffd800>%d&lt;/font>명친구를초월했습니다.</item>
+        <item quantity="other">&lt;font color=#ffd800>%d&lt;/font> 명 친구를 초월했습니다.</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">방금 &lt;font color=#ffd800>%d&lt;/font>명 유저를 초월했습니다.</item>
+        <item quantity="one">방금 &lt;font color=#ffd800>%d&lt;/font>명 유저를 초월했습니다.</item>
+        <item quantity="other">방금 %d명 유저를 초월했습니다.</item>
+    </plurals>
+</resources>

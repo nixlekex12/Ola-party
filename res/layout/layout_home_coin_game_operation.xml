@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_coin_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_coin_award" android:layout_marginStart="40.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svga_coin_icon" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="80.0dp" app:layout_constraintBottom_toBottomOf="@id/iv_coin_icon" app:layout_constraintEnd_toEndOf="@id/iv_coin_icon" app:layout_constraintStart_toStartOf="@id/iv_coin_icon" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:clipChildren="true" android:clipToPadding="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iv_coin_icon" app:layout_constraintTop_toTopOf="parent">
+        <TextSwitcher android:id="@id/tsw_coin_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:inAnimation="@anim/slide_in_from_top" android:outAnimation="@anim/slide_out_to_bottom" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</merge>

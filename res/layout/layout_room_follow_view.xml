@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/followTv" android:background="@drawable/shape_ffc102_14" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/string_follow" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_10dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_follow" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="wrap_content" android:src="@drawable/ic_status_followed" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</merge>

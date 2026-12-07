@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/notification_layout_width_60" android:layout_width="64.0dp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

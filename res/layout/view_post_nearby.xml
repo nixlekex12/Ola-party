@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/vpn_nearby_layout" android:paddingTop="5.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#999999" android:id="@id/vpn_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/vpn_icon_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYView android:background="#d8d8d8" android:layout_width="1.0dp" android:layout_height="4.0dp" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:background="@drawable/icon_square_nearby_location" android:layout_width="@dimen/dist_10dp" android:layout_height="@dimen/dist_10dp" android:layout_marginTop="1.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#999999" android:id="@id/vpn_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="1.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#999999" android:id="@id/vpn_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

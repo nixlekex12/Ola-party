@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/mCustomEmojiView" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <com.yy.hiyo.camera.base.ablum_select.mulitablumselect.internal.ui.widget.CheckView android:layout_gravity="right|top" android:id="@id/mEmojiCheckView" android:paddingLeft="20.0dp" android:paddingBottom="20.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="7.0dp" android:paddingStart="20.0dp" android:layout_marginEnd="7.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

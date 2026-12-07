@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/bg_radio_cloud_game_quick_gift_item" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/vrcgqgi_logo" android:layout_width="match_parent" android:layout_height="40.0dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/bg_radio_cloud_game_quick_gift_item_bottom" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:paddingStart="2.0dp" android:paddingEnd="2.0dp">
+            <View android:background="@drawable/icon_radio_cloud_game_quick_gift_item_diamond" android:layout_width="@dimen/dist_10dp" android:layout_height="@dimen/dist_10dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="9.0sp" android:textColor="#ffef16" android:ellipsize="end" android:id="@id/vrcgqgi_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_marginStart="2.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

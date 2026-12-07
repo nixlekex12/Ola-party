@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/guideIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_new_operate_down" android:rotation="180.0" android:layout_marginStart="@dimen/dist_15dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="#0b0505" android:id="@id/guideTv" android:background="@drawable/bg_ffffff_10dp" android:paddingTop="@dimen/dist_10dp" android:paddingBottom="@dimen/dist_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tip_wait_mic_option" android:paddingStart="@dimen/dist_15dp" android:paddingEnd="@dimen/dist_15dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/guideIv" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

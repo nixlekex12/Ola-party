@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="250.0dp" android:layout_height="215.0dp" android:layout_marginTop="-47.0dp" android:src="@drawable/img_white_gradient" android:layout_below="@id/iv_avatar" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_back_light" android:layout_width="225.0dp" android:layout_height="225.0dp" android:src="@drawable/img_backlight" android:layout_centerHorizontal="true" />
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_avatar" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginTop="70.0dp" android:layout_centerHorizontal="true" app:border_color="@color/white" app:border_width="4.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_avatar_deco_right" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_avatar_decoration" android:layout_toRightOf="@id/iv_avatar" android:layout_alignBottom="@id/iv_avatar" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_avatar_deco_left" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="5.0dp" android:src="@drawable/ic_avatar_decoration" android:layout_toLeftOf="@id/iv_avatar" android:layout_alignBottom="@id/iv_avatar" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_avatar_deco_top" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="-10.0dp" android:src="@drawable/ic_avatar_decoration" android:layout_alignLeft="@id/iv_avatar" android:layout_alignTop="@id/iv_avatar" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="55.0dp" android:layout_marginTop="50.0dp" android:layout_below="@id/iv_avatar" android:layout_alignParentLeft="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="35.0sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/tv_win_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/team_game_win_count_title" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="50.0dp" android:layout_marginRight="55.0dp" android:layout_below="@id/iv_avatar" android:layout_alignParentRight="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="35.0sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/tv_play_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/team_game_play_count_title" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

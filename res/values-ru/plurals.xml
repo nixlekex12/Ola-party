@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d Друзей</item>
+        <item quantity="one">%d Друзей</item>
+        <item quantity="other">%d Друзей</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d файл.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">Вы превзошли &lt;font color=#ffd800>%d&lt;/font> друга</item>
+        <item quantity="one">Вы превзошли &lt;font color=#ffd800>%d&lt;/font> друга</item>
+        <item quantity="other">Вы превзошли &lt;font color=#ffd800>%d&lt;/font> друзей</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">Вы превзошли &lt;font color=#ffd800>%d&lt;/font> игрока</item>
+        <item quantity="one">Вы превзошли &lt;font color=#ffd800>%d&lt;/font> игрока</item>
+        <item quantity="other">Вы превзошли &lt;font color=#ffd800>%d&lt;/font> игроков</item>
+    </plurals>
+</resources>

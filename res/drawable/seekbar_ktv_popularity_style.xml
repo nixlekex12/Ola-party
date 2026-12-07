@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle" android:useLevel="true">
+            <corners android:radius="@dimen/ktv_popularity_progress_width_half" />
+            <size android:height="@dimen/ktv_popularity_progress_width" android:width="@dimen/ktv_popularity_progress_width" />
+            <solid android:color="@color/transparent" />
+        </shape>
+    </item>
+    <item android:id="@android:id/secondaryProgress">
+        <scale android:scaleHeight="100%" android:scaleGravity="bottom">
+            <shape android:shape="rectangle" android:useLevel="false">
+                <corners android:bottomLeftRadius="@dimen/ktv_popularity_progress_width_half" android:bottomRightRadius="@dimen/ktv_popularity_progress_width_half" />
+                <size android:height="@dimen/ktv_popularity_progress_width" android:width="@dimen/ktv_popularity_progress_width" />
+                <gradient android:startColor="#ff2d2d" android:endColor="#d100ff" android:angle="270.0" android:centerY="0.5" android:centerColor="#e71d9f" />
+            </shape>
+        </scale>
+    </item>
+    <item android:id="@android:id/progress">
+        <scale android:scaleHeight="100%" android:scaleGravity="bottom">
+            <shape android:shape="rectangle" android:useLevel="false">
+                <corners android:bottomLeftRadius="@dimen/ktv_popularity_progress_width_half" android:bottomRightRadius="@dimen/ktv_popularity_progress_width_half" />
+                <gradient android:startColor="#ff2d2d" android:endColor="#d100ff" android:angle="270.0" android:centerY="0.5" android:centerColor="#e71d9f" />
+                <size android:height="@dimen/ktv_popularity_progress_width" android:width="@dimen/ktv_popularity_progress_width" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

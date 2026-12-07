@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/naviBg" android:layout_width="match_parent" android:layout_height="50.0dp" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/items_layout" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <com.yy.hiyo.newhome.v5.NaviItemViewV5 android:layout_gravity="bottom" android:id="@id/partyHolder" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <com.yy.hiyo.newhome.v5.NaviItemViewV5 android:layout_gravity="bottom" android:id="@id/discoverHolder" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <FrameLayout android:layout_gravity="top" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/partyCreateIcon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/icon_main_nav_create_party" android:scaleType="fitCenter" />
+        </FrameLayout>
+        <com.yy.hiyo.newhome.v5.NaviItemViewV5 android:layout_gravity="bottom" android:id="@id/chatHolder" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <com.yy.hiyo.newhome.v5.NaviItemViewV5 android:layout_gravity="bottom" android:id="@id/mineHolder" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/ll_container" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_header" layout="@layout/layout_ktv_panel_header_channel" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statuslayout" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/layout_header">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/srl_refresh" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_list" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_singers_song_channel" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

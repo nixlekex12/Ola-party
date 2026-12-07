@@ -1,0 +1,101 @@
+.class public final Lcom/yy/hiyo/search/ui/viewholder/f$a$a;
+.super Lcom/yy/appbase/ui/adapter/BaseItemBinder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/search/ui/viewholder/f$a;->a()Lcom/yy/appbase/ui/adapter/BaseItemBinder;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/yy/appbase/ui/adapter/BaseItemBinder<",
+        "Lcom/yy/hiyo/search/base/data/bean/a;",
+        "Lcom/yy/hiyo/search/ui/viewholder/f;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/yy/appbase/ui/adapter/BaseItemBinder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic f(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Landroidx/recyclerview/widget/RecyclerView$a0;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Lcom/yy/hiyo/search/ui/viewholder/f$a$a;->q(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Lcom/yy/hiyo/search/ui/viewholder/f;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic n(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Lcom/yy/appbase/ui/adapter/BaseItemBinder$ViewHolder;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Lcom/yy/hiyo/search/ui/viewholder/f$a$a;->q(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Lcom/yy/hiyo/search/ui/viewholder/f;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method protected q(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Lcom/yy/hiyo/search/ui/viewholder/f;
+    .locals 3
+    .param p1    # Landroid/view/LayoutInflater;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/view/ViewGroup;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    const-string v0, "inflater"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p1, "parent"
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object p1, Lcom/yy/hiyo/aab/b;->a:Lcom/yy/hiyo/aab/b;
+
+    invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const-string v1, "parent.context"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const v1, 0x7f0c0dc2
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v0, v1, p2, v2}, Lcom/yy/hiyo/aab/b;->b(Landroid/content/Context;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p1
+
+    new-instance p2, Lcom/yy/hiyo/search/ui/viewholder/f;
+
+    invoke-direct {p2, p1}, Lcom/yy/hiyo/search/ui/viewholder/f;-><init>(Landroid/view/View;)V
+
+    return-object p2
+.end method

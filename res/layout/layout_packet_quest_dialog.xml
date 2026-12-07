@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/dialog_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="43.0dp" android:layout_marginRight="43.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textColor="#ffffc102" android:id="@id/quest_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="35.0dp" android:layout_marginTop="30.0dp" android:text="@string/packet_quest_title" android:layout_marginStart="35.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYScrollView android:scrollbarThumbVertical="@drawable/shape_room_notice_scrollbar" android:id="@id/content_scroll" android:layout_width="match_parent" android:layout_height="120.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/quest_title">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/circle_999999" android:layout_width="4.0dp" android:layout_height="4.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="9.0dp" android:layout_marginEnd="9.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#ff999999" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/summary_packet_quest_1" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/circle_999999" android:layout_width="4.0dp" android:layout_height="4.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="9.0dp" android:layout_marginEnd="9.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#ff999999" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/summary_packet_quest_2" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/circle_999999" android:layout_width="4.0dp" android:layout_height="4.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="9.0dp" android:layout_marginEnd="9.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#ff999999" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/summary_packet_quest_4" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/packet_ok" android:background="@drawable/shape_ffc102_24" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="30.0dp" android:layout_marginTop="30.0dp" android:layout_marginRight="30.0dp" android:layout_marginBottom="30.0dp" android:text="@string/dialog_ok" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/content_scroll" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

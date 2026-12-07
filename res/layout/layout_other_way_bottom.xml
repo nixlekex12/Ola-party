@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_login_other_way_tips" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:background="#dbdbdb" android:layout_width="50.0dp" android:layout_height="1.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/login_other_way" />
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:background="#dbdbdb" android:layout_width="50.0dp" android:layout_height="1.0dp" android:layout_marginLeft="10.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_login_other_way_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="20.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

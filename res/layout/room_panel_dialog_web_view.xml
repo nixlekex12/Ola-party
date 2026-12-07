@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.webview.WebViewPage android:id="@id/webview_page" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" app:layout_constraintBottom_toTopOf="@id/close_btn" app:layout_constraintDimensionRatio="h, 330: 400" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/close_btn" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="16.0dp" android:src="@drawable/icon_home_pop_close" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/webview_page" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

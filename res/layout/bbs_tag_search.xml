@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/back" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="15.0dp" android:src="@drawable/icon_nav_back" android:layout_marginStart="15.0dp" />
+        <com.yy.base.memoryrecycle.views.YYEditText android:textSize="15.0sp" android:textColor="@color/color_splash" android:textColorHint="@color/common_color_9" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/bbsTagSearchInput" android:background="@null" android:paddingLeft="6.0dp" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="10.0dp" android:hint="@string/tip_bbs_search_tag" android:maxLines="1" android:maxLength="35" android:drawablePadding="11.0dp" android:inputType="textNoSuggestions" android:imeOptions="actionSearch" android:textCursorDrawable="@drawable/shape_edit_text_cursor" android:textAlignment="viewStart" android:paddingStart="6.0dp" android:layout_marginStart="5.0dp" android:layout_marginEnd="10.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/tv_divider" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/bbsTagSearchStatusLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/bbsTagSearchContent" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="bbs_tag_search" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

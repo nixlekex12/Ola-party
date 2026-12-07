@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleLinearLayout android:gravity="start|center" android:orientation="vertical" android:layout_width="150.0dp" android:layout_height="wrap_content" app:bb_cornerRadius="5.0dp" app:bb_fillColor="#fa282836"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.MaxHeightScrollView android:layout_width="match_parent" android:layout_height="wrap_content" app:scroll_max_height="180.0dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="start|center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container_screen_live" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_screen_live" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/tips_float_win_panel_open_screen_live" android:drawablePadding="10.0dp" android:drawableStart="@drawable/icon_share_screen_on" android:layout_marginStart="20.0dp" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container_publicscreen" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_publicscreen" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/tips_float_win_panel_open_publicscreen" android:drawablePadding="10.0dp" android:drawableStart="@drawable/icon_receive_publicscreen_msg_off" android:layout_marginStart="20.0dp" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container_copy" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_copy" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/float_item_copy_link" android:drawablePadding="10.0dp" android:drawableStart="@drawable/icon_float_copy" android:layout_marginStart="20.0dp" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container_open" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_open_hago" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/float_item_open_hago" android:drawablePadding="10.0dp" android:drawableStart="@drawable/icon_float_open" android:layout_marginStart="20.0dp" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container_feedback" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_feedback" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/feedback_title" android:drawablePadding="10.0dp" android:drawableStart="@drawable/icon_gang_up_float_feedback" android:layout_marginStart="20.0dp" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container_close" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_close" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/float_item_close" android:drawablePadding="10.0dp" android:drawableStart="@drawable/icon_close_float" android:layout_marginStart="20.0dp" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.weight.MaxHeightScrollView>
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@drawable/bg_float_item_bottom" android:layout_width="match_parent" android:layout_height="56.0dp">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/sound_container" android:layout_width="0.0dp" android:layout_height="match_parent" app:layout_constraintEnd_toStartOf="@id/mic_container" app:layout_constraintHorizontal_weight="1.0" app:layout_constraintStart_toStartOf="parent">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/ic_sound" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/icon_float_voice" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/mic_container" android:layout_width="0.0dp" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_weight="1.0" app:layout_constraintStart_toEndOf="@id/sound_container">
+            <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/mic_icon" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/icon_float_mic_open" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/divider" android:background="@drawable/divider_float_item" android:layout_width="1.0dp" android:layout_height="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</com.yy.weight.bubble.BubbleLinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout android:id="@id/channel_msg_content" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="@color/black_333333" android:gravity="center" android:id="@id/tv_c_text" android:background="@drawable/enter_basic_group_msg_bg" android:paddingTop="@dimen/dp_5" android:paddingBottom="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="250.0dp" android:paddingStart="@dimen/dp_10" android:paddingEnd="@dimen/dp_10" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout>

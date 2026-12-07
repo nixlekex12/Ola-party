@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/common_widget_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/stb_title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_bar">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/about_logo" android:layout_marginTop="75.0dp" style="@style/style_about_img" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/about_color_version_name" android:gravity="center_horizontal" android:id="@id/about_version_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/hey_bro" android:layout_centerVertical="true" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/about_color_version" android:id="@id/about_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/version" android:layout_centerVertical="true" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/about_color_version" android:gravity="center" android:layout_gravity="center" android:id="@id/branch" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_centerVertical="true" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/about_color_agreement" android:textColorHighlight="#00ffffff" android:id="@id/about_agree" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agreement" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/about_color_agreement" android:textColorHighlight="#00ffffff" android:id="@id/for_aye" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="35.0dp" android:text="@string/for_aye" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

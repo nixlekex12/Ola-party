@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:background="@drawable/clip_lyric_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="horizontal" android:id="@id/title_layout" android:layout_width="match_parent" android:layout_height="48.0dp" android:paddingStart="@dimen/dist_15dp" android:paddingEnd="@dimen/dist_15dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/clipLyricClose" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/icon_clip_lyric_close" android:layout_centerVertical="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="#ccffffff" android:ellipsize="end" android:gravity="center" android:id="@id/songName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:drawablePadding="5.0dp" android:layout_centerInParent="true" android:drawableStart="@drawable/icon_song" android:paddingStart="35.0dp" android:paddingEnd="60.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/clipLyricConfirm" android:background="@drawable/shape_clip_lyric_confirm" android:padding="@dimen/dist_3dp" android:layout_width="48.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_clip_lyric_confirm" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/icon_clip_lyric_bg" android:adjustViewBounds="true" android:layout_alignParentBottom="true" />
+    <com.yy.hiyo.record.common.mtv.lyric.widget.ClipLyricView android:id="@id/clipLyricView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_layout" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/chess_stage" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/item0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" layout="@layout/voice_room_stage_item_channel" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/row1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_toRightOf="@id/item0" android:layout_toEndOf="@id/item0">
+            <include android:id="@id/item1" layout="@layout/voice_room_stage_item_channel" />
+            <include android:id="@id/item2" layout="@layout/voice_room_stage_item_channel" />
+            <include android:id="@id/item3" layout="@layout/voice_room_stage_item_channel" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/item0" android:layout_below="@id/row1" android:layout_toEndOf="@id/item0">
+            <include android:id="@id/item4" layout="@layout/voice_room_stage_item_channel" />
+            <include android:id="@id/item5" layout="@layout/voice_room_stage_item_channel" />
+            <include android:id="@id/item6" layout="@layout/voice_room_stage_item_channel" />
+            <include android:id="@id/item7" layout="@layout/voice_room_stage_item_channel" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</merge>

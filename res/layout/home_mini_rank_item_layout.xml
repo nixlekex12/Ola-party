@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/home_list_mini_rank_item_bg_shape" android:layout_width="320.0dp" android:layout_height="282.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/mIvRankCover" android:layout_width="match_parent" android:layout_height="122.0dp" android:scaleType="centerCrop" app:borderRadius="8.0dp" app:cornerBottomLeft="false" app:cornerBottomRight="false" app:cornerTopLeft="true" app:cornerTopRight="true" app:type="round" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/mTvRankName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="12.0dp" />
+    <com.yy.hiyo.gamelist.home.adapter.item.minirank.widget.MiniRankGameItemLayout android:id="@id/mLayoutRank1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="42.0dp" />
+    <com.yy.hiyo.gamelist.home.adapter.item.minirank.widget.MiniRankGameItemLayout android:id="@id/mLayoutRank2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_below="@id/mLayoutRank1" />
+    <com.yy.hiyo.gamelist.home.adapter.item.minirank.widget.MiniRankGameItemLayout android:id="@id/mLayoutRank3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_below="@id/mLayoutRank2" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/mDivider" android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/mLayoutRank2" android:layout_marginStart="97.0dp" android:layout_marginEnd="12.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

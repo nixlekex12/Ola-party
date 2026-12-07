@@ -1,0 +1,68 @@
+.class public Lcom/yy/webgame/runtime/GameLauncher$4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/webgame/runtime/GameLauncher;->startRuntime(Landroid/app/Activity;Ljava/util/Map;Lcom/yy/webgame/runtime/GameLauncher$IStartRuntimeCallback;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/yy/webgame/runtime/GameLauncher;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yy/webgame/runtime/GameLauncher;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/webgame/runtime/GameLauncher$4;->this$0:Lcom/yy/webgame/runtime/GameLauncher;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/yy/webgame/runtime/GameLauncher$4;->this$0:Lcom/yy/webgame/runtime/GameLauncher;
+
+    invoke-static {v0}, Lcom/yy/webgame/runtime/GameLauncher;->access$000(Lcom/yy/webgame/runtime/GameLauncher;)Lcom/yy/webgame/runtime/GameLauncher$IStartRuntimeCallback;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/yy/webgame/runtime/GameLauncher$4;->this$0:Lcom/yy/webgame/runtime/GameLauncher;
+
+    invoke-static {v0}, Lcom/yy/webgame/runtime/GameLauncher;->access$000(Lcom/yy/webgame/runtime/GameLauncher;)Lcom/yy/webgame/runtime/GameLauncher$IStartRuntimeCallback;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    const-string v2, "startRuntime activity is null"
+
+    invoke-interface {v0, v1, v2}, Lcom/yy/webgame/runtime/GameLauncher$IStartRuntimeCallback;->onStartRuntimeFailure(ILjava/lang/String;)V
+
+    iget-object v0, p0, Lcom/yy/webgame/runtime/GameLauncher$4;->this$0:Lcom/yy/webgame/runtime/GameLauncher;
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1}, Lcom/yy/webgame/runtime/GameLauncher;->access$002(Lcom/yy/webgame/runtime/GameLauncher;Lcom/yy/webgame/runtime/GameLauncher$IStartRuntimeCallback;)Lcom/yy/webgame/runtime/GameLauncher$IStartRuntimeCallback;
+
+    :cond_0
+    return-void
+.end method

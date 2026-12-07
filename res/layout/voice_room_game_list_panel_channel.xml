@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/panel_shade" android:background="@drawable/game_list_panel_shade" android:layout_width="match_parent" android:layout_height="20.0dp" app:layout_constraintBottom_toTopOf="@id/list_panel" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/game_list_view" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="215.0dp" app:from_source="voice_room_game_list_panel_channel" app:layout_constraintBottom_toBottomOf="parent" />
+</merge>

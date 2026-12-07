@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/self_mall_white_round_bg" android:layout_width="77.0dp" android:layout_height="28.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/btnBack" android:layout_width="@dimen/dist_16dp" android:layout_height="@dimen/dist_28dp" android:src="@drawable/dress_mall_icon_operate_prev_gray" android:scaleType="center" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/btnRecover" android:layout_width="@dimen/dist_16dp" android:layout_height="@dimen/dist_28dp" android:src="@drawable/dress_mall_icon_operate_next_gray" android:scaleType="center" android:layout_marginEnd="@dimen/dist_15dp" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="85.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:circleimageview_layout_width_height="55.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#999999" android:id="@id/lv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="2.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#ffb802" android:id="@id/deadline" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

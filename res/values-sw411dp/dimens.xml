@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="channel_chat_text_max_width_normal">290.0dp</dimen>
+</resources>

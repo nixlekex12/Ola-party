@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d Arkadaş</item>
+        <item quantity="one">%d Arkadaş</item>
+        <item quantity="other">%d Arkadaş</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d dosyaları</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">&lt;font color=#ffd800>%d&lt;/font> arkadaşınızı geride bıraktınız</item>
+        <item quantity="one">&lt;font color=#ffd800>%d&lt;/font> arkadaşınızı geride bıraktınız</item>
+        <item quantity="other">&lt;font color=#ffd800>%d&lt;/font> arkadaşınızı geride bıraktınız</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">&lt;font color=#ffd800>%d&lt;/font> oyuncuyu geride bıraktınız</item>
+        <item quantity="one">&lt;font color=#ffd800>%d&lt;/font> oyuncuyu geride bıraktınız</item>
+        <item quantity="other">&lt;font color=#ffd800>%d&lt;/font> oyuncuyu geride bıraktınız</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d gün</item>
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d saat</item>
+        <item quantity="one">%1$d saat</item>
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d dk</item>
+        <item quantity="one">%1$d dk</item>
+        <item quantity="other">%1$d dk</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d ay</item>
+        <item quantity="one">%1$d ay</item>
+        <item quantity="other">%1$d ay</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d saniye</item>
+        <item quantity="one">%1$d saniye</item>
+        <item quantity="other">%1$d saniye</item>
+    </plurals>
+</resources>

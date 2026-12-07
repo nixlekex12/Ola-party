@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#7f000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="50.0sp" android:textColor="#ffffff" android:layout_gravity="center_horizontal" android:id="@id/tv_lock_pager_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="Roboto Condensed" />
+            <TextView android:textSize="15.0sp" android:textColor="#99ffffff" android:layout_gravity="center_horizontal" android:id="@id/tv_lock_pager_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="Roboto Regular" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_lock_pager_content" android:background="#55000000" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="end" android:id="@id/ll_lock_pager_close" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/icon_push_close" />
+        <androidx.viewpager.widget.ViewPager android:id="@id/ll_lock_pager_viewpager" android:paddingLeft="70.0dp" android:paddingRight="70.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="320.0dp" android:layout_marginBottom="10.0dp" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rlSwipeUnlock" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.yy.pushsvc.locknotification.LockIndicator android:id="@id/tv_lock_pager_navigation" android:layout_width="wrap_content" android:layout_height="5.0dp" android:layout_marginTop="17.0dp" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llUnlock" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_swipe" />
+            <TextView android:textColor="#7fffffff" android:id="@id/tvUnlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/swipe_up_to_unlock" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

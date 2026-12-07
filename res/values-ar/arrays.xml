@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="zhaiyueheka_default_1">
+        <item>رمضان مبارك</item>
+        <item>رمضان كريم</item>
+        <item>كل عام وانتم بخير</item>
+        <item>شهر الكرم</item>
+        <item>عاده الله عليكم بالخير والبركات</item>
+        <item>صوما مقبولا وافطارا شهيا</item>
+    </string-array>
+</resources>

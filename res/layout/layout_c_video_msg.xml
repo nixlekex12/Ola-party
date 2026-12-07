@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseBasicUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout android:id="@id/channel_msg_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginStart="@dimen/basic_pc_msg_margin_start" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:theme_key="msg_background">
+        <com.yy.weight.image.RoundImageView android:id="@id/coverIv" android:layout_width="wrap_content" android:layout_height="wrap_content" app:borderRadius="10.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/playIv" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/icon_video_msg_play" app:layout_constraintCircle="@id/coverIv" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#ffffff" android:id="@id/durationTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_marginEnd="5.0dp" app:layout_constraintBottom_toBottomOf="@id/coverIv" app:layout_constraintEnd_toEndOf="@id/coverIv" />
+    </com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout>
+    <com.yy.hiyo.component.publicscreen.widge.GroupMsgStatusView android:id="@id/channel_msg_item_status_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:layout_marginStart="10.0dp" app:layout_constraintStart_toEndOf="@id/channel_msg_content" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

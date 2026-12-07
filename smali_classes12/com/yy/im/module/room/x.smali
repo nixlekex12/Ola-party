@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/yy/im/module/room/x;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yy/base/callback/a;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/im/module/room/SingleUserIMTitleLayout;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/im/module/room/SingleUserIMTitleLayout;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/im/module/room/x;->a:Lcom/yy/im/module/room/SingleUserIMTitleLayout;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onResponse(Ljava/lang/Object;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/im/module/room/x;->a:Lcom/yy/im/module/room/SingleUserIMTitleLayout;
+
+    check-cast p1, Lcom/yy/hiyo/relation/base/potential/UserLabel;
+
+    invoke-static {v0, p1}, Lcom/yy/im/module/room/SingleUserIMTitleLayout;->t3(Lcom/yy/im/module/room/SingleUserIMTitleLayout;Lcom/yy/hiyo/relation/base/potential/UserLabel;)V
+
+    return-void
+.end method

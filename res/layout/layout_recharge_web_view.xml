@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/rechargeContainer" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bgAtmImg" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="85:100" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.RoundFrameLayout android:id="@id/webContainer" android:layout_width="0.0dp" android:layout_height="0.0dp" app:RoundFrameLayout_radius="5.0dp" app:layout_constraintBottom_toBottomOf="@id/bgAtmImg" app:layout_constraintDimensionRatio="294:336" app:layout_constraintEnd_toEndOf="@id/bgAtmImg" app:layout_constraintStart_toStartOf="@id/bgAtmImg" app:layout_constraintTop_toTopOf="@id/bgAtmImg" app:layout_constraintWidth_percent="0.725" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/closeBtn" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:layout_marginTop="@dimen/dist_26dp" android:src="@drawable/icon_atm_close" android:layout_marginEnd="60.0dp" app:layout_constraintEnd_toEndOf="@id/bgAtmImg" app:layout_constraintTop_toTopOf="@id/bgAtmImg" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="267.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff999999" android:layout_gravity="center_horizontal" android:id="@id/tvRecordTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_55dp" android:layout_marginBottom="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/imStartRecord" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bbs_publish_audio_record" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/llRecord" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/imRecordPlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bbs_publish_audio_confirm" android:layout_marginStart="@dimen/dist_40dp" />
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center_horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/imRecordState" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_record_ready" />
+            <com.yy.hiyo.bbs.widget.CircleProgress android:layout_gravity="center_horizontal" android:id="@id/recordProgress" android:layout_width="80.0dp" android:layout_height="80.0dp" app:backgroundColor="#7f14d2b8" app:outRingColor="@color/color_14D2B8" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/imRecordDelete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bbs_publish_audio_delete" android:layout_marginEnd="@dimen/dist_40dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:layout_gravity="center_horizontal" android:id="@id/tvRecordTip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/game_left_margin_center" android:text="@string/click_recording" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

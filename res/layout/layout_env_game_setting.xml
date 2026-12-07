@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/background_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" />
+    <com.yy.base.memoryrecycle.views.YYScrollView android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/common_scrollview">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/env_game_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+    <ExpandableListView android:id="@id/dir_exlist" android:layout_width="match_parent" android:layout_height="match_parent" android:childDivider="#999999" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="72.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_quality_item" android:background="@color/color_white" android:paddingTop="@dimen/dist_13dp" android:paddingBottom="@dimen/dist_11dp" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="#ff1b1b1b" android:id="@id/tv_quality_name" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dist_15dp" android:text="hahahah" android:layout_marginStart="@dimen/dist_15dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="#ff1b1b1b" android:id="@id/tv_quality_desc" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dist_15dp" android:text="hahahah" android:layout_marginStart="@dimen/dist_15dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_check" android:visibility="gone" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" android:src="@drawable/ktv_quality_item_check_icon" android:layout_marginEnd="@dimen/dist_19dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

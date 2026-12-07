@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@drawable/other_login_dialog_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivClose" android:background="@drawable/login_close" android:layout_width="35.0dp" android:layout_height="35.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#1b1b1b" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/login_code_whatsapp_notice_detail_title_new" android:layout_marginStart="35.0dp" android:layout_marginEnd="35.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.core.widget.NestedScrollView android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="5.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvTitle">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:id="@id/tvContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="3.0dp" android:layout_marginStart="22.0dp" android:layout_marginEnd="22.0dp" />
+    </androidx.core.widget.NestedScrollView>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

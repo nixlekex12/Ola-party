@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_rule_img" android:layout_width="275.0dp" android:layout_height="275.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_rule_tips_title" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="275.0dp" android:layout_height="18.0dp" android:layout_marginTop="7.0dp" android:maxLines="1" />
+    <com.yy.base.memoryrecycle.views.YYScrollView android:layout_width="275.0dp" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_rule_tips" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="275.0dp" android:layout_height="match_parent" android:layout_marginTop="3.0dp" />
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/channel_msg_content" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseBasicUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginStart="@dimen/basic_pc_msg_margin_start" app:theme_key="msg_text">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/title" android:background="@drawable/channel_msg_billboard_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_channel_billboard" android:drawablePadding="2.0dp" android:drawableStart="@drawable/icon_room_notice" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/channel_group_chat_title_text_size" android:textColor="#222222" android:id="@id/tv_c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginRight="10.0dp" android:maxWidth="190.0dp" android:lineSpacingExtra="3.0dp" android:layout_marginEnd="10.0dp" />
+    </com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

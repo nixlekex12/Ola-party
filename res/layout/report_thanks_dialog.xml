@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/dialog_background" android:paddingLeft="23.0dp" android:paddingTop="30.0dp" android:paddingRight="23.0dp" android:paddingBottom="28.0dp" android:layout_width="310.0dp" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textColor="#1b1b1b" android:id="@id/report_thanks_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_thanks" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffc102" android:id="@id/report_thanks_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ok" android:layout_below="@id/report_thanks_tv" android:layout_alignParentRight="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="17.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#4e3000" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/icon_btn_gift_week_more" android:layout_marginStart="1.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.weight.image.RoundImageView android:id="@id/action_icon" android:visibility="visible" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerCrop" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/action_svga" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_ffd700" android:gravity="center_vertical" android:id="@id/action_text" android:paddingLeft="3.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:layout_marginRight="5.0dp" android:text="@string/short_tips_gift_recharge" android:includeFontPadding="false" android:paddingStart="3.0dp" android:paddingEnd="3.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="5.0dp" />
+</merge>

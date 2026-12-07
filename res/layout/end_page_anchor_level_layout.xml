@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/levelIcon" android:layout_width="30.0dp" android:layout_height="30.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/levelNameTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:textAlignment="viewStart" android:layout_marginStart="4.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/ruleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_rules" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" android:layout_marginStart="4.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivRightArrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bg_anchor_level_arrow_rtl" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:background="#33d8d8d8" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="6.0dp" />
+    <com.yy.hiyo.channel.module.endpage.view.AnchorLevelItemView android:id="@id/timeLevelView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+    <com.yy.hiyo.channel.module.endpage.view.AnchorLevelItemView android:id="@id/fanLevelView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+    <com.yy.hiyo.channel.module.endpage.view.AnchorLevelItemView android:id="@id/beanLevelView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

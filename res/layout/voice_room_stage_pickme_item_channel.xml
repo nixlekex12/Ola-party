@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/voice_room_stage_item_channel" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svga_pm_picked" android:layout_width="50.0dp" android:layout_height="70.0dp" android:layout_marginTop="-40.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" app:loopCount="-1" />
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_pm_pick_status" android:visibility="invisible" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_pickme_picked" android:scaleType="centerCrop" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" app:border_color="@color/white" app:border_width="1.5dp" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/sv_result" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginTop="-9.0dp" android:layout_marginRight="-13.0dp" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_marginEnd="-13.0dp" android:layout_alignParentEnd="true" app:autoPlay="false" app:fillMode="Forward" app:loopCount="0" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_action" android:layout_width="32.0dp" android:layout_height="12.0dp" android:layout_marginTop="56.0dp" android:layout_centerHorizontal="true" android:scaleX="2.0" android:scaleY="2.0">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="6.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_pm_action" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:maxWidth="32.0dp" android:maxLines="1" android:lines="1" android:singleLine="true" android:layout_centerInParent="true" android:textAlignment="center" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

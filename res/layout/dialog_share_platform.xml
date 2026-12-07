@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="horizontal" android:id="@id/rvSharePlatform" android:background="@color/white" android:paddingTop="26.0dp" android:layout_width="match_parent" android:layout_height="110.0dp" app:from_source="dialog_share_platform" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

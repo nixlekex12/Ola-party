@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="210.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/lfphdi_layout" android:layout_width="match_parent" android:layout_height="200.0dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="36.0dp" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="10.0dp">
+            <com.yy.weight.image.RoundImageView android:id="@id/lfphdi_avatar" android:layout_width="24.0dp" android:layout_height="24.0dp" app:borderRadius="5.0dp" app:type="round" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#999999" android:ellipsize="end" android:id="@id/lfphdi_name_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_marginStart="5.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <View android:background="#e2e5eb" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp" />
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <View android:id="@id/lfphdi_bg_image" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_alignParentTop="true" />
+            <com.yy.weight.image.RoundImageView android:id="@id/lfphdi_logo" android:layout_width="78.0dp" android:layout_height="78.0dp" android:layout_marginTop="15.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" app:borderRadius="39.0dp" app:type="round" />
+            <View android:id="@id/lfphdi_type_logo" android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_alignBottom="@id/lfphdi_logo" android:layout_alignEnd="@id/lfphdi_logo" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_10dp" android:layout_below="@id/lfphdi_logo" android:layout_centerHorizontal="true">
+                <View android:background="@drawable/icon_follow_party_header_count" android:layout_width="@dimen/dist_10dp" android:layout_height="10.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#9a9a9a" android:ellipsize="end" android:id="@id/lfphdi_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_marginStart="@dimen/dist_3dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#9a9a9a" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="·" android:maxLines="1" android:lines="1" android:layout_marginStart="@dimen/dist_3dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textStyle="bold" android:textColor="#9a9a9a" android:ellipsize="end" android:id="@id/lfphdi_type_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_marginStart="@dimen/dist_3dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#333333" android:ellipsize="end" android:gravity="center" android:id="@id/lfphdi_name_two" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_15dp" android:maxLines="1" android:lines="1" android:layout_alignParentBottom="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

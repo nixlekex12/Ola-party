@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:background="@drawable/room_game_outline" android:layout_width="wrap_content" android:layout_height="@dimen/dist_30dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.RoundedImageView android:layout_gravity="center_vertical" android:id="@id/gameCover" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:layout_marginStart="@dimen/dist_4dp" app:round_radius="@dimen/dist_11dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textColor="@color/room_game_filter_tv" android:layout_gravity="center_vertical" android:id="@id/gameName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dist_6dp" android:layout_marginEnd="@dimen/dist_15dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bg_img" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="66.0dp" android:layout_marginBottom="66.0dp" android:src="@drawable/bg_mic_up_viewer_share" android:scaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/received_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="110.0dp" android:src="@drawable/channel_group_chat_bg_preview_msg_received" android:layout_marginStart="30.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/send_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:src="@drawable/channel_group_chat_bg_preview_msg_send" android:layout_marginEnd="30.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/received_iv" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/bottom_view" android:layout_width="match_parent" android:layout_height="66.0dp" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center_vertical" android:id="@id/back_tv" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="back" android:textAllCaps="true" android:layout_alignParentStart="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="#ffb802" android:gravity="center_vertical" android:id="@id/choose_tv" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="choose" android:textAllCaps="true" android:layout_alignParentEnd="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</merge>

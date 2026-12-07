@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/top_chart_latest_official_flag_tag_bg_color" />
+    <corners android:radius="@dimen/dist_5dp" />
+</shape>

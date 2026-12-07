@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/titleBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" app:leftTitle="@string/setting_security_center" />
+    <com.joyy.hiyo.setting.security.password.SecurityPasswordEntryView android:layout_width="match_parent" android:layout_height="58.0dp" />
+    <com.joyy.hiyo.setting.security.accountsecurity.AccountSecurityEntryView android:layout_width="match_parent" android:layout_height="58.0dp" />
+    <com.joyy.hiyo.setting.security.loginhistory.LoginHistoryEntryView android:layout_width="match_parent" android:layout_height="58.0dp" />
+    <com.joyy.hiyo.setting.security.device.ui.DeviceManageEntryView android:layout_width="match_parent" android:layout_height="58.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

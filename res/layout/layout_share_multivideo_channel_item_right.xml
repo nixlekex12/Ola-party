@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseSelfUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:maxWidth="212.0dp" />
+    <include android:tag="basic_background_tag" android:layout_width="@dimen/basic_pc_msg_max_width" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginEnd="40.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/butv_c" layout="@layout/pb_item_share_multivideo_card_right" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

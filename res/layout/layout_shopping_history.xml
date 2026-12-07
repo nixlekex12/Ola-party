@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/shape_dress_mall_shopping_cart_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="start|center" android:id="@id/shopping_history_title_tv" android:paddingTop="@dimen/dim15" android:paddingBottom="@dimen/dim15" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/shopping_history_title" android:textAlignment="viewStart" android:paddingStart="@dimen/dim15" android:paddingEnd="15.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="vertical" android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="dress_logs" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="parent" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

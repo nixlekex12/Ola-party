@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:minWidth="140.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/mRecyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" app:from_source="layout_bottom_meau_view" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_horizontal" android:background="@drawable/bg_ffffff_triangle" android:layout_width="10.0dp" android:layout_height="10.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

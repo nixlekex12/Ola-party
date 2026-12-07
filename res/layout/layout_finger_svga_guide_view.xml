@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.bubble.BubbleTextView android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/prop_guide_text_tv" android:padding="@dimen/dist_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="220.0dp" android:text="@string/tips_act_hight_light_guide" android:layout_marginStart="1.0dp" app:barrierDirection="bottom" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/fingerSvga" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="@dimen/dist_20dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/prop_guide_text_tv" app:loopCount="-1" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundConerImageView android:id="@id/iv_entry" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" android:layout_marginEnd="5.0dp" android:layout_alignParentStart="true" app:border_radius="12.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="105.0dp" android:text="asdasdasdas" android:maxLines="1" android:layout_centerVertical="true" android:layout_marginEnd="5.0dp" android:layout_toEndOf="@id/iv_entry" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

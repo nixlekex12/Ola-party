@@ -1,0 +1,6 @@
+com.duowan.sword.plugin.javaoom.JavaLeakPlugin
+com.duowan.sword.plugin.trace.TracePlugin
+com.duowan.sword.plugin.file.storage.cleaner.FileStorageCleanPlugin
+com.duowan.sword.plugin.file.storage.monitor.FileStorageMonitorPlugin
+com.duowan.sword.plugin.basicPerf.BasicPerfPlugin
+com.duowan.sword.plugin.monitor.base.MonitorBasePlugin

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:background="@drawable/shape_round_e6ffffff_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="6.0dp" android:paddingEnd="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/dist_28dp" android:layout_height="@dimen/dist_28dp" android:layout_marginTop="@dimen/dist_4dp" android:layout_marginBottom="@dimen/dist_4dp" android:src="@drawable/icon_room_recommended" android:layout_marginVertical="@dimen/dist_4dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="marquee" android:layout_gravity="center_vertical" android:id="@id/tv_content" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party3d_tips_official_recommend_popup" android:singleLine="true" android:layout_marginStart="@dimen/dist_4dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

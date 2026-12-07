@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/bg_faffffff_6dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvBtn" android:background="@drawable/bg_ffd202_ffab10_create" android:paddingTop="4.0dp" android:paddingBottom="@dimen/dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_create_team_up_room_channel_play" android:paddingStart="@dimen/dist_22dp" android:paddingEnd="@dimen/dist_8dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:background="@drawable/icon_teamup_card_create_left" android:layout_width="@dimen/dist_12dp" android:layout_height="@dimen/dist_12dp" android:layout_marginStart="@dimen/dist_7dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</merge>

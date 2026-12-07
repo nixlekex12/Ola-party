@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/sp0" android:layout_width="1.0dp" android:layout_height="1.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_double" android:background="@drawable/bg_coin_double" android:layout_width="160.0dp" android:layout_height="50.0dp" android:layout_marginRight="5.0dp" android:layout_marginEnd="5.0dp" app:layout_constraintRight_toLeftOf="@id/sp0">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bg_double_coins" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textColor="#ffffff" android:id="@id/tv_double" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_double" android:textAlignment="center" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_no_double" android:background="@drawable/bg_coin_no_double" android:layout_width="160.0dp" android:layout_height="50.0dp" android:layout_marginLeft="5.0dp" android:text="@string/btn_no_double" android:textAlignment="center" android:layout_marginStart="5.0dp" app:layout_constraintLeft_toRightOf="@id/sp0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_countdown" android:background="@drawable/bg_coin_clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" app:layout_constraintBottom_toBottomOf="@id/ll_double" app:layout_constraintRight_toLeftOf="@id/ll_double" app:layout_constraintTop_toTopOf="@id/ll_double" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingTop="7.5dp" android:paddingRight="15.0dp" android:paddingBottom="7.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="15.0dp" android:paddingEnd="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#666666" android:id="@id/tv_content" android:background="@drawable/bg_system_message" android:paddingLeft="9.0dp" android:paddingTop="6.0dp" android:paddingRight="9.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignWithParentIfMissing="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" android:layout_marginStart="45.0dp" android:layout_marginEnd="45.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

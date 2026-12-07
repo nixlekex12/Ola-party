@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/fl_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statuslayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_list" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_singers_page_channel" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+    <com.yy.hiyo.ktvtool.list.musiclibrary.singers.AZSidebar android:id="@id/sidebar" android:layout_width="20.0dp" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:id="@id/layout_letter" android:background="@drawable/shape_ffb504_3dp" android:visibility="gone" android:layout_width="56.0dp" android:layout_height="56.0dp" android:layout_centerInParent="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="22.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_letter" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_letter" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ktv_singers_hot_list_white" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

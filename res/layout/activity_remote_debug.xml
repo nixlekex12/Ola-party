@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/background_color" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" />
+    <com.yy.base.memoryrecycle.views.YYScrollView android:layout_width="match_parent" android:layout_height="match_parent" style="@style/common_scrollview">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYEditText android:textSize="@dimen/btn_middle_text_size" android:id="@id/game_download_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="远程地址:" style="@style/default_edit_style" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="horizontal-screen" android:textAlignment="center" />
+                <com.yy.weight.SwitchButton android:id="@id/remote_screen_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/btn_middle_text_size" android:textColor="@color/black" android:id="@id/hago_uid" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="uid" android:layout_weight="1.0" />
+                <com.yy.base.memoryrecycle.views.YYButton android:id="@id/copy_uid_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="copy" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYButton android:textSize="@dimen/btn_middle_text_size" android:id="@id/start_remote_debug" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="50.0dp" android:text="远程调试" style="@style/default_edit_style" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/black" android:id="@id/remote_debug_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0px" android:text="" android:textAlignment="center" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

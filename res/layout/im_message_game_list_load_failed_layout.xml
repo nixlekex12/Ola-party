@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/game_empty_refresh_layout" android:background="#ff4a6d" android:visibility="gone" android:layout_width="match_parent" android:layout_height="35.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#fff" android:gravity="center_vertical" android:id="@id/game_empty_tips_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_room_empty_game_list_tips" android:layout_centerInParent="true" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/loading_iv" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/icon_click_to_retry" android:layout_toRightOf="@id/game_empty_tips_tv" android:layout_toEndOf="@id/game_empty_tips_tv" />
+        <com.yy.base.memoryrecycle.views.YYProgressBar android:id="@id/loading_pb" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_toRightOf="@id/game_empty_tips_tv" android:layout_toEndOf="@id/game_empty_tips_tv" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</merge>

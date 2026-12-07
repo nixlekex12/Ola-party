@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/lockedLayout" layout="@layout/layout_screen_custom_bg_locked" />
+    <include android:id="@id/unlockLayout" layout="@layout/layout_screen_custom_bg_unlock" />
+</merge>

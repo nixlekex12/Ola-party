@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_cover" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/iv_black" android:background="#99000000" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/center" android:layout_width="1.0dp" android:layout_height="1.0dp" android:layout_centerInParent="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_movie" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="-6.0dp" android:src="@drawable/icon_screen_live_movie_blue" android:layout_above="@id/center" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:text="@string/screen_live_anchor_paused" android:layout_below="@id/iv_movie" android:layout_centerHorizontal="true" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar1" android:layout_width="26.0dp" android:layout_height="26.0dp" app:border_color="@color/white" app:border_width="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/ivAvatar2" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar2" android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginStart="6.0dp" app:border_color="@color/white" app:border_width="2.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ivAvatar1" app:layout_constraintTop_toTopOf="@id/ivAvatar1" />
+    <com.yy.weight.image.CircleImageView android:id="@id/ivSymbol" android:background="@drawable/bg_white_oval" android:layout_width="22.0dp" android:layout_height="22.0dp" app:border_color="@color/white" app:border_width="2.0dp" app:layout_constraintBottom_toBottomOf="@id/ivAvatar1" app:layout_constraintEnd_toStartOf="@id/ivAvatar2" app:layout_constraintStart_toEndOf="@id/ivAvatar1" app:layout_constraintTop_toTopOf="@id/ivAvatar1" />
+</merge>

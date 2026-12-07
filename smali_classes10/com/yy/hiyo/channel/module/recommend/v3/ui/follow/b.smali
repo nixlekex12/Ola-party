@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/FollowFloatView;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/FollowFloatView;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/b;->a:Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/FollowFloatView;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/b;->a:Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/FollowFloatView;
+
+    invoke-static {v0, p1}, Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/FollowFloatView;->hc(Lcom/yy/hiyo/channel/module/recommend/v3/ui/follow/FollowFloatView;Landroid/view/View;)V
+
+    return-void
+.end method

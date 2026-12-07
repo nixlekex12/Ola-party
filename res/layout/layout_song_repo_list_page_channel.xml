@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/status_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_list" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_song_repo_list_page_channel" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</merge>

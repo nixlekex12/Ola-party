@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="flag_icon_bottom_left">8.0dp</dimen>
+    <dimen name="flag_icon_bottom_right">0.0dp</dimen>
+    <dimen name="flag_icon_top_left">0.0dp</dimen>
+    <dimen name="flag_icon_top_right">8.0dp</dimen>
+</resources>

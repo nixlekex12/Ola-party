@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.emotion.base.gif.widget.GifRecyclerView android:id="@id/gif_gridView" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:cacheColorHint="@android:color/transparent" app:from_source="layout_emoticon_gif_result" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center" android:orientation="vertical" android:id="@id/rl_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerVertical="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#999999" android:ellipsize="end" android:gravity="center" android:id="@id/tv_error" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="65.0dp" android:layout_marginRight="65.0dp" android:maxLines="3" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_below="@id/tv_error" android:layout_centerHorizontal="true">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:src="@drawable/btn_retry" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#fffa4e6b" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Retry" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#999999" android:gravity="center" android:id="@id/tv_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/tips_gif_load_error_by_no_result" android:layout_centerInParent="true" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/fab_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginBottom="12.0dp" android:src="@drawable/btn_search" android:layout_alignParentBottom="true" />
+    <com.yy.weight.DotProgressBar android:id="@id/loading_view" android:padding="30.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_centerInParent="true" app:activeDotColor="#ff999999" app:dotSize="6.0dp" app:dotSpacing="6.0dp" app:inactiveDotsColor="#99999999" app:jumpSpeed="100" />
+</merge>

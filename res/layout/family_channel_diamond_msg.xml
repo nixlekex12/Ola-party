@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeRelativeLayout android:layout_gravity="center" android:background="@drawable/family_diamond_bg" android:padding="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="48.0dp" android:layout_marginEnd="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_avatar" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="@color/color_999999" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="3.0dp" android:layout_marginStart="6.0dp" android:layout_toEndOf="@id/iv_avatar" />
+</com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeRelativeLayout>

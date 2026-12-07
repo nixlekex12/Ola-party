@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/animator_view_1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-60.0dp" android:layout_marginRight="70.0dp" android:src="@drawable/home_card_animator_bg_1" android:layout_alignParentRight="true" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/animator_view_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-40.0dp" android:layout_marginRight="5.0dp" android:src="@drawable/home_card_animator_bg_2" android:layout_alignParentRight="true" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/animator_view_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-95.0dp" android:layout_marginRight="-120.0dp" android:src="@drawable/home_card_animator_bg_3" android:layout_alignParentRight="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

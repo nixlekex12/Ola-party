@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYEditText android:textSize="17.0sp" android:textColor="#ff0b0505" android:textColorHint="#ffcccccc" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/et_barrage" android:background="@null" android:paddingLeft="15.0dp" android:paddingTop="17.0dp" android:paddingBottom="17.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/team_game_chat_type_something" android:layout_weight="1.0" android:imeOptions="flagNoExtractUi" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="bottom" android:id="@id/iv_send" android:paddingLeft="15.0dp" android:paddingTop="13.0dp" android:paddingRight="15.0dp" android:paddingBottom="13.0dp" android:layout_width="60.0dp" android:layout_height="56.0dp" android:layout_marginLeft="20.0dp" android:src="@drawable/selector_barrage_send" />
+</merge>

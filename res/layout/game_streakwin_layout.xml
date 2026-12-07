@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/result_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.game.module.streakwin.ui.StreakWinShareView android:id="@id/share_content" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+    <com.yy.game.module.streakwin.ui.StreakWinShowView android:id="@id/share_content2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="65.0dp" android:layout_centerHorizontal="true" />
+    <com.yy.game.module.streakwin.ui.GameMasterView android:id="@id/game_master_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="48.0dp" android:layout_above="@id/count_down_second" layout="@layout/ic_share_box" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#aaaaaa" android:id="@id/count_down_second" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="36.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/progressDivide" android:layout_width="@dimen/dist_1dp" android:layout_height="@dimen/dist_1dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/leftSvgaImg" android:layout_width="200.0dp" android:layout_height="match_parent" app:autoPlay="true" app:layout_constraintEnd_toEndOf="@id/progressDivide" app:loopCount="-1" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/rightSvgaImg" android:layout_width="200.0dp" android:layout_height="match_parent" app:autoPlay="true" app:layout_constraintStart_toEndOf="@id/progressDivide" app:loopCount="-1" />
+</merge>

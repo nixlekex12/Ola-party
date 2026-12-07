@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/circleImg" android:layout_width="15.0dp" android:layout_height="15.0dp" app:border_color="@color/white" app:border_width="0.5dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/crownImg" android:layout_width="6.0dp" android:layout_height="6.0dp" android:src="@drawable/icon_ktv_crown_top" app:layout_constraintCircle="@id/circleImg" app:layout_constraintCircleAngle="315" app:layout_constraintCircleRadius="8.0dp" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

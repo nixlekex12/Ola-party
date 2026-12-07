@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYButton android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/envBtn" android:background="@drawable/login_phone_bg" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击切换环境"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

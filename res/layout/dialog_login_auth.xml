@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:paddingBottom="20.0dp" style="@style/DialogStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:src="@drawable/bg_login_auth_dialog_top" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/dla_close" android:background="@drawable/icon_login_auth_close" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#333333" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Link to Account" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#333333" android:gravity="center_horizontal" android:id="@id/dla_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/text_login_auth_olduser" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dla_ok" android:background="@drawable/login_phone_bg" android:layout_width="175.0dp" android:layout_height="35.0dp" android:layout_marginTop="25.0dp" android:text="@string/ok" android:contentDescription="dialog_ok_btn" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

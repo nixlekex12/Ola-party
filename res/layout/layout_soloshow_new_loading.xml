@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/lsnl_loading" android:layout_width="122.0dp" android:layout_height="122.0dp" app:autoPlay="true" app:clearsAfterStop="false" app:fillMode="Forward" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#000000" android:id="@id/lsnl_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:maxLines="1" android:singleLine="true" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

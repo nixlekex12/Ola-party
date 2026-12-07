@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/transparent" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <include android:id="@id/header" layout="@layout/layout_profile_header_v2" />
+        <com.yy.hiyo.user.profile.widget.ProfileTabLayout android:id="@id/newProfileTabs" android:layout_width="match_parent" android:layout_height="60.0dp" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.yy.hiyo.user.profile.widget.ProfileViewPager android:id="@id/newProfileViewPage" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <com.yy.appbase.ui.widget.status.LoadingStatusLayout android:id="@id/lsl_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/ll_bottom_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/stubGuestBottom" android:layout="@layout/layout_llyt_guest_bottom_v2" android:inflatedId="@id/llyt_guest_bottom" android:layout_width="match_parent" android:layout_height="60.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <ViewStub android:layout_gravity="end|bottom" android:id="@id/profile_post_stub" android:layout="@layout/layout_new_profile_post" android:inflatedId="@id/profilePost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_20dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_horizontal" android:id="@id/imRefresh" android:background="@drawable/profile_pull_refresh" android:layout_width="@dimen/dist_28dp" android:layout_height="@dimen/dist_28dp" android:layout_marginTop="52.0dp" android:scaleX="0.0" android:scaleY="0.0" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

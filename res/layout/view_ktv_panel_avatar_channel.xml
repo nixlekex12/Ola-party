@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/iv_cd_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ico_ktv_cd_bg" />
+    <com.yy.hiyo.ktvtool.widget.KTVCircleProgressBar android:layout_gravity="center" android:id="@id/circle_pb" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cpb_center_side_width="74.0dp" />
+    <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/iv_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

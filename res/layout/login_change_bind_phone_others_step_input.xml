@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_change_bind_most_use_phone_model" />
+    <androidx.appcompat.widget.AppCompatEditText android:textSize="14.0sp" android:textColor="#ff000000" android:textColorHint="#ffc8ccd1" android:gravity="start|center" android:id="@id/input" android:background="@null" android:layout_width="match_parent" android:layout_height="45.0dp" android:hint="@string/login_please_enter_the_account_id" android:maxLines="1" android:digits="0123456789" android:inputType="text" android:textCursorDrawable="@drawable/color_edit_cursor" android:textAlignment="viewStart" />
+    <View android:id="@id/line" android:background="#e2e5eb" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintBottom_toBottomOf="@id/input" />
+</LinearLayout>

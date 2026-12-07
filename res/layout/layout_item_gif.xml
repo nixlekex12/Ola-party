@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="77.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/mGifView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/mClickLayout" android:background="@drawable/selector_git_press" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

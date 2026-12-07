@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/login_change_bind_new_phone_tittle" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffa300" android:background="#fffff9df" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/login_change_bind_new_phone_tips" app:radius="5.0dp" />
+    <com.yy.hiyo.login.phone.views.PhoneNumberItem android:id="@id/phoneNumItem" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+    <com.yy.hiyo.login.phone.views.PhoneCodeItem android:id="@id/phoneCodeItem" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+    <View android:id="@id/space" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/login_next_btn_text" android:gravity="center" android:layout_gravity="bottom" android:id="@id/nextBtn" android:background="@drawable/login_next_btn" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="10.0dp" android:text="@string/tips_complete" />
+</LinearLayout>

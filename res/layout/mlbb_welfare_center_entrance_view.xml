@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="@dimen/dist_30dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/clickLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignEnd="@id/tvTitle" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#f43a3a" android:gravity="center" android:id="@id/tvTitle" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="@dimen/dist_20dp" android:text="@string/welfare_center_entrance_title" android:includeFontPadding="false" android:layout_centerVertical="true" android:paddingStart="@dimen/dist_18dp" android:paddingEnd="@dimen/dist_9dp" android:layout_marginStart="12.0dp" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/tvIcon" android:visibility="invisible" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:src="@drawable/icon_welfare_center" android:layout_centerVertical="true" app:autoPlay="false" />
+</merge>

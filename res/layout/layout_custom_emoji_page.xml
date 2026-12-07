@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/mCustomEmijoRcv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="15.0dp" android:layout_marginEnd="15.0dp" app:from_source="layout_custom_emoji_page" />
+    <ViewStub android:id="@id/mEmojiEmptyView" android:layout="@layout/layout_emoji_empty_tab" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.weight.DotProgressBar android:layout_gravity="center" android:id="@id/mEmojiLoadingView" android:padding="30.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" app:activeDotColor="#ff999999" app:dotSize="6.0dp" app:dotSpacing="6.0dp" app:inactiveDotsColor="#99999999" app:jumpSpeed="100" />
+</merge>

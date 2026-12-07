@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout style="@style/DialogStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout style="@style/DialogStyle">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_marginBottom="18.0dp" style="@style/DialogContentLayoutStyle">
+            <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/message" style="@style/DialogTitleMsgText" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="19.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/btn_ok" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="@style/Dialog_Right_Button_Style" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/close_icon" android:padding="8.0dp" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/ico_pop_close" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

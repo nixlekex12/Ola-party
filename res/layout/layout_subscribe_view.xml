@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/shape_im_subscribe" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="7.0dp" android:layout_marginEnd="7.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.5sp" android:textColor="@color/color_333333" android:layout_gravity="start|center" android:id="@id/mSubscribeDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dp" android:text="@string/title_im_subscribe_tip" android:paddingStart="8.0dp" />
+    <com.yy.im.module.room.SimpleMessageFollowView android:gravity="center" android:layout_gravity="end|center" android:id="@id/follow_view" android:layout_width="wrap_content" android:layout_height="24.0dp" android:minWidth="44.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" android:layout_marginEnd="23.0dp" app:follow_text_size="10.0sp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|center" android:id="@id/mSuscribeClose" android:background="@drawable/im_subscribe_close" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginEnd="5.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

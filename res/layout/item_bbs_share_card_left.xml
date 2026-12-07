@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/contentLayout" android:background="@drawable/shape_bbs_share_card_left" android:layout_width="210.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_bbs_share_content" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,177 @@
+.class public final Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;
+.super Lcom/yy/im/module/room/holder/ChatBaseHolder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder$a;
+    }
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder$a;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# instance fields
+.field private gid:Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder$a;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder$a;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sput-object v0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->Companion:Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder$a;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/View;Lcom/yy/hiyo/mvp/base/h;)V
+    .locals 1
+    .param p1    # Landroid/view/View;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/yy/hiyo/mvp/base/h;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "itemView"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "mvpContext"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0, p1, p2}, Lcom/yy/im/module/room/holder/ChatBaseHolder;-><init>(Landroid/view/View;Lcom/yy/hiyo/mvp/base/h;)V
+
+    const-string p2, ""
+
+    iput-object p2, p0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->gid:Ljava/lang/String;
+
+    new-instance p2, Lcom/yy/im/module/room/holder/z;
+
+    invoke-direct {p2, p0}, Lcom/yy/im/module/room/holder/z;-><init>(Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;)V
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method
+
+.method private static final _init_$lambda$0(Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;Landroid/view/View;)V
+    .locals 0
+
+    const-string p1, "this$0"
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Lcom/yy/im/module/room/holder/l;->getEventCallback()Lcom/yy/im/module/room/refactor/a;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    iget-object p0, p0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->gid:Ljava/lang/String;
+
+    invoke-virtual {p1, p0}, Lcom/yy/im/module/room/refactor/a;->p(Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static synthetic s(Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;Landroid/view/View;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->_init_$lambda$0(Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;Landroid/view/View;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getGid()Ljava/lang/String;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->gid:Ljava/lang/String;
+
+    return-object v0
+.end method
+
+.method public bridge synthetic onStartAnimation(Lcom/yy/base/memoryrecycle/views/g;Landroid/view/animation/Animation;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/yy/base/memoryrecycle/views/f;->a(Lcom/yy/base/memoryrecycle/views/g$a;Lcom/yy/base/memoryrecycle/views/g;Landroid/view/animation/Animation;)V
+
+    return-void
+.end method
+
+.method public setData(Lcom/yy/im/model/a;)V
+    .locals 1
+    .param p1    # Lcom/yy/im/model/a;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "data"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lcom/yy/appbase/ui/adapter/BaseItemBinder$ViewHolder;->setData(Ljava/lang/Object;)V
+
+    iget-object p1, p1, Lcom/yy/im/model/a;->a:Lcom/yy/appbase/data/ImMessageDBBean;
+
+    invoke-virtual {p1}, Lcom/yy/appbase/data/ImMessageDBBean;->getGameId()Ljava/lang/String;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    iput-object p1, p0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->gid:Ljava/lang/String;
+
+    :cond_0
+    return-void
+.end method
+
+.method public bridge synthetic setData(Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Lcom/yy/im/model/a;
+
+    invoke-virtual {p0, p1}, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->setData(Lcom/yy/im/model/a;)V
+
+    return-void
+.end method
+
+.method public final setGid(Ljava/lang/String;)V
+    .locals 1
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Lcom/yy/im/module/room/holder/ChatCreateTeamUpChannelTipHolder;->gid:Ljava/lang/String;
+
+    return-void
+.end method

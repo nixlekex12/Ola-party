@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ff0b0505" android:gravity="start|center" android:layout_gravity="center" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="75.0dp" android:text="@string/title_liked_post" android:drawablePadding="16.0dp" android:drawableStart="@drawable/bbs_my_liked_entry" android:drawableEnd="@drawable/icon_arrow_right_rotated" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_f3f3f3" android:layout_width="match_parent" android:layout_height="7.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

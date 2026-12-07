@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/contentBg" android:background="@drawable/bbs_detail_video_shadow_bottom" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignTop="@id/contentLayout" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/contentLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="72.0dp" android:layout_alignParentBottom="true">
+        <com.yy.hiyo.bbs.bussiness.post.postdetail.v2.widget.PostDetailUserInfoView android:id="@id/postDetailBottomUserView" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="@dimen/dist_10dp" />
+        <com.yy.hiyo.bbs.bussiness.post.postitem.view.section.TextSectionView android:id="@id/textSectionView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_8dp" android:layout_marginStart="@dimen/post_left_margin" android:layout_marginEnd="@dimen/post_right_margin" />
+        <com.yy.hiyo.bbs.bussiness.post.postitem.view.basic.FamilyGroupView android:id="@id/familyGroupView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp" android:layout_marginBottom="@dimen/dp_4" android:layout_marginStart="@dimen/post_left_margin" android:layout_marginEnd="@dimen/post_left_margin" />
+        <com.yy.hiyo.bbs.bussiness.post.postitem.view.basic.TagView android:id="@id/tagView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/post_tag_margin_top" android:layout_marginBottom="@dimen/dist_15dp" android:layout_marginStart="@dimen/post_left_margin" android:layout_marginEnd="@dimen/post_left_margin" />
+        <com.yy.hiyo.bbs.bussiness.post.postitem.view.basic.TagViewNewVideoPostDetail android:id="@id/tagNewStyleView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp" android:layout_marginBottom="@dimen/dist_15dp" android:layout_marginStart="@dimen/post_left_margin" android:layout_marginEnd="@dimen/post_left_margin" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

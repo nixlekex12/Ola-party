@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/bgImg" android:background="@drawable/icon_drift_bottle_system_bg" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/contentTv" app:layout_constraintEnd_toEndOf="@id/contentTv" app:layout_constraintStart_toStartOf="@id/contentTv" app:layout_constraintTop_toTopOf="@id/contentTv" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/contentTv" android:paddingTop="@dimen/dist_24dp" android:paddingBottom="@dimen/dist_10dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="43.0dp" android:paddingEnd="@dimen/dist_28dp" android:layout_marginStart="@dimen/dist_10dp" android:layout_marginEnd="@dimen/dist_10dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

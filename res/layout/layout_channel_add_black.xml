@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.channel.component.setting.view.ChannelMemberTopBar android:id="@id/black_list_topbar" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/placeholder_view" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/channel_black_setting__select_statusLayout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/channel_black_setting__select_data" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_channel_add_black" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

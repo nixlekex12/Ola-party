@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/ChannelSearchWindow;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/ChannelSearchWindow;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/e;->a:Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/ChannelSearchWindow;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/e;->a:Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/ChannelSearchWindow;
+
+    invoke-static {v0, p1}, Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/ChannelSearchWindow;->wc(Lcom/yy/hiyo/channel/component/familygroup/familycall/serarch/ChannelSearchWindow;Landroid/view/View;)V
+
+    return-void
+.end method

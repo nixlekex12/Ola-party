@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="先选择host" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/setting_item_selector" android:layout_below="@id/ll_clear_cache" style="@style/style_setting_item">
+        <RadioGroup android:orientation="horizontal" android:id="@id/rg_uri_setting" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:textColor="@color/btn_text_color" android:id="@id/rb_url_baidu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="baidu" />
+            <RadioButton android:textColor="@color/btn_text_color" android:id="@id/rb_uri_google" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="google" />
+            <RadioButton android:textColor="@color/btn_text_color" android:id="@id/rb_uri_sina" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="sina" />
+        </RadioGroup>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_get_host" android:background="@drawable/setting_item_selector" android:layout_marginTop="1.0px" android:layout_below="@id/ll_clear_cache" style="@style/style_setting_item">
+        <com.yy.base.memoryrecycle.views.YYTextView android:text="get host" style="@style/style_setting_item_text" />
+        <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_host_error" android:background="@drawable/setting_item_selector" android:layout_marginTop="1.0px" android:layout_below="@id/ll_clear_cache" style="@style/style_setting_item">
+        <com.yy.base.memoryrecycle.views.YYTextView android:text="on host error" style="@style/style_setting_item_text" />
+        <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_host_success" android:background="@drawable/setting_item_selector" android:layout_marginTop="1.0px" android:layout_below="@id/ll_clear_cache" style="@style/style_setting_item"> layout_cdn_test_page.xml 
+        <com.yy.base.memoryrecycle.views.YYTextView android:text="on host success" style="@style/style_setting_item_text" />
+        <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

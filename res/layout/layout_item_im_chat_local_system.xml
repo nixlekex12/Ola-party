@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:id="@id/rootView" android:paddingLeft="45.0dp" android:paddingTop="7.5dp" android:paddingRight="45.0dp" android:paddingBottom="7.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="45.0dp" android:paddingEnd="45.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.im.ui.widget.ImTimeTextView android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#666666" android:id="@id/tv_content" android:background="@drawable/bg_system_message" android:paddingLeft="15.0dp" android:paddingTop="6.0dp" android:paddingRight="15.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_time" android:layout_centerHorizontal="true" android:layout_alignWithParentIfMissing="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

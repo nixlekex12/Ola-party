@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#000000" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_influence_title" android:layout_marginStart="@dimen/dist_15dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#999999" android:gravity="center" android:id="@id/tvTitleNum" android:background="@drawable/shape_profile_bg_title_num" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="18.0dp" android:minHeight="14.0dp" android:fontFamily="sans-serif" android:layout_marginStart="5.0dp" app:layout_constraintBaseline_toBaselineOf="@id/tvTitle" app:layout_constraintStart_toEndOf="@id/tvTitle" />
+</merge>

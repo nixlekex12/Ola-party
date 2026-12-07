@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:clickable="true" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/ll_gift_container" android:clipChildren="true" android:layout_width="43.0dp" android:layout_height="43.0dp" android:layout_alignParentLeft="true" android:layout_alignParentStart="true">
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/bg_bubble_svga" android:layout_width="49.0dp" android:layout_height="49.0dp" android:layout_marginTop="-3.0dp" android:layout_marginStart="-3.0dp" app:loopCount="1" />
+        <com.yy.weight.rclayout.RCRelativeLayout android:layout_gravity="center" android:id="@id/rc_layout" android:layout_width="30.0dp" android:layout_height="30.0dp">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_gift" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_gift_box" android:scaleType="centerInside" android:layout_centerInParent="true" />
+        </com.yy.weight.rclayout.RCRelativeLayout>
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/gift_box_svga" android:visibility="visible" android:layout_width="30.0dp" android:layout_height="30.0dp" app:loopCount="0" />
+        <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/gift_anim" android:visibility="visible" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="end|top" android:id="@id/gift_red_dot" android:background="@drawable/common_red_dot" android:visibility="gone" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginTop="@dimen/dist_5dp" android:layout_alignTop="@id/ll_gift_container" android:layout_alignRight="@id/ll_gift_container" android:layout_marginEnd="9.0dp" android:layout_alignEnd="@id/ll_gift_container" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end|top" android:id="@id/gift_unread_red_dot" android:background="@drawable/common_red_dot" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginLeft="23.0dp" android:layout_marginTop="@dimen/dist_5dp" android:layout_alignTop="@id/ll_gift_container" android:layout_marginStart="23.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

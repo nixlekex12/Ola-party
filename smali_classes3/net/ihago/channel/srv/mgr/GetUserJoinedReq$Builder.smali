@@ -1,0 +1,155 @@
+.class public final Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;
+.super Lcom/squareup/wire/Message$Builder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/ihago/channel/srv/mgr/GetUserJoinedReq;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/squareup/wire/Message$Builder<",
+        "Lnet/ihago/channel/srv/mgr/GetUserJoinedReq;",
+        "Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public return_common_channels:Z
+
+.field public return_roles:Z
+
+.field public selector:Lbiz/CInfo;
+
+.field public sort_type:I
+
+.field public uid:J
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/squareup/wire/Message$Builder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic build()Lcom/squareup/wire/Message;
+    .locals 1
+
+    invoke-virtual {p0}, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->build()Lnet/ihago/channel/srv/mgr/GetUserJoinedReq;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public build()Lnet/ihago/channel/srv/mgr/GetUserJoinedReq;
+    .locals 8
+
+    new-instance v7, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq;
+
+    iget-object v1, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->selector:Lbiz/CInfo;
+
+    iget-wide v2, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->uid:J
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    iget-boolean v0, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->return_roles:Z
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v3
+
+    iget-boolean v0, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->return_common_channels:Z
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v4
+
+    iget v0, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->sort_type:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    invoke-super {p0}, Lcom/squareup/wire/Message$Builder;->buildUnknownFields()Lokio/ByteString;
+
+    move-result-object v6
+
+    move-object v0, v7
+
+    invoke-direct/range {v0 .. v6}, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq;-><init>(Lbiz/CInfo;Ljava/lang/Long;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lokio/ByteString;)V
+
+    return-object v7
+.end method
+
+.method public return_common_channels(Ljava/lang/Boolean;)Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->return_common_channels:Z
+
+    return-object p0
+.end method
+
+.method public return_roles(Ljava/lang/Boolean;)Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    iput-boolean p1, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->return_roles:Z
+
+    return-object p0
+.end method
+
+.method public selector(Lbiz/CInfo;)Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;
+    .locals 0
+
+    iput-object p1, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->selector:Lbiz/CInfo;
+
+    return-object p0
+.end method
+
+.method public sort_type(Ljava/lang/Integer;)Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iput p1, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->sort_type:I
+
+    return-object p0
+.end method
+
+.method public uid(Ljava/lang/Long;)Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;
+    .locals 2
+
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lnet/ihago/channel/srv/mgr/GetUserJoinedReq$Builder;->uid:J
+
+    return-object p0
+.end method

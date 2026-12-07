@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="32.0sp" android:textStyle="bold" android:textColor="@color/color_0b0505" android:ellipsize="end" android:gravity="start|center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/title_discover" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:textDirection="locale" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/rightTopSearchV" android:visibility="gone" android:layout_width="@dimen/dist_28dp" android:layout_height="@dimen/dist_28dp" android:src="@drawable/ic_search_whole" android:layout_marginEnd="15.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/myInfluenceIv" android:layout_width="@dimen/dist_28dp" android:layout_height="@dimen/dist_28dp" android:src="@drawable/icon_my_influence" android:scaleType="centerCrop" />
+</merge>

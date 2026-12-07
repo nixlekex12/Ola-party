@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="66.0dp">
+        <com.yy.weight.bubble.BubbleRelativeLayout android:gravity="center" android:orientation="vertical" android:layout_width="180.0dp" android:layout_height="66.0dp" android:layout_marginRight="10.0dp" android:layout_marginEnd="10.0dp" app:bb_arrowDirection="Right" app:bb_arrowPosPolicy="TargetCenter" app:bb_cornerRadius="5.0dp" app:bb_fillColor="@color/color_24BDF9">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0dp" android:textColor="@color/white" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="7.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="7.0dp" android:maxWidth="224.0dp" android:text="@string/tips_speed_up" android:maxLines="3" android:includeFontPadding="false" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+        </com.yy.weight.bubble.BubbleRelativeLayout>
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center_vertical" android:layout_width="45.0dp" android:layout_height="42.0dp">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="45.0dp" android:layout_height="42.0dp" android:src="@drawable/icon_kaihei_link_bg" />
+            <com.yy.weight.rclayout.RCRelativeLayout android:id="@id/rl_kaihei_Layout" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:round_as_circle="true">
+                <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_kaihei_circle" android:background="@color/color_008BFF" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </com.yy.weight.rclayout.RCRelativeLayout>
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_kaihei_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:src="@drawable/icon_kaihei_link" android:layout_centerVertical="true" android:alpha="0.5" android:layout_marginEnd="5.0dp" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/bg_ffffff_10dp" android:paddingBottom="30.0dp" android:layout_width="310.0dp" android:layout_height="wrap_content" android:paddingStart="30.0dp" android:paddingEnd="30.0dp">
+        <TimePicker android:id="@id/timePicker" android:layout_width="match_parent" android:layout_height="wrap_content" android:timePickerMode="spinner" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#050505" android:gravity="center" android:id="@id/btnCancel" android:background="@drawable/bg_e2e5eb_stroke_corner_5" android:layout_width="0.0dp" android:layout_height="45.0dp" android:text="@string/cancel" app:layout_constraintEnd_toStartOf="@id/btnOk" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/timePicker" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#050505" android:gravity="center" android:id="@id/btnOk" android:background="@drawable/bg_ffef16_5dp" android:layout_width="0.0dp" android:layout_height="45.0dp" android:text="@string/btn_confirm" android:layout_marginStart="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/btnCancel" app:layout_constraintTop_toTopOf="@id/btnCancel" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

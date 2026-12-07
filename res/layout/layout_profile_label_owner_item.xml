@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/cardLabel" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textColor="@color/color_333333" android:gravity="center" android:id="@id/tvGuestText" android:background="@drawable/shape_profile_bg_label" android:layout_width="wrap_content" android:layout_height="22.0dp" android:includeFontPadding="false" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_10dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/iconLayout" android:background="@drawable/shape_profile_bg_label" android:visibility="gone" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/icon" android:layout_width="@dimen/dist_7dp" android:layout_height="@dimen/dist_11dp" android:src="@drawable/icon_expand" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

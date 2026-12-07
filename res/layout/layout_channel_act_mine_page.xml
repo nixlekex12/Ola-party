@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rvList" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_channel_act_mine_page" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="bottom" android:id="@id/createLayout" android:background="#fff" android:visibility="gone" android:layout_width="match_parent" android:layout_height="75.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/refreshLayout">
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/btnCreate" android:background="@drawable/bg_ffef16_corner_5" android:layout_width="match_parent" android:layout_height="45.0dp" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivCreatePre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ca_icon_create_pre" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="@id/btnCreate" app:layout_constraintEnd_toStartOf="@id/tvCreate" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="@id/btnCreate" app:layout_constraintTop_toTopOf="@id/btnCreate" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#0b0505" android:id="@id/tvCreate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ca_create_btn_text" app:layout_constraintBottom_toBottomOf="@id/btnCreate" app:layout_constraintEnd_toEndOf="@id/btnCreate" app:layout_constraintStart_toEndOf="@id/ivCreatePre" app:layout_constraintTop_toTopOf="@id/btnCreate" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/worksTitleBar" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/workStatusLayout" android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/worksRecyclerview" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_ktv_works_list" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

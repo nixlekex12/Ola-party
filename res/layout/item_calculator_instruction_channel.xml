@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/circle_999999" android:layout_width="4.0dp" android:layout_height="4.0dp" android:layout_marginTop="8.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#999999" android:gravity="start" android:id="@id/tv_instruction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="9.0dp" android:textAlignment="viewStart" android:layout_marginStart="9.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

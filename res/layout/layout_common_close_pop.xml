@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleLinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/bubbleContainer" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/tv_tips" android:layout_width="134.0dp" android:layout_height="wrap_content" android:text="@string/an_error_occurred" android:layout_marginEnd="10.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_close_circle" />
+</com.yy.weight.bubble.BubbleLinearLayout>

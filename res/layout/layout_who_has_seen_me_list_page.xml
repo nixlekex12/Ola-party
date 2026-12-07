@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/root_view" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/status_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recycler_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" app:from_source="layout_who_has_seen_me_list_page" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/no_data_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="202.0dp" android:layout_height="162.0dp" android:layout_marginTop="100.0dp" android:src="@drawable/default_no_data" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_12dp" android:text="@string/tips_has_no_person_has_seen_me" android:layout_marginStart="@dimen/dp_40" android:layout_marginEnd="@dimen/dp_40" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_no_data_btn" android:background="@drawable/shape_ffc102_24" android:layout_width="wrap_content" android:layout_height="28.0dp" android:layout_marginTop="20.0dp" android:text="@string/btn_visit_others" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

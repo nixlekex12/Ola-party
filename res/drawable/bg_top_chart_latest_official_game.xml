@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/top_chart_latest_official_flag_tag_bg_color" />
+    <corners android:topLeftRadius="@dimen/flag_icon_top_left" android:topRightRadius="@dimen/flag_icon_top_right" android:bottomLeftRadius="@dimen/flag_icon_bottom_left" android:bottomRightRadius="@dimen/flag_icon_bottom_right" />
+</shape>

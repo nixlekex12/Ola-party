@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/select_chat_bg_20" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/color_ffc102" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_chat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_chat" android:drawableLeft="@drawable/ico_chat" android:drawablePadding="5.0dp" android:drawableStart="@drawable/ico_chat" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

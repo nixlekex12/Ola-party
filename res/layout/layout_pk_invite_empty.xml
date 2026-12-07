@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/color_40ffffff" android:gravity="center" android:layout_gravity="center" android:background="@color/transparent" android:paddingTop="11.0dp" android:paddingBottom="40.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tips_pk_invte_panel_user_empty" android:drawableTop="@drawable/default_no_data_black" android:drawablePadding="2.0dp" android:paddingStart="50.0dp" android:paddingEnd="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

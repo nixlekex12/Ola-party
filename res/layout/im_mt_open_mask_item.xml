@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/imTv" android:background="@drawable/bg_open_mask_im_msg" android:paddingTop="@dimen/dp_10" android:paddingBottom="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="62.0dp" android:text="@string/tip_mask_match_open_mask_im" android:paddingStart="@dimen/dist_60dp" android:paddingEnd="@dimen/dist_15dp" android:layout_marginStart="@dimen/dist_10dp" android:layout_marginEnd="@dimen/dist_10dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:background="@drawable/icon_open_mask_im" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginStart="15.0dp" app:layout_constraintBottom_toBottomOf="@id/imTv" app:layout_constraintStart_toStartOf="@id/imTv" app:layout_constraintTop_toTopOf="@id/imTv" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

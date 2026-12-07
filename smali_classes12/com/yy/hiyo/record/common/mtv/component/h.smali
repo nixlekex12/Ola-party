@@ -1,0 +1,40 @@
+.class public final synthetic Lcom/yy/hiyo/record/common/mtv/component/h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/hiyo/record/common/mtv/component/j;
+
+.field public final synthetic b:Lcom/yy/hiyo/record/data/MusicInfo;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/hiyo/record/common/mtv/component/j;Lcom/yy/hiyo/record/data/MusicInfo;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/record/common/mtv/component/h;->a:Lcom/yy/hiyo/record/common/mtv/component/j;
+
+    iput-object p2, p0, Lcom/yy/hiyo/record/common/mtv/component/h;->b:Lcom/yy/hiyo/record/data/MusicInfo;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/yy/hiyo/record/common/mtv/component/h;->a:Lcom/yy/hiyo/record/common/mtv/component/j;
+
+    iget-object v1, p0, Lcom/yy/hiyo/record/common/mtv/component/h;->b:Lcom/yy/hiyo/record/data/MusicInfo;
+
+    invoke-static {v0, v1, p1}, Lcom/yy/hiyo/record/common/mtv/component/j;->v(Lcom/yy/hiyo/record/common/mtv/component/j;Lcom/yy/hiyo/record/data/MusicInfo;Landroid/view/View;)V
+
+    return-void
+.end method

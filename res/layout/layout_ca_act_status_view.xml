@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/timeIcon" android:visibility="gone" android:layout_width="@dimen/dist_10dp" android:layout_height="@dimen/dist_10dp" android:src="@drawable/discover_activity_time_icon" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="@color/white" android:id="@id/startTime" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/timeIcon" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/stateIcon" android:background="@drawable/circle_2df78a" android:layout_width="@dimen/dist_6dp" android:layout_height="@dimen/dist_6dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#2df78a" android:id="@id/actStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/stateIcon" app:layout_constraintTop_toTopOf="parent" />
+</merge>

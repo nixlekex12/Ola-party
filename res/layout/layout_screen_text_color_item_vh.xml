@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/fes_bg_text_item" android:layout_width="26.0dp" android:layout_height="26.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.NiceImageView android:layout_gravity="center" android:id="@id/ivIcon" android:layout_width="23.0dp" android:layout_height="23.0dp" android:src="@color/black" app:corner_radius="5.0dp" app:is_cover_src="false" app:outer_border_color="@color/white" app:outer_border_width="1.5dp" />
+    <com.yy.weight.image.NiceImageView android:layout_gravity="center" android:id="@id/ivIconMask" android:layout_width="23.0dp" android:layout_height="23.0dp" android:src="#99000000" app:corner_radius="5.0dp" app:is_cover_src="false" app:outer_border_color="@color/transparent" app:outer_border_width="1.5dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/ivLocked" android:layout_width="10.0dp" android:layout_height="12.0dp" android:src="@drawable/fes_icon_locked" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

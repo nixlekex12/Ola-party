@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleLinearLayout android:gravity="center" android:id="@id/user_leave_tip_layout" android:visibility="gone" android:layout_width="176.0dp" android:layout_height="56.0dp" app:bb_arrowDirection="Up" app:bb_arrowPosPolicy="TargetCenter" app:bb_cornerRadius="3.0dp" app:bb_fillColor="#ff4c4c4c"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:background="@drawable/game_result_user_leave_tip_icon" android:layout_width="44.0dp" android:layout_height="42.0dp" android:layout_marginLeft="8.0dp" android:layout_marginStart="8.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="start|center" android:id="@id/user_leave_tip_text" android:layout_width="112.0dp" android:layout_height="32.0dp" android:layout_marginLeft="5.0dp" android:maxLines="2" android:layout_marginStart="5.0dp" app:autoSizeMaxTextSize="13.0sp" app:autoSizeMinTextSize="9.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+</com.yy.weight.bubble.BubbleLinearLayout>

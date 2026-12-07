@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/share_to_friend_platform_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll" />
+        <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/share_to_friend_sliding_tabbar" android:background="@color/white" android:layout_width="match_parent" android:layout_height="42.0dp" app:tl_indicator_color="#ffc102" app:tl_indicator_height="3.0dp" app:tl_indicator_width="30.0dp" app:tl_tab_padding="0.0dp" app:tl_tab_start_padding="0.0dp" app:tl_textAllCaps="false" app:tl_textBold="SELECT" app:tl_textMarginEnd="15.0dp" app:tl_textMarginStart="15.0dp" app:tl_textSelectColor="#ffc102" app:tl_textSelectSize="14.0sp" app:tl_textUnselectColor="#999999" app:tl_textUnselectSize="12.0sp" />
+        <com.yy.base.memoryrecycle.views.YYView android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.yy.weight.viewpager.YYViewPager android:id="@id/share_to_friend_content" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

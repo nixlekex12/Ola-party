@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:gravity="center_vertical" android:id="@id/toolBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" app:contentInsetLeft="0.0dp" app:contentInsetStart="0.0dp" app:contentInsetStartWithNavigation="0.0dp" app:navigationIcon="@drawable/icon_nav_back_white" app:titleTextColor="#0b0505" />
+    <com.yy.hiyo.channel.component.youtubeshare.search.SearchWebViewPage android:id="@id/wv_share_player" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/toolBar" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

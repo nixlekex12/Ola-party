@@ -1,0 +1,42 @@
+.class Lcom/yy/gslbsdk/flow/b$a;
+.super Ljava/util/TimerTask;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/gslbsdk/flow/b;->f()I
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/yy/gslbsdk/flow/b;
+
+
+# direct methods
+.method constructor <init>(Lcom/yy/gslbsdk/flow/b;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/gslbsdk/flow/b$a;->a:Lcom/yy/gslbsdk/flow/b;
+
+    invoke-direct {p0}, Ljava/util/TimerTask;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/gslbsdk/flow/b$a;->a:Lcom/yy/gslbsdk/flow/b;
+
+    invoke-static {v0}, Lcom/yy/gslbsdk/flow/b;->a(Lcom/yy/gslbsdk/flow/b;)V
+
+    return-void
+.end method

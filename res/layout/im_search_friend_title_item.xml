@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:tag="layout/im_search_friend_title_item_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/div" android:tag="binding_1" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/common_color_15" android:gravity="center_vertical" android:id="@id/tv_title" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginLeft="15.0dp" android:layout_marginStart="15.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

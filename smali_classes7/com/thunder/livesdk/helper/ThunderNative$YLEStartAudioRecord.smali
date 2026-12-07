@@ -1,0 +1,76 @@
+.class Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;
+.super Lcom/thunder/livesdk/helper/ThunderNative$YLEBase;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/thunder/livesdk/helper/ThunderNative;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "YLEStartAudioRecord"
+.end annotation
+
+
+# instance fields
+.field private fileName:Ljava/lang/String;
+
+.field private quality:I
+
+.field private sampleRate:I
+
+.field private saverMode:I
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;III)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lcom/thunder/livesdk/helper/ThunderNative$YLEBase;-><init>(Lcom/thunder/livesdk/helper/ThunderNative$1;)V
+
+    const/16 v0, 0x94
+
+    iput v0, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEBase;->event:I
+
+    iput-object p1, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->fileName:Ljava/lang/String;
+
+    iput p2, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->saverMode:I
+
+    iput p3, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->sampleRate:I
+
+    iput p4, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->quality:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public marshall()[B
+    .locals 1
+
+    iget-object v0, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->fileName:Ljava/lang/String;
+
+    invoke-virtual {p0, v0}, Lcom/thunder/livesdk/helper/Marshallable;->pushString16(Ljava/lang/String;)V
+
+    iget v0, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->saverMode:I
+
+    invoke-virtual {p0, v0}, Lcom/thunder/livesdk/helper/Marshallable;->pushInt(I)V
+
+    iget v0, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->sampleRate:I
+
+    invoke-virtual {p0, v0}, Lcom/thunder/livesdk/helper/Marshallable;->pushInt(I)V
+
+    iget v0, p0, Lcom/thunder/livesdk/helper/ThunderNative$YLEStartAudioRecord;->quality:I
+
+    invoke-virtual {p0, v0}, Lcom/thunder/livesdk/helper/Marshallable;->pushInt(I)V
+
+    invoke-super {p0}, Lcom/thunder/livesdk/helper/ThunderNative$YLEBase;->marshall()[B
+
+    move-result-object v0
+
+    return-object v0
+.end method

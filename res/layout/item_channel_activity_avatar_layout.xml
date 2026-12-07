@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/avatarContainer" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar1" android:layout_width="@dimen/dist_24dp" android:layout_height="@dimen/dist_24dp" app:border_color="@color/white" app:border_width="2.0dp" />
+        <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar2" android:layout_width="@dimen/dist_24dp" android:layout_height="@dimen/dist_24dp" android:layout_marginStart="19.0dp" app:border_color="@color/white" app:border_width="2.0dp" />
+        <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar3" android:layout_width="@dimen/dist_24dp" android:layout_height="@dimen/dist_24dp" android:layout_marginStart="38.0dp" app:border_color="@color/white" app:border_width="2.0dp" />
+        <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar4" android:layout_width="@dimen/dist_24dp" android:layout_height="@dimen/dist_24dp" android:layout_marginStart="57.0dp" app:border_color="@color/white" app:border_width="2.0dp" />
+        <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar5" android:layout_width="@dimen/dist_24dp" android:layout_height="@dimen/dist_24dp" android:layout_marginStart="76.0dp" app:border_color="@color/white" app:border_width="2.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/dist_12dp" android:textColor="#ffc102" android:id="@id/tvJoinCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dist_4dp" app:layout_constraintBottom_toBottomOf="@id/avatarContainer" app:layout_constraintStart_toEndOf="@id/avatarContainer" app:layout_constraintTop_toTopOf="@id/avatarContainer" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

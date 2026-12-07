@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_seat" android:background="@color/transparent" android:layout_width="61.0dp" android:layout_height="61.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svgaSoundWave" android:layout_width="61.0dp" android:layout_height="61.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.image.CircleImageView android:id="@id/my_seat_iv" android:layout_width="48.0dp" android:layout_height="48.0dp" android:alpha="0.8" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/one_tmp_seat_iv" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/creator_page_seat_icon" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

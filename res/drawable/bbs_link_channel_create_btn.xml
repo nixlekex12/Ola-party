@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <size android:height="30.0dp" android:width="30.0dp" />
+            <solid android:color="#61b669" />
+            <corners android:radius="100.0dp" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:drawable="@drawable/bbs_icon_create_channel" android:left="8.0dp" android:top="7.0dp" android:right="6.0dp" android:bottom="7.0dp" />
+</layer-list>

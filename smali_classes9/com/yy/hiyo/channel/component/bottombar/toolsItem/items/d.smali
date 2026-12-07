@@ -1,0 +1,42 @@
+.class public final synthetic Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yy/base/callback/a;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/appbase/push/pushhiido/a;
+
+.field public final synthetic b:Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/f;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/appbase/push/pushhiido/a;Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/f;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/d;->a:Lcom/yy/appbase/push/pushhiido/a;
+
+    iput-object p2, p0, Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/d;->b:Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/f;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onResponse(Ljava/lang/Object;)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/d;->a:Lcom/yy/appbase/push/pushhiido/a;
+
+    iget-object v1, p0, Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/d;->b:Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/f;
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-static {v0, v1, p1}, Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/f;->s(Lcom/yy/appbase/push/pushhiido/a;Lcom/yy/hiyo/channel/component/bottombar/toolsItem/items/f;Ljava/lang/Integer;)V
+
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_turntable_tips" android:layout_width="wrap_content" android:layout_height="60.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="-20.0dp" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_turntable_title_tips" android:background="@drawable/turntable_result_bg" android:paddingLeft="20.0dp" android:paddingTop="5.0dp" android:paddingRight="20.0dp" android:paddingBottom="15.0dp" android:layout_width="250.0dp" android:layout_height="wrap_content" android:text="@string/short_tips_turntable_title" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_turntable_result_tips" android:background="@drawable/shape_turntable_tips" android:paddingLeft="20.0dp" android:paddingTop="10.0dp" android:paddingRight="20.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="250.0dp" android:layout_height="wrap_content" android:text="@string/short_tips_turntable_title" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/fl_turntable_tips" android:layout_centerHorizontal="true">
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableView android:layout_gravity="center" android:id="@id/turntable" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/iv_turntable_close" android:background="@drawable/turntable_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginRight="30.0dp" android:layout_marginEnd="30.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

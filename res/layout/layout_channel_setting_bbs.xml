@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:id="@id/titleLayout" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="15.0dp" android:paddingEnd="15.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/channel_zoom" android:layout_weight="1.0" android:textAlignment="viewStart" style="@style/style_group_setting_item_title" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/ll_red_point" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="8.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textColor="@color/color_909090" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_red_dot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/channel_zoom_new_posts" />
+            <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:background="@drawable/shape_post_notice_red_dot_8" android:layout_width="@dimen/dist_8dp" android:layout_height="@dimen/dist_8dp" android:layout_marginStart="@dimen/dist_8dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.imageloader.view.RecycleImageView android:gravity="center_vertical" android:id="@id/tv_more" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_arrow_right_rotated_black" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/image_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dist_14dp" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginRight="@dimen/dist_14dp" android:layout_marginBottom="16.0dp" android:layout_marginStart="@dimen/dist_14dp" android:layout_marginEnd="@dimen/dist_14dp" app:from_source="layout_channel_setting_bbs" />
+</merge>

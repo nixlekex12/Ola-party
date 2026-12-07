@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="130.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="52.0dp">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:layout_gravity="center_horizontal" android:id="@id/mLightRcv" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_multi_video_light_view" />
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center" android:background="@drawable/shape_mask_ring" android:layout_width="70.0dp" android:layout_height="70.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center|bottom" android:id="@id/mCloseIv" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginBottom="14.0dp" android:src="@drawable/icon_mask_panel_close" />
+    <com.yy.weight.DotProgressBar android:layout_gravity="center" android:id="@id/mLightLoadingView" android:padding="30.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="210.0dp" app:activeDotColor="#ff999999" app:dotSize="6.0dp" app:dotSpacing="6.0dp" app:inactiveDotsColor="#99999999" app:jumpSpeed="100" />
+</merge>

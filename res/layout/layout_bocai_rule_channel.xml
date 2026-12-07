@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/shape_white_3dp" android:paddingLeft="20.0dp" android:paddingBottom="28.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/rv_rule_close" android:background="@drawable/icon_close_bocai_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:text="@string/tips_wealth_rule" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_rule_first" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:layout_marginRight="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_rule_second" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:layout_marginRight="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_rule_third" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:layout_marginRight="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_rule_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" android:layout_marginRight="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="#ffc102" android:layout_gravity="end" android:id="@id/tv_rule_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="49.0dp" android:layout_marginRight="34.0dp" android:text="@string/ok" android:layout_marginEnd="34.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

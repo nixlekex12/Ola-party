@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingTop="8.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="278.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/main_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/seat_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="73.0dp" android:layout_marginTop="-10.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

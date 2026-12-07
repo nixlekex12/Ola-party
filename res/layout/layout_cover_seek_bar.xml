@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.bbs.bussiness.publish.cover.widget.VideoFrameView android:id="@id/canvas" android:layout_width="match_parent" android:layout_height="@dimen/bbs_snapshot_video_cover_size" app:frame_hw_ratio="1.0" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:id="@id/thumb" android:background="@drawable/bbs_select_video_cover_thumb" android:layout_width="@dimen/bbs_snapshot_video_cover_size" android:layout_height="@dimen/bbs_snapshot_video_cover_size" />
+</merge>

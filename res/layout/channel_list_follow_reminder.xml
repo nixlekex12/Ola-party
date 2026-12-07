@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="95.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="@string/title_channel_list_reminder" android:layout_centerVertical="true" android:layout_marginStart="15.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_more" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="54.0dp" android:layout_height="match_parent" android:src="@drawable/ic_channel_list_group_more_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:rotationY="@integer/locale_rotate_icon" android:layout_alignParentEnd="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_reminder_list" android:layout_width="match_parent" android:layout_height="50.0dp" app:from_source="channel_list_follow_reminder" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

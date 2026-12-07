@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:paddingTop="7.5dp" android:paddingBottom="7.5dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:id="@id/dot" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:src="@drawable/filter_selector_dot" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#0b0505" android:ellipsize="end" android:id="@id/source_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:id="@id/filter" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="7.0dp" android:layout_marginRight="7.0dp" />
+</merge>

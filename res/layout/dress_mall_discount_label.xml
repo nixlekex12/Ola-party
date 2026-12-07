@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="22.0dp" android:layout_height="22.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/discountTopRightIcon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/dress_discount_icon" android:scaleType="center" android:rotationY="@integer/locale_rotate_icon" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="7.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/discount" android:paddingBottom="11.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:includeFontPadding="false" android:transformPivotX="11.0dp" android:transformPivotY="11.0dp" android:rotation="45.0" android:paddingStart="1.0dp" android:paddingEnd="1.0dp" app:autoSizeMaxTextSize="7.0sp" app:autoSizeMinTextSize="5.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+</merge>

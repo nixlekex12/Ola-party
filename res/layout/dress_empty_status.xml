@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_horizontal" android:id="@id/icon_status" android:layout_width="54.0dp" android:layout_height="54.0dp" android:src="@drawable/dress_collection_empty_status" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/text_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/content_empty_tips" android:layout_marginStart="60.0dp" android:layout_marginEnd="60.0dp" />
+</merge>

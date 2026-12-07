@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="start" android:layout_gravity="end" android:orientation="vertical" android:background="@drawable/bg_sex_pop" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="165.0dp" android:paddingStart="15.0dp" android:paddingEnd="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@drawable/sex_item_selector" android:gravity="center_vertical" android:id="@id/sex_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sex_all" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@drawable/sex_item_selector" android:gravity="center_vertical" android:id="@id/sex_woman" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sex_woman" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@drawable/sex_item_selector" android:gravity="center_vertical" android:id="@id/sex_man" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sex_man" android:layout_weight="1.0" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

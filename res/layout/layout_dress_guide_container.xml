@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/noAlbumDefaultImage" android:layout_width="0.0dp" android:layout_height="0.0dp" android:src="@drawable/img_my_user_profile_no_album" android:scaleType="centerCrop" app:layout_constraintDimensionRatio="w,250:360" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/bg_ffffff_5dp" android:layout_width="wrap_content" android:layout_height="@dimen/dp_40" android:layout_marginBottom="@dimen/dist_30dp" android:minWidth="178.0dp" android:paddingStart="@dimen/dist_20dp" android:paddingEnd="@dimen/dist_20dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_create_my_dress" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/sp_14" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_create_my_dress_avatar" android:layout_marginStart="@dimen/dim5" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,113 @@
+.class public Ltv/athena/live/api/LiveRoomLogDelegate;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ltv/athena/live/api/ILogDelegate;
+
+
+# instance fields
+.field public mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public d(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2, p3}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public e(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2, p3}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public i(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public v(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public w(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Ltv/athena/live/api/LiveRoomLogDelegate;->mSimpleLogDelegate:Ltv/athena/live/api/ISimpleLogDelegate;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1, p2}, Ltv/athena/live/api/ISimpleLogDelegate;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method

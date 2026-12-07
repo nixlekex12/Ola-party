@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="15.0dp" android:paddingEnd="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/title_layout" android:layout_width="match_parent" android:layout_height="25.0dp">
+        <com.yy.weight.image.RoundImageView android:id="@id/mIvCover" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/home_list_ruby_game_title_bg" android:scaleType="fitXY" app:borderRadius="8.0dp" app:cornerBottomLeft="false" app:cornerBottomRight="false" app:cornerTopLeft="true" app:cornerTopRight="true" />
+        <com.yy.hiyo.gamelist.home.ui.widget.flipper.CustomViewFlipper android:textColor="@color/white" android:id="@id/mTitleFlipper" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tv_name" android:layout_alignTop="@id/tv_play" android:layout_marginStart="33.0dp" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.weight.image.RoundImageView android:id="@id/mIvListBg" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/home_list_module_ruby_game_bg" android:scaleType="fitXY" android:layout_below="@id/title_layout" app:borderRadius="8.0dp" app:cornerBottomLeft="true" app:cornerBottomRight="true" app:cornerTopLeft="false" app:cornerTopRight="false" />
+    <com.yy.weight.recyclerview.FocusTouchRecyclerView android:id="@id/mRv" android:background="@drawable/home_list_module_ruby_game_bg" android:paddingTop="18.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/title_layout" app:from_source="home_ruby_game_module_content_layout" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="33.0dp" android:layout_height="33.0dp" android:src="@drawable/home_list_ruby_game_tag_icon" android:rotationY="@integer/locale_rotate_icon" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

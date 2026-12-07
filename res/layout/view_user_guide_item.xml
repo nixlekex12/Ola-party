@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/vugi_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dist_24dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/vugi_middle_foreground" android:layout_width="match_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" android:layout_alignParentTop="true" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/dist_40dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="24.0sp" android:textColor="#000000" android:gravity="center" android:id="@id/vugi_toptitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_10dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#000000" android:gravity="center" android:id="@id/vugi_topsubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_10dp" />
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/vugi_foreground" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="39.0dp" android:adjustViewBounds="true" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="22.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/vugi_play" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="50.0dp" android:layout_marginBottom="56.0dp" android:minWidth="210.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

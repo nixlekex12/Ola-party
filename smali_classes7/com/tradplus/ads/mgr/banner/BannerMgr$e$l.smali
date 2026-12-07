@@ -1,0 +1,85 @@
+.class Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/tradplus/ads/mgr/banner/BannerMgr$e;->onAdClosed(Lcom/tradplus/ads/base/adapter/TPBaseAdapter;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/tradplus/ads/base/adapter/TPBaseAdapter;
+
+.field final synthetic b:Lcom/tradplus/ads/mgr/banner/BannerMgr$e;
+
+
+# direct methods
+.method constructor <init>(Lcom/tradplus/ads/mgr/banner/BannerMgr$e;Lcom/tradplus/ads/base/adapter/TPBaseAdapter;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;->b:Lcom/tradplus/ads/mgr/banner/BannerMgr$e;
+
+    iput-object p2, p0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;->a:Lcom/tradplus/ads/base/adapter/TPBaseAdapter;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;->b:Lcom/tradplus/ads/mgr/banner/BannerMgr$e;
+
+    iget-object v0, v0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e;->a:Lcom/tradplus/ads/mgr/banner/BannerMgr;
+
+    invoke-static {v0}, Lcom/tradplus/ads/mgr/banner/BannerMgr;->a(Lcom/tradplus/ads/mgr/banner/BannerMgr;)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;->a:Lcom/tradplus/ads/base/adapter/TPBaseAdapter;
+
+    invoke-static {v0, v1}, Lcom/tradplus/ads/base/common/TPAdInfoUtils;->getTPAdInfo(Ljava/lang/String;Lcom/tradplus/ads/base/adapter/TPBaseAdapter;)Lcom/tradplus/ads/base/bean/TPAdInfo;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;->b:Lcom/tradplus/ads/mgr/banner/BannerMgr$e;
+
+    iget-object v1, v1, Lcom/tradplus/ads/mgr/banner/BannerMgr$e;->a:Lcom/tradplus/ads/mgr/banner/BannerMgr;
+
+    invoke-static {v1}, Lcom/tradplus/ads/mgr/banner/BannerMgr;->s(Lcom/tradplus/ads/mgr/banner/BannerMgr;)Lcom/tradplus/ads/open/banner/BannerAdListener;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, p0, Lcom/tradplus/ads/mgr/banner/BannerMgr$e$l;->b:Lcom/tradplus/ads/mgr/banner/BannerMgr$e;
+
+    iget-object v1, v1, Lcom/tradplus/ads/mgr/banner/BannerMgr$e;->a:Lcom/tradplus/ads/mgr/banner/BannerMgr;
+
+    invoke-static {v1}, Lcom/tradplus/ads/mgr/banner/BannerMgr;->s(Lcom/tradplus/ads/mgr/banner/BannerMgr;)Lcom/tradplus/ads/open/banner/BannerAdListener;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Lcom/tradplus/ads/open/banner/BannerAdListener;->onAdClosed(Lcom/tradplus/ads/base/bean/TPAdInfo;)V
+
+    :cond_0
+    return-void
+.end method

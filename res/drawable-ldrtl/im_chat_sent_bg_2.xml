@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#f9dc7d" />
+    <corners android:topLeftRadius="@dimen/im_chat_bubble_mini_radius" android:topRightRadius="@dimen/im_chat_bubble_normal_radius" android:bottomLeftRadius="@dimen/im_chat_bubble_normal_radius" android:bottomRightRadius="@dimen/im_chat_bubble_normal_radius" />
+</shape>

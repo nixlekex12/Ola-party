@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/avatarLayout" android:layout_width="24.0dp" android:layout_height="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/avatarEndTopIv" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginTop="1.0dp" android:layout_alignParentEnd="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/avatarStartTopIv" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginTop="1.0dp" />
+    <com.yy.weight.image.CircleImageView android:id="@id/avatarIv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginBottom="0.5dp" android:src="@drawable/audio_pk_ranking_empty" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

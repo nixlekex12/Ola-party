@@ -1,0 +1,43 @@
+.class Lcom/yy/weight/textview/MarqueeTextView$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnLongClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/weight/textview/MarqueeTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/yy/weight/textview/MarqueeTextView;
+
+
+# direct methods
+.method constructor <init>(Lcom/yy/weight/textview/MarqueeTextView;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/weight/textview/MarqueeTextView$a;->a:Lcom/yy/weight/textview/MarqueeTextView;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onLongClick(Landroid/view/View;)Z
+    .locals 0
+
+    const/4 p1, 0x1
+
+    return p1
+.end method

@@ -1,0 +1,91 @@
+.class Lcom/yy/hiyo/im/session/viewmodel/n$j;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yy/hiyo/relation/base/follow/view/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/im/session/viewmodel/n;->e(Lcom/yy/hiyo/relation/base/follow/view/FollowView;Lcom/yy/hiyo/im/session/model/j0;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Ljava/lang/String;
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/hiyo/im/session/viewmodel/n$j;->a:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/yy/appbase/data/relation/RelationInfo;)Z
+    .locals 3
+
+    invoke-virtual {p1}, Lcom/yy/appbase/data/relation/RelationInfo;->isFollow()Z
+
+    move-result p1
+
+    const-string v0, "follow_enter_type"
+
+    const-string v1, "function_id"
+
+    const-string v2, "20028823"
+
+    if-nez p1, :cond_0
+
+    invoke-static {}, Lcom/yy/yylite/commonbase/hiido/a;->o()Lcom/yy/yylite/commonbase/hiido/a;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v2}, Lcom/yy/yylite/commonbase/hiido/a;->d(Ljava/lang/String;)Lcom/yy/yylite/commonbase/hiido/a;
+
+    move-result-object p1
+
+    const-string v2, "follow_click"
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Lcom/yy/yylite/commonbase/hiido/a;->o()Lcom/yy/yylite/commonbase/hiido/a;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v2}, Lcom/yy/yylite/commonbase/hiido/a;->d(Ljava/lang/String;)Lcom/yy/yylite/commonbase/hiido/a;
+
+    move-result-object p1
+
+    const-string v2, "no_follow_click"
+
+    :goto_0
+    invoke-virtual {p1, v1, v2}, Lcom/yy/yylite/commonbase/hiido/a;->p(Ljava/lang/String;Ljava/lang/String;)Lcom/yy/yylite/commonbase/hiido/a;
+
+    move-result-object p1
+
+    iget-object v1, p0, Lcom/yy/hiyo/im/session/viewmodel/n$j;->a:Ljava/lang/String;
+
+    invoke-virtual {p1, v0, v1}, Lcom/yy/yylite/commonbase/hiido/a;->p(Ljava/lang/String;Ljava/lang/String;)Lcom/yy/yylite/commonbase/hiido/a;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/yy/yylite/commonbase/hiido/i;->O(Lcom/yy/yylite/commonbase/hiido/a;)V
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

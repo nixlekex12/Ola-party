@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textColor="@color/black" android:gravity="center" android:id="@id/confirm_tv" android:background="@drawable/bg_white_10dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="@dimen/dist_15dp" android:paddingEnd="@dimen/dist_15dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textColor="@color/black" android:gravity="center" android:id="@id/cancel_tv" android:background="@drawable/bg_white_10dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginBottom="@dimen/dist_14dp" android:text="@string/cancel" android:paddingStart="@dimen/dist_15dp" android:paddingEnd="@dimen/dist_15dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

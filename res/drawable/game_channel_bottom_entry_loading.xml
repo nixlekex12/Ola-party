@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate android:fromDegrees="-90.0" android:toDegrees="-90.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="ring" android:thicknessRatio="1.0" android:useLevel="true" android:angle="0.0" android:type="sweep" android:innerRadius="0.0dp" android:thickness="100.0dp">
+        <solid android:color="#55000000" />
+        <corners android:radius="8.0dp" />
+        <size android:height="100.0dp" android:width="100.0dp" />
+    </shape>
+</rotate>

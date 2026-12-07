@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/matchLayout" android:background="@drawable/bg_33000000_11_stroke" android:layout_width="wrap_content" android:layout_height="22.0dp" android:paddingEnd="3.0dp" android:layout_marginStart="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/matchIv" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_teamup_game_match" />
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/matchSvga" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/quickMatchTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_assist_game_quick_match" android:layout_marginStart="3.0dp" android:layout_marginEnd="2.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/cancelMatchIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_team_up_quick_match_cancel" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/modifyLayout" android:background="@drawable/bg_33000000_11_stroke" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="22.0dp" android:paddingEnd="3.0dp" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/matchLayout" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_teamup_modify_match" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_modify_assemble_match" android:layout_marginStart="3.0dp" android:layout_marginEnd="2.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

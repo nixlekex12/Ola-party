@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/toolBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/divider" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/familyOnlineStatus" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/familyOnlineRefreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/familyOnlineStatusRv" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="activity_my_family_member_online" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

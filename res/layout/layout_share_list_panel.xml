@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/status_layout" android:paddingTop="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/share_refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_share_list" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_share_list_panel" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

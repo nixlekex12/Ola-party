@@ -1,0 +1,40 @@
+.class public final synthetic Lcom/yy/hiyo/wallet/prop/common/pannel/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/hiyo/wallet/prop/common/pannel/s;
+
+.field public final synthetic b:Ljava/util/List;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/hiyo/wallet/prop/common/pannel/s;Ljava/util/List;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/wallet/prop/common/pannel/f;->a:Lcom/yy/hiyo/wallet/prop/common/pannel/s;
+
+    iput-object p2, p0, Lcom/yy/hiyo/wallet/prop/common/pannel/f;->b:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/yy/hiyo/wallet/prop/common/pannel/f;->a:Lcom/yy/hiyo/wallet/prop/common/pannel/s;
+
+    iget-object v1, p0, Lcom/yy/hiyo/wallet/prop/common/pannel/f;->b:Ljava/util/List;
+
+    invoke-static {v0, v1}, Lcom/yy/hiyo/wallet/prop/common/pannel/s;->s(Lcom/yy/hiyo/wallet/prop/common/pannel/s;Ljava/util/List;)V
+
+    return-void
+.end method

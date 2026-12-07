@@ -1,0 +1,27 @@
+.class public final Lcom/yy/hiyo/bbs/home/bean/g;
+.super Lcom/yy/hiyo/bbs/home/bean/a;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lcom/yy/hiyo/bbs/home/bean/a;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    const v0, 0x7f110ece
+
+    invoke-static {v0}, Lcom/yy/base/utils/x0;->k(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "getString(R.string.short_tips_discovery_square)"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Lcom/yy/hiyo/bbs/home/bean/a;->c(Ljava/lang/String;)V
+
+    return-void
+.end method

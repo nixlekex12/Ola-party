@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/loading_container_bg" android:background="@null" android:padding="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svga_loading" android:layout_width="60.0dp" android:layout_height="60.0dp" app:autoPlay="true" app:loopCount="0" />
+    <com.yy.base.memoryrecycle.views.YYProgressBar android:id="@id/loading_progress" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="18.0dp" android:layout_marginRight="12.0dp" android:indeterminate="false" android:layout_marginStart="18.0dp" android:layout_marginEnd="12.0dp" style="@style/progress_have_text_style" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/sp16" android:textColor="@color/color_bab9b9" android:id="@id/tv_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:layout_marginRight="18.0dp" android:maxWidth="140.0dp" android:text="" android:layout_marginStart="3.0dp" android:layout_marginEnd="18.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

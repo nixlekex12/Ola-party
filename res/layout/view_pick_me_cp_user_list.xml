@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/cpUserListEmptyViewLy" android:visibility="gone" android:layout_width="200.0dp" android:layout_height="200.0dp" android:layout_marginBottom="@dimen/dist_20dp" android:src="@drawable/default_no_data" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="vertical" android:id="@id/cpUserListViewLy" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" app:from_source="dialog_pickme_cp_desc_intro" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

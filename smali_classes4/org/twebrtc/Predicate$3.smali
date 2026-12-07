@@ -1,0 +1,92 @@
+.class public Lorg/twebrtc/Predicate$3;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lorg/twebrtc/Predicate;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/twebrtc/Predicate$-CC;->b(Lorg/twebrtc/Predicate;)Lorg/twebrtc/Predicate;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lorg/twebrtc/Predicate<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic this$0:Lorg/twebrtc/Predicate;
+
+
+# direct methods
+.method public constructor <init>(Lorg/twebrtc/Predicate;)V
+    .locals 0
+
+    iput-object p1, p0, Lorg/twebrtc/Predicate$3;->this$0:Lorg/twebrtc/Predicate;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic and(Lorg/twebrtc/Predicate;)Lorg/twebrtc/Predicate;
+    .locals 0
+
+    invoke-static {p0, p1}, Lorg/twebrtc/Predicate$-CC;->a(Lorg/twebrtc/Predicate;Lorg/twebrtc/Predicate;)Lorg/twebrtc/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic negate()Lorg/twebrtc/Predicate;
+    .locals 1
+
+    invoke-static {p0}, Lorg/twebrtc/Predicate$-CC;->b(Lorg/twebrtc/Predicate;)Lorg/twebrtc/Predicate;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic or(Lorg/twebrtc/Predicate;)Lorg/twebrtc/Predicate;
+    .locals 0
+
+    invoke-static {p0, p1}, Lorg/twebrtc/Predicate$-CC;->c(Lorg/twebrtc/Predicate;Lorg/twebrtc/Predicate;)Lorg/twebrtc/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public test(Ljava/lang/Object;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)Z"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lorg/twebrtc/Predicate$3;->this$0:Lorg/twebrtc/Predicate;
+
+    invoke-interface {v0, p1}, Lorg/twebrtc/Predicate;->test(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    xor-int/lit8 p1, p1, 0x1
+
+    return p1
+.end method

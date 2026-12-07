@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/createBtn" android:padding="12.0dp" android:visibility="gone" android:layout_width="54.0dp" android:layout_height="54.0dp" android:src="@drawable/bbs_link_channel_create_btn" android:scaleType="centerInside" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#999999" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="24.0dp" android:text="@string/title_my_groups" android:layout_marginStart="16.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="54.0dp">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="vertical" android:id="@id/contentList" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="tag_link_channel_page" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="54.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

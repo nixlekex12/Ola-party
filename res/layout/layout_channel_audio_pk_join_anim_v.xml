@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/pk_join_avatar_iv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginBottom="0.5dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/pk_join_num_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+</merge>

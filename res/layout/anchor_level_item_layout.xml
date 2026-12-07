@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#66ffffff" android:id="@id/titleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/titleTv">
+        <com.yy.base.memoryrecycle.views.YYProgressBar android:layout_gravity="center_vertical" android:id="@id/progressBar" android:layout_width="wrap_content" android:layout_height="3.0dp" android:progressDrawable="@drawable/end_page_progressbar_bg" android:layout_weight="1.0" style="?android:progressBarStyleHorizontal" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:gravity="end|center" android:layout_gravity="center_vertical" android:id="@id/percentTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="55.0dp" android:lines="1" android:singleLine="true" android:textAlignment="viewEnd" android:paddingStart="5.0dp" app:autoSizeMaxTextSize="10.0sp" app:autoSizeMinTextSize="8.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

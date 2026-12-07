@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordLy" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/sheet_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:behavior_peekHeight="47.0dp" app:layout_behavior="@string/bottom_sheet_behavior">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#6f2506" android:gravity="center" android:id="@id/tv_title" android:background="@drawable/bg_game_coin_rec_group_title" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="47.0dp" android:text="@string/game_pk_recommend_title" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:background="@drawable/bg_game_coin_rec_group_content" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_title" />
+        </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</merge>

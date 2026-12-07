@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:apps="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/gl_progress" android:layout_width="match_parent" android:layout_height="0.0dp" apps:layout_constraintGuide_begin="8.0dp" />
+    <com.yy.hiyo.channel.plugins.micup.widget.StepProgressView android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="14.0dp" apps:layout_constraintBottom_toTopOf="@id/gl_progress" apps:layout_constraintLeft_toLeftOf="parent" apps:layout_constraintLeft_toRightOf="parent" apps:step_bar_width="26.0dp" apps:step_progrese_left_top_radius="30.0px" />
+</merge>

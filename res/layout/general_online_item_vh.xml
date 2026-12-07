@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="74.0dp" android:layout_height="76.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/ivAvatar" android:layout_width="50.0dp" android:layout_height="50.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/onlineSvga" android:visibility="gone" android:layout_width="67.0dp" android:layout_height="67.0dp" app:autoPlay="true" app:fillMode="Forward" app:layout_constraintCircle="@id/ivAvatar" app:layout_constraintCircleAngle="0" app:layout_constraintCircleRadius="0.0dp" app:loopCount="0" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivOnline" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/shape_contact_user_status_online_small" app:layout_constraintBottom_toBottomOf="@id/ivAvatar" app:layout_constraintEnd_toEndOf="@id/ivAvatar" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivInGame" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ico_in_game" app:layout_constraintBottom_toBottomOf="@id/ivAvatar" app:layout_constraintEnd_toEndOf="@id/ivAvatar" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

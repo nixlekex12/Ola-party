@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.bbs.bussiness.post.postitem.view.section.ImageListViewPagerNew android:id="@id/imageListViewPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.weight.indicator.CircleIndicatorView android:id="@id/pageIndicator" android:layout_width="wrap_content" android:layout_height="4.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:indicatorColor="#19000000" app:indicatorDistance="3.0dp" app:indicatorRadius="2.0dp" app:indicatorSelectColor="#ffb802" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_num" android:background="@drawable/bg_num" android:visibility="gone" android:layout_width="37.0dp" android:layout_height="20.0dp" android:layout_marginTop="15.0dp" android:text="1/8" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

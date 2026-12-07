@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="300.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/turntable_inner" android:layout_width="285.0dp" android:layout_height="285.0dp" android:layout_centerInParent="true" layout="@layout/view_turntable_channel" />
+    <include android:id="@id/turntable_target" android:visibility="gone" android:layout_width="285.0dp" android:layout_height="285.0dp" android:layout_centerInParent="true" layout="@layout/view_turntable_channel" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

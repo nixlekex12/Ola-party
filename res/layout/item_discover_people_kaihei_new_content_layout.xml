@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/image1_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.weight.image.RoundImageView android:id="@id/image1" android:layout_width="85.0dp" android:layout_height="85.0dp" app:borderRadius="@dimen/dist_6dp" app:type="round" />
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/image1_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignTop="@id/image1" android:layout_alignBottom="@id/image1" android:layout_alignStart="@id/image1" android:layout_alignEnd="@id/image1" />
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/ldpkncl_anim" android:layout_width="50.0dp" android:layout_height="60.0dp" android:layout_marginBottom="25.0dp" android:layout_alignBottom="@id/image1" android:layout_marginStart="6.0dp" android:layout_alignStart="@id/image1" app:fillMode="Forward" />
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/bg_discover_newui_plugin" android:layout_width="38.0dp" android:layout_height="18.0dp" android:layout_marginBottom="7.0dp" android:layout_alignBottom="@id/image1" android:layout_marginStart="6.0dp" android:layout_alignStart="@id/image1">
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ldpcnclv_icon" android:layout_width="28.0dp" android:layout_height="14.0dp" android:layout_centerInParent="true" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.weight.image.RoundImageView android:id="@id/image2" android:visibility="invisible" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginStart="2.0dp" app:borderRadius="@dimen/dist_6dp" app:type="round" />
+    <com.yy.weight.image.RoundImageView android:id="@id/image3" android:visibility="invisible" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginStart="2.0dp" app:borderRadius="@dimen/dist_6dp" app:cornerBottomLeft="false" app:cornerBottomRight="true" app:cornerTopLeft="false" app:cornerTopRight="true" app:type="round" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

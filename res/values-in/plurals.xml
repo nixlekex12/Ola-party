@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d teman</item>
+        <item quantity="one">%d teman</item>
+        <item quantity="other">%d teman</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d file</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">Kamu mengungguli &lt;font color=#ffd800>%d&lt;/font> teman</item>
+        <item quantity="one">Kamu mengungguli &lt;font color=#ffd800>%d&lt;/font> teman</item>
+        <item quantity="other">Kamu mengungguli &lt;font color=#ffd800>%d&lt;/font> teman</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">Kamu mengungguli &lt;font color=#ffd800>%d&lt;/font> pemain</item>
+        <item quantity="one">Kamu mengungguli &lt;font color=#ffd800>%d&lt;/font> pemain</item>
+        <item quantity="other">Kamu mengungguli &lt;font color=#ffd800>%d&lt;/font> pemain</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d hari</item>
+        <item quantity="one">%1$d hari</item>
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d jam</item>
+        <item quantity="one">%1$d jam</item>
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d menit</item>
+        <item quantity="one">%1$d menit</item>
+        <item quantity="other">%1$d menit</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d bulan</item>
+        <item quantity="one">%1$d bulan</item>
+        <item quantity="other">%1$d bulan</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d detik</item>
+        <item quantity="one">%1$d detik</item>
+        <item quantity="other">%1$d detik</item>
+    </plurals>
+</resources>

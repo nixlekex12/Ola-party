@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/ll_fans_group" android:layout_width="40.0dp" android:layout_height="@dimen/channel_chat_title_icon_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/fans_group_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/icon_fans_group" android:scaleType="fitXY" android:rotationY="@integer/locale_rotate_icon" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="6.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/fans_group_name" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:lines="1" android:singleLine="true" android:layout_marginStart="13.0dp" />
+</merge>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="118.0dp" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/iv_icon" android:layout_width="22.0dp" android:layout_height="22.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:maxLines="1" android:layout_marginStart="2.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.hiyo.wallet.base.giftbox.GiftSweepImageView android:id="@id/sweep_img" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="-50.0dp" android:src="@drawable/icon_profile_sweep" android:scaleType="centerInside" />
+</merge>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#0b0505" android:gravity="center" android:layout_gravity="center" android:id="@id/createPartyTv" android:paddingTop="@dimen/dist_10dp" android:paddingBottom="@dimen/dist_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_game_lobby_new_match" android:drawableLeft="@drawable/icon_im_channel_create_party" android:drawablePadding="2.0dp" android:paddingStart="@dimen/dist_25dp" android:paddingEnd="@dimen/dist_25dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</merge>

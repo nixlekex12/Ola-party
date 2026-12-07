@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/mMemberPortrait" android:layout_width="54.0dp" android:layout_height="54.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:ellipsize="end" android:gravity="center" android:id="@id/mMemberNickName" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:lines="1" android:singleLine="true" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

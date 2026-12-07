@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.user.profile.widget.ElasticScrollView android:id="@id/scrollView" android:background="@color/color_f3f4f7" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:visibility="gone" layout="@layout/layout_profile_instagram_item" />
+        <com.yy.hiyo.user.profile.PersonalMessage android:id="@id/personalMessage" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYView android:background="#f7f8fb" android:layout_width="match_parent" android:layout_height="10.0dp" />
+        <com.yy.hiyo.user.profile.gifwall.GiftWallModuleView android:id="@id/giftWallView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.hiyo.user.profile.medal.MedalModuleView android:id="@id/medalModuleView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.hiyo.user.profile.influence.InfluenceModuleView android:id="@id/influenceModuleView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.hiyo.user.profile.family.FamilyModuleView android:id="@id/familyModuleView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.hiyo.user.profile.MyJoinChannelsContainer android:id="@id/channel_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.hiyo.user.profile.widget.oftenplaylayout.OftenPlayLayout android:id="@id/oftenPlayLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0px" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.hiyo.user.profile.widget.ElasticScrollView>

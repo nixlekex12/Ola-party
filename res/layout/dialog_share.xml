@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#99999999" android:gravity="start|bottom" android:layout_gravity="start" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="54.0dp" android:text="@string/share_dialog_title" android:layout_marginStart="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <HorizontalScrollView android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_share_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="20.0dp" />
+    </HorizontalScrollView>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

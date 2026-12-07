@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/content_layout" android:background="@drawable/bg_mtv_music_panel" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/musiclib_searched" layout="@layout/musiclib_search_header" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/csl_status" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/musiclib_searched">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/srl_refresh" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dist_15dp" android:layout_marginBottom="70.0dp">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_list" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_mtv_music_viewstub" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/closeMusicBtn" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="15.0dp" android:src="@drawable/icon_exitrecord_white" android:layout_marginStart="15.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_16sp" android:textColor="@color/white" android:id="@id/music_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/record_mtv_music_title" android:layout_marginStart="9.0dp" app:layout_constraintBottom_toBottomOf="@id/closeMusicBtn" app:layout_constraintStart_toEndOf="@id/closeMusicBtn" app:layout_constraintTop_toTopOf="@id/closeMusicBtn" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

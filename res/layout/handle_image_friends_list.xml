@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/share_add_contact_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentLeft="true" android:layout_alignParentRight="true" android:overScrollMode="never" app:from_source="handle_image_friends_list" />
+    <com.yy.hiyo.module.handlefileIntent.common.IndexBar android:id="@id/share_add_contact_sidebar" android:layout_width="16.0dp" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:focusLetterColor="@color/indexbar_letter_color" app:letterColor="@color/indexbar_letter_color" app:letterSize="12.0sp" app:letterSpacingExtra="1.4" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

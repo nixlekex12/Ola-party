@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.relation.base.follow.view.FollowView android:id="@id/follow_view" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="18.0dp" android:layout_marginTop="6.0dp" android:layout_toRightOf="@id/layout_name" android:layout_below="@id/rl_avtor" android:layout_marginStart="6.0dp" app:follow_img_size="12.0dp" app:follow_is_new_ui="false" app:follow_text="no_text" app:following_bg="@drawable/bg_33ffffff_round_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

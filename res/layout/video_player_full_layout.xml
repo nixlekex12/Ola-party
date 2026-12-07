@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/layout_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center" android:id="@id/container" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/placeholder" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/imageBack" android:paddingLeft="@dimen/game_express_margin" android:paddingTop="@dimen/game_icon_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_back" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

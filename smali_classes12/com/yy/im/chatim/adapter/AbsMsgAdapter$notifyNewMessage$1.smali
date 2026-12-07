@@ -1,0 +1,90 @@
+.class final Lcom/yy/im/chatim/adapter/AbsMsgAdapter$notifyNewMessage$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/im/chatim/adapter/AbsMsgAdapter;->g(Lcom/yy/appbase/data/ImMessageDBBean;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $imMessage:Lcom/yy/appbase/data/ImMessageDBBean;
+
+
+# direct methods
+.method constructor <init>(Lcom/yy/appbase/data/ImMessageDBBean;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/im/chatim/adapter/AbsMsgAdapter$notifyNewMessage$1;->$imMessage:Lcom/yy/appbase/data/ImMessageDBBean;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/yy/im/chatim/adapter/AbsMsgAdapter$notifyNewMessage$1;->invoke()V
+
+    sget-object v0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object v0
+.end method
+
+.method public final invoke()V
+    .locals 3
+
+    invoke-static {}, Lcom/yy/framework/core/z;->i()Lcom/yy/framework/core/z;
+
+    move-result-object v0
+
+    sget v1, Lcom/yy/hiyo/im/q;->f:I
+
+    iget-object v2, p0, Lcom/yy/im/chatim/adapter/AbsMsgAdapter$notifyNewMessage$1;->$imMessage:Lcom/yy/appbase/data/ImMessageDBBean;
+
+    invoke-static {v1, v2}, Lcom/yy/framework/core/y;->b(ILjava/lang/Object;)Lcom/yy/framework/core/y;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/yy/framework/core/z;->l(Lcom/yy/framework/core/y;)V
+
+    invoke-static {}, Lcom/yy/framework/core/z;->i()Lcom/yy/framework/core/z;
+
+    move-result-object v0
+
+    sget v1, Lcom/yy/hiyo/im/q;->a:I
+
+    iget-object v2, p0, Lcom/yy/im/chatim/adapter/AbsMsgAdapter$notifyNewMessage$1;->$imMessage:Lcom/yy/appbase/data/ImMessageDBBean;
+
+    invoke-static {v1, v2}, Lcom/yy/framework/core/y;->b(ILjava/lang/Object;)Lcom/yy/framework/core/y;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/yy/framework/core/z;->l(Lcom/yy/framework/core/y;)V
+
+    return-void
+.end method

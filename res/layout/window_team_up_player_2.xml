@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/player_title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" app:layout_constraintTop_toTopOf="parent" app:leftTitle="@string/teamup_player_list_title" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYView android:background="#f3f4f7" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/player_filter_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="49.5dp" />
+        <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/player_status_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/player_refresh_layout" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/player_list_view" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="window_team_up_player" />
+            </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+        </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

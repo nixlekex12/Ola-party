@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#999999" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:maxWidth="140.0dp" android:text="@string/team_game_invite_title" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_invite" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="22.0dp" android:layout_below="@id/tv_title" android:layout_centerHorizontal="true" android:overScrollMode="never" app:from_source="view_invite_bottom_land" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

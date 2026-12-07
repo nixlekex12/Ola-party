@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d人友達</item>
+        <item quantity="one">%d人友達</item>
+        <item quantity="other">合計%d人友達</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d 個ファイル</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">&lt;font color=#ffd800>%d&lt;/font>の友達を超えています</item>
+        <item quantity="one">&lt;font color=#ffd800>%d&lt;/font>の友達を超えています</item>
+        <item quantity="other">&lt;font color=#ffd800>%d&lt;/font>の友達を超えています</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">%dのプレイヤーを超えています</item>
+        <item quantity="one">&lt;font color=#ffd800>%d&lt;/font>のプレイヤーを超えています</item>
+        <item quantity="other">%dのプレイヤーを超えています</item>
+    </plurals>
+</resources>

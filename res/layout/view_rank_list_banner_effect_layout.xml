@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hago.android.discover.modules.ranklist.v1.banner.RankListViewPager android:id="@id/rank_list_banner_vp" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

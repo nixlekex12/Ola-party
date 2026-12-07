@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/bg_33ffffff_5dp" android:layout_width="@dimen/dist_26dp" android:layout_height="26.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/actImg" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

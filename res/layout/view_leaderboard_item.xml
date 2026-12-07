@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="80.0dp">
+        <com.yy.weight.image.RoundConerImageView android:id="@id/rciv_game_cover" android:layout_width="46.0dp" android:layout_height="46.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="17.0dp" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="15.0dp" android:layout_marginEnd="17.0dp" app:border_radius="8.0dp" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/rciv_game_cover" android:layout_centerVertical="true" android:layout_toEndOf="@id/rciv_game_cover">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/black_0b0505" android:gravity="start" android:id="@id/tv_game_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="dasdasdasdas" android:textAlignment="viewStart" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_game_type" android:background="@drawable/shape_leaderboard_gametype_bg" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dp" android:layout_marginTop="5.0dp" android:paddingStart="3.0dp" android:paddingEnd="3.0dp" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:id="@id/tv_game_play_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:id="@id/lineView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="|" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:ellipsize="end" android:id="@id/tv_game_win_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="@dimen/dist_10dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_toRightOf="@id/rciv_game_cover" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/rciv_game_cover" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

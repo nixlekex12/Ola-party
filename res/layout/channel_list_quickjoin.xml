@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#333333" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:text="@string/title_channel_quick_game" android:textAllCaps="true" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_game_list" android:layout_width="match_parent" android:layout_height="66.0dp" app:from_source="channel_list_quickjoin" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

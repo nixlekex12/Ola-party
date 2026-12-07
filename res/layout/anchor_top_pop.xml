@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.bubble.BubbleFrameLayout android:id="@id/anchor_pop_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/tv_tip" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="@dimen/dist_5dp" android:layout_marginRight="15.0dp" android:maxWidth="126.0dp" />
+    </com.yy.weight.bubble.BubbleFrameLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

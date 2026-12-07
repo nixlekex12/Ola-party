@@ -1,0 +1,32 @@
+.class public Lcom/tencent/tcr/sdk/plugin/webrtc/t$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/tencent/tcr/sdk/plugin/webrtc/t;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/tencent/tcr/sdk/plugin/webrtc/t;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/tencent/tcr/sdk/plugin/webrtc/t;
+
+    invoke-direct {v0}, Lcom/tencent/tcr/sdk/plugin/webrtc/t;-><init>()V
+
+    sput-object v0, Lcom/tencent/tcr/sdk/plugin/webrtc/t$a;->a:Lcom/tencent/tcr/sdk/plugin/webrtc/t;
+
+    return-void
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:bb_arrowHeight="@dimen/dist_6dp" app:bb_arrowWidth="@dimen/dist_10dp" app:bb_cornerRadius="@dimen/dist_5dp" app:bb_fillColor="@color/white"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:layout_gravity="center_vertical" android:id="@id/iv_scene" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_margin="@dimen/dist_10dp" app:borderRadius="@dimen/dist_5dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/black" android:layout_gravity="center_vertical" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/party3d_new_scene_tips" android:layout_marginEnd="10.0dp" />
+</com.yy.weight.bubble.BubbleLinearLayout>

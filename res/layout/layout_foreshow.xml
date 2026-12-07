@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="262.0dp" android:layout_height="224.0dp" android:layout_marginTop="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="match_parent" android:layout_height="170.0dp" android:src="@drawable/foreshow_background" android:scaleType="fitXY" app:layout_constraintBottom_toBottomOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0dp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_width="222.0dp" android:layout_height="32.0dp" android:layout_marginBottom="84.0dp" android:text="@string/red_package_foreshow_title" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:gravity="center" android:id="@id/countdown" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginBottom="38.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <com.yy.hiyo.wallet.redpacket.room.presenter.foreshow.ui.ForeShowHeadView android:id="@id/foreshow_head" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/editbox_layout" android:background="@drawable/cc_bg_edittext_parent" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <org.cocos2dx.lib.js.Cocos2dxEditText android:id="@id/editbox_text" android:background="@android:color/white" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:paddingBottom="3.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="2.0dp" android:minHeight="40.0dp" android:drawableBottom="@drawable/cc_edittext_line" android:layout_weight="1.0" android:textCursorDrawable="@drawable/cc_edittext_cusor" android:layout_marginEnd="6.0dp" />
+        <Button android:textColor="@android:color/white" android:layout_gravity="center_vertical" android:id="@id/editbox_done" android:background="@drawable/cc_done_button_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:minWidth="40.0dp" android:minHeight="40.0dp" android:text="@string/done" android:layout_weight="0.0" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+</FrameLayout>

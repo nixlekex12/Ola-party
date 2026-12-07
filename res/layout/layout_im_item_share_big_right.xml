@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.im.ui.widget.ImTimeTextView android:gravity="center_horizontal" android:id="@id/tv_time" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerHorizontal="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <include android:id="@id/layoutCard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="15.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_time" layout="@layout/im_item_share_big_card_right" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="#666666" android:gravity="center" android:id="@id/tvTag" android:background="@drawable/shape_bg_share_card_tag" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="5.0dp" android:paddingStart="8.0dp" android:paddingEnd="7.0dp" app:layout_constraintEnd_toEndOf="@id/layoutCard" app:layout_constraintTop_toBottomOf="@id/layoutCard" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/bg_ffc102_stroke22_corner" android:layout_width="match_parent" android:layout_height="@dimen/dist_40dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="@dimen/dist_12dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/rankIcon" android:visibility="visible" android:layout_width="@dimen/dist_21dp" android:layout_height="@dimen/dist_21dp" android:src="@drawable/default_error_status" android:layout_marginEnd="@dimen/dist_8dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:layout_gravity="center_vertical" android:id="@id/rankTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Grandmastersteradsdsdda" android:maxLines="1" android:layout_marginEnd="@dimen/dist_10dp" />
+    </LinearLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|center" android:id="@id/selectLabel" android:visibility="visible" android:layout_width="31.0dp" android:layout_height="38.0dp" android:src="@drawable/icon_rank_select" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

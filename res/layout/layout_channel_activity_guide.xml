@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/layoutTips" android:clipChildren="false" android:clipToPadding="true" android:layout_width="142.0dp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_40dp" android:layout_marginStart="@dimen/dp_4">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#333" android:gravity="center_vertical" android:background="@drawable/shape_white_rect_radius_4" android:layout_width="match_parent" android:layout_height="@dimen/dist_48dp" android:text="@string/c_a_entrance_guide_tips" android:paddingStart="@dimen/dist_9dp" android:paddingEnd="@dimen/dist_9dp" />
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="-10.0dp" android:layout_marginStart="12.0dp">
+            <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/shape_white_rect_radius_2" android:layout_width="12.0dp" android:layout_height="12.0dp" android:rotation="45.0" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

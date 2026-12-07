@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/forecast_anchor_bg_iv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/forecast_anchor_bg_shadow_iv" android:background="@drawable/bg_66000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.weight.image.CircleImageView android:id="@id/forecast_anchor_avatar_iv" android:layout_width="66.0dp" android:layout_height="66.0dp" android:src="@drawable/icon_avatar_default_male" app:border_color="#26ffffff" app:border_width="3.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp" android:text="@string/title_game_loading" android:layout_marginStart="@dimen/dist_20dp" android:layout_marginEnd="@dimen/dist_20dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

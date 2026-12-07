@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/rootView" android:background="@drawable/bg_ffffff_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="176.0dp" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_9dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/leftImg" android:layout_width="@dimen/dist_18dp" android:layout_height="@dimen/dist_18dp" android:src="@drawable/icon_success" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/black" android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/toast_msg" android:background="@drawable/bg_ffffff_5dp" android:layout_width="wrap_content" android:layout_height="34.0dp" android:maxWidth="200.0dp" android:singleLine="true" android:layout_marginStart="@dimen/dist_5dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

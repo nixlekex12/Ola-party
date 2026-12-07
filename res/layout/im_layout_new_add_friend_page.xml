@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/titleBar" android:layout_width="match_parent" android:layout_height="48.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/titleBar" app:srlEnableLoadMore="false">
+        <com.yy.hiyo.channel.module.recommend.v3.widget.HomeNestedScrollView android:orientation="vertical" android:id="@id/nestedScrollView" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.weight.RoundFrameLayout android:id="@id/addFriendSearch" android:background="#f3f4f7" android:layout_width="match_parent" android:layout_height="32.0dp" android:layout_marginTop="8.0dp" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:RoundFrameLayout_radius="5.0dp">
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#999999" android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search" android:maxLines="1" android:drawableLeft="@drawable/icon_find_friend_search" android:drawablePadding="2.0dp" />
+                </com.yy.weight.RoundFrameLayout>
+                <com.yy.hiyo.relation.addfriend.widget.AddFriendEntranceView android:id="@id/addFriendEntranceView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:gravity="center_vertical" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="34.0dp" android:text="@string/suggested_friends" android:textAlignment="viewStart" android:paddingStart="@dimen/dist_15dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <Space android:id="@id/empty" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+            <com.yy.weight.YYPlaceHolderView android:id="@id/friendHolderView" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.hiyo.channel.module.recommend.v3.widget.HomeNestedScrollView>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

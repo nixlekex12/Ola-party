@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="#ffffebed" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/network_warning_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dist_15dp" android:src="@drawable/network_warning" android:layout_centerVertical="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dist_10dp" android:layout_marginRight="@dimen/dist_12dp" android:layout_toLeftOf="@id/network_warning_arrow" android:layout_toRightOf="@id/network_warning_iv" android:layout_centerVertical="true">
+        <com.yy.framework.core.ui.XQJustifyTextView android:textSize="@dimen/size_14sp" android:textColor="#ff4463" android:id="@id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/check_network_unavailable_tips" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/network_warning_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/dist_15dp" android:src="@drawable/network_warning_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</merge>

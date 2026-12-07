@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout style="@style/DialogStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="19.0sp" android:textColor="#1b1b1b" android:id="@id/title" android:paddingTop="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:contentDescription="error_message_title" android:layout_marginStart="25.0dp" />
+    <com.yy.base.memoryrecycle.views.YYScrollView style="@style/DialogContentLayoutStyle">
+        <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/message" android:contentDescription="error_message_body" style="@style/DialogTitleMsgText" />
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="28.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/btn_ok" android:layout_alignParentRight="true" android:contentDescription="error_message_ok" android:layout_alignParentEnd="true" style="@style/Dialog_Right_Button_Style" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/btn_copy" android:layout_toLeftOf="@id/btn_ok" android:contentDescription="error_message_copy" android:layout_toStartOf="@id/btn_ok" style="@style/Dialog_Left_Button_Style" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

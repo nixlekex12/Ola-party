@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/stb_title" android:layout_width="match_parent" android:layout_height="48.0dp" />
+    <WebView android:id="@id/web_view_ins" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.appbase.ui.widget.status.LoadingStatusLayout android:id="@id/layout_loading_ins" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

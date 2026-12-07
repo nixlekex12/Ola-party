@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:background="@drawable/bg_interactive_audience_guide" android:layout_width="352.0dp" android:layout_height="238.0dp" android:layout_marginTop="56.0dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:paddingStart="52.0dp" android:paddingEnd="52.0dp">
+        <com.yy.weight.viewpager.YYViewPager android:id="@id/liag_pager" android:layout_width="match_parent" android:layout_height="86.0dp" android:layout_marginTop="74.0dp" android:layout_alignParentTop="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_8sp" android:textStyle="bold" android:textColor="#a73720" android:gravity="center" android:id="@id/liag_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/text_interactive_room_owner_guide_one" android:maxLines="2" android:layout_below="@id/liag_pager" android:paddingStart="66.0dp" android:paddingEnd="66.0dp" />
+        <com.yy.hiyo.channel.plugins.voiceroom.plugin.interactivegame.worldfighting.guide.RoomAudienceGuideIndicator android:id="@id/liag_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="36.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

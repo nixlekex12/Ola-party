@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/bg_create_team_up_card_top" android:layout_width="match_parent" android:layout_height="106.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.channel.plugins.general.teamup.ui.CreateNoTeamUpPanelView android:id="@id/bgNoTeamUp" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_margin="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.hiyo.channel.plugins.general.teamup.ui.CreateTeamUpCardPanelView android:id="@id/createOneBtn" android:layout_width="0.0dp" android:layout_height="96.0dp" android:layout_marginBottom="@dimen/dist_10dp" android:layout_marginStart="230.0dp" android:layout_marginEnd="@dimen/dist_12dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/cardListRv" android:layout_width="0.0dp" android:layout_height="96.0dp" android:layout_marginBottom="@dimen/dist_10dp" android:layout_marginEnd="@dimen/dp_10" app:from_source="teamup_cardListRv" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/createOneBtn" app:layout_constraintStart_toStartOf="parent" />
+</merge>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="end|bottom" android:id="@id/followLayout" android:background="@drawable/shape_follow_float" android:layout_width="wrap_content" android:layout_height="40.0dp">
+        <com.yy.weight.image.RoundImageView android:id="@id/followAvatar" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/icon_avatar_default_male" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" app:borderRadius="100.0dp" />
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="end" android:id="@id/redPoint" android:background="@drawable/shape_red_point" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_alignTop="@id/followAvatar" android:layout_alignEnd="@id/followAvatar" app:layout_constraintBottom_toTopOf="@id/tv_tab_title" app:layout_constraintEnd_toEndOf="@id/tv_tab_title" app:layout_constraintStart_toEndOf="@id/tv_tab_title" app:layout_constraintTop_toTopOf="@id/tv_tab_title" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="6.0dp" android:layout_marginEnd="7.0dp" android:layout_toEndOf="@id/followAvatar">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/followTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ccffffff" android:id="@id/followTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" android:text="@string/teamup_short_tips_you_follow_living" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end|bottom" android:id="@id/float_follow_light" android:background="@drawable/teamup_float_follow_saoguang" android:visibility="gone" android:layout_width="64.0dp" android:layout_height="wrap_content" />
+</merge>

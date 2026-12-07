@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/net_error_iv" android:background="@drawable/default_no_network" android:layout_width="200.0dp" android:layout_height="160.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#cccccc" android:gravity="center" android:id="@id/text_desc_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/title_net_work_error_tips" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textColor="#ffffff" android:gravity="center_vertical" android:id="@id/try_again_tv" android:background="@drawable/bg_network_try_again" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="8.0dp" android:text="@string/title_net_work_error_try_again" android:drawableLeft="@drawable/icon_net_error_try_again" android:drawablePadding="6.0dp" android:drawableStart="@drawable/icon_net_error_try_again" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

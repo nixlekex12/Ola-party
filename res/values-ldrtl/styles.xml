@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Hago.CollapsingToolbarLayout" parent="@style/Hago">
+        <item name="collapsedTitleGravity">right</item>
+        <item name="expandedTitleGravity">right|top</item>
+    </style>
+</resources>

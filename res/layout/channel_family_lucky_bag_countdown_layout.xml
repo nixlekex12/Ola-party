@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/mDynamicImage" android:layout_width="35.0dp" android:layout_height="35.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/mIvIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/channel_icon_lucky_bag" android:layout_marginStart="5.0dp" app:layout_constraintBottom_toBottomOf="@id/mDynamicImage" app:layout_constraintEnd_toEndOf="@id/mDynamicImage" app:layout_constraintStart_toStartOf="@id/mDynamicImage" app:layout_constraintTop_toTopOf="@id/mDynamicImage" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="left|center" android:id="@id/mTvCountdown" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="23.0dp" android:includeFontPadding="false" android:layout_marginStart="7.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/mDynamicImage" app:layout_constraintTop_toTopOf="parent" />
+</merge>

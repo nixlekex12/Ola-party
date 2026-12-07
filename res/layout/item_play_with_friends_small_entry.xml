@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/card_bg" android:background="@drawable/bg_discover_play_with_friends" android:layout_width="match_parent" android:layout_height="0.0dp" app:borderRadius="8.0dp" app:layout_constraintDimensionRatio="h,8:3" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_0b0505" android:ellipsize="end" android:gravity="center" android:id="@id/card_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:text="@string/play_with_friends" android:maxLines="1" android:includeFontPadding="false" app:layout_constraintBottom_toTopOf="@id/card_recommend_list" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+    <com.yy.hiyo.bbs.bussiness.tag.vh.widget.BbsRotateListView android:id="@id/card_recommend_list" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/card_title" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="start|center" android:id="@id/navIcon" android:layout_width="wrap_content" android:layout_height="@dimen/hg_title_bar_height" android:src="@drawable/icon_back_black" android:scaleType="center" android:paddingStart="16.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#ff1a191c" android:gravity="center" android:layout_gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_marginStart="64.0dp" android:layout_marginEnd="64.0dp" app:hg_font="ROBOTO_BOLD" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|center" android:id="@id/rightIcon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/hg_title_bar_height" android:scaleType="center" android:paddingEnd="16.0dp" />
+</merge>

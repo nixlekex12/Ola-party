@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_error" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_im_send_error" />
+    <com.yy.weight.LoadingView android:id="@id/loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:lv_color="#fff" app:lv_flashTime="250" app:lv_radius="2.5dp" app:lv_space="4.0dp"
+      xmlns:app="http://schemas.android.com/apk/res-auto" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

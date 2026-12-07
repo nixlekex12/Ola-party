@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_avatar" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginStart="5.0dp" app:is_circle="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#333333" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="220.0dp" android:singleLine="true" android:layout_marginStart="5.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/iv_avatar" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_game_icon" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginStart="5.0dp" app:borderRadius="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/tv_text" app:layout_constraintTop_toTopOf="parent" app:type="round" />
+</merge>

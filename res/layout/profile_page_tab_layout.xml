@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Space android:id="@id/left_space" android:visibility="gone" android:layout_width="5.0dp" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0sp" android:textColor="#333333" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="60.0dp" android:paddingStart="10.0dp" app:layout_constraintStart_toEndOf="@id/left_space" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/color_999999" android:layout_gravity="center_vertical" android:id="@id/tvCount" android:background="@drawable/shape_profile_tab_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dp" android:paddingStart="6.0dp" android:paddingEnd="6.0dp" android:layout_marginStart="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/tv_title" app:layout_constraintTop_toTopOf="parent" />
+    <Space android:id="@id/lastSpace" android:layout_width="@dimen/dist_10dp" android:layout_height="@dimen/dist_1dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/tvCount" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

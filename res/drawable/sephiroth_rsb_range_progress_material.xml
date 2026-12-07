@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/background">
+        <shape android:tint="?colorControlNormal" android:shape="rectangle">
+            <size android:height="@dimen/sephiroth_range_progress_bar_height_material" />
+            <solid android:color="@color/sephiroth_white_disabled_material" />
+        </shape>
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/secondaryProgress">
+        <scale android:scaleWidth="100%">
+            <selector>
+                <item android:state_enabled="false" android:drawable="@android:color/transparent" />
+                <item>
+                    <shape android:tint="?colorControlActivated" android:shape="rectangle">
+                        <corners android:radius="0.0dp" />
+                        <size android:height="@dimen/sephiroth_range_progress_bar_height_material" />
+                        <solid android:color="@color/sephiroth_white_disabled_material" />
+                    </shape>
+                </item>
+            </selector>
+        </scale>
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/progress">
+        <shape android:tint="?colorControlActivated" android:shape="rectangle">
+            <size android:height="@dimen/sephiroth_range_progress_bar_height_material" />
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+</layer-list>

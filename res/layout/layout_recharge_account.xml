@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/fl_root" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="#fff" android:layout_width="match_parent" android:layout_height="48.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_back" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="10.0dp" android:src="@drawable/icon_nav_back" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_alignParentStart="true" />
+        <com.yy.weight.image.CircleImageView android:id="@id/hago_logo" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_recharge_account_avatar" android:layout_centerVertical="true" android:layout_marginStart="50.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_account_hago_recharge" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/hago_logo" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.weight.YYPlaceHolderView android:id="@id/banner_holder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/chat_layout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_chat" android:background="#f3f3f3" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_recharge_account" app:reverseLayout="true" app:stackFromEnd="true" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.weight.YYPlaceHolderView android:id="@id/tab_holder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

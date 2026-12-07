@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/samescreen_item_container" android:clipChildren="true" android:clipToPadding="true" android:layout_width="210.0dp" android:layout_height="210.0dp" app:cardBackgroundColor="#fff" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp" app:contentPadding="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:layout_gravity="center" android:id="@id/iv_samescreen_game" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:borderRadius="4.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="bottom" android:id="@id/samescreen_download_mark" android:background="#48000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end" android:id="@id/tv_maintain" android:background="@drawable/maintaining_a" android:paddingLeft="6.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="22.0dp" android:text="@string/maintaining" />
+</androidx.cardview.widget.CardView>

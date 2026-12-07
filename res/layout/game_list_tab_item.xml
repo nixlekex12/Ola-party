@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#050505" android:gravity="center" android:id="@id/title" android:background="#f3f4f7" android:layout_width="wrap_content" android:layout_height="28.0dp" android:lines="1" android:includeFontPadding="false" app:radius="5.0dp" />
+    <View android:layout_gravity="end|top" android:id="@id/redDot" android:background="@drawable/main_nav_red_dot" android:visibility="gone" android:layout_width="8.0dp" android:layout_height="8.0dp" android:layout_marginTop="4.0dp" android:layout_marginEnd="4.0dp" />
+</FrameLayout>

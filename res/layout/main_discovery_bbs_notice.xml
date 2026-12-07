@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent" android:paddingEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_notice_black_new" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="8.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/redDotText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:maxLines="1" android:layout_marginStart="8.0dp" />
+</merge>

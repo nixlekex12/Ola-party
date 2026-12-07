@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/common_color_10" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/tips_tv_bg_view" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="98.0dp" android:layout_marginBottom="74.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/color_333333" android:gravity="center" android:id="@id/tipsTv" android:background="@drawable/shape_ffffff_20_corner" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:paddingStart="70.0dp" android:paddingEnd="70.0dp" app:layout_constraintBottom_toBottomOf="@id/tips_tv_bg_view" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/tips_tv_bg_view" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

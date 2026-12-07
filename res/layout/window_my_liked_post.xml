@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:gravity="center_vertical" android:id="@id/titleBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" app:navigationIcon="@drawable/tool_bar_back" app:title="@string/title_liked_post" app:titleTextColor="#0b0505" />
+    <com.yy.hiyo.bbs.bussiness.mixmodule.LikePostPage android:id="@id/likePage" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

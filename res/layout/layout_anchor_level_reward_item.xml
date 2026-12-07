@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/shape_14ffffff_5" android:layout_width="80.0dp" android:layout_height="96.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/rewardIcon" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="9.0dp" android:scaleType="centerInside" android:rotationY="@integer/locale_rotate_icon" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="#80ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/rewardName" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:lines="2" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeLinearLayout android:orientation="horizontal" android:id="@id/channel_msg_content" android:layout_width="wrap_content" android:layout_height="wrap_content" app:theme_key="msg_share_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_c_head" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginTop="@dimen/channel_chat_text_content_margin" android:layout_marginBottom="@dimen/channel_chat_text_content_margin" android:layout_marginStart="@dimen/channel_chat_text_content_margin" />
+    <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeTextView android:textSize="13.0sp" android:id="@id/tv_c_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginRight="16.0dp" android:layout_marginBottom="5.0dp" android:maxWidth="176.0dp" android:layout_marginStart="@dimen/channel_chat_text_content_margin" android:layout_marginEnd="16.0dp" app:theme_key="msg_share_text" />
+</com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeLinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/dialog_msg_text_fnt" android:textColor="@color/action_sheet_text_warn" android:gravity="start|center" android:background="@drawable/popup_dialog_btn_color_cancel" android:paddingLeft="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp" android:layout_alignParentBottom="true" android:textAlignment="viewStart" android:paddingStart="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

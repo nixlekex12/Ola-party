@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="360.0dp" android:layout_height="320.0dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bg_honor_share" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_honor_img" android:layout_width="180.0dp" android:layout_height="180.0dp" android:layout_marginTop="18.0dp" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="27.0sp" android:textStyle="bold" android:id="@id/tv_honor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="10.0dp" android:layout_below="@id/iv_honor_img" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:gravity="center_horizontal" android:id="@id/tv_honor_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="14.0dp" android:layout_marginRight="10.0dp" android:layout_below="@id/tv_honor_name" android:layout_centerHorizontal="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:background="@color/white" android:paddingLeft="10.0dp" android:paddingTop="3.0dp" android:paddingRight="10.0dp" android:paddingBottom="3.0dp" android:layout_width="360.0dp" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="105.0dp" android:layout_height="31.0dp" android:src="@drawable/winstreak_share_logo" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="17.0dp" android:textColor="@color/black" android:gravity="right|center" android:layout_gravity="center_vertical" android:id="@id/streak_win_share_logo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/splash_logo_des" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

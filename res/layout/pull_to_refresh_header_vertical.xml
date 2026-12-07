@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/fl_inner" android:paddingLeft="@dimen/header_footer_left_right_padding" android:paddingTop="@dimen/header_footer_top_bottom_padding" android:paddingRight="@dimen/header_footer_left_right_padding" android:paddingBottom="@dimen/header_footer_top_bottom_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="left|center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/pull_to_refresh_image" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYProgressBar android:layout_gravity="center" android:id="@id/pull_to_refresh_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" style="?android:progressBarStyleSmall" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <com.handmark.pulltorefresh.library.internal.BallRotationProgressBar android:id="@id/pull_loading_animview" android:visibility="visible" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginTop="10.0dp" app:brOnscroll="true" app:brVibrator="true" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#09c7ff" android:id="@id/pull_loading_hint_text" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_toRightOf="@id/pull_loading_animview" android:layout_centerVertical="true" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/loading_txt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/pull_loading_animview" android:layout_centerHorizontal="true">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textAppearance="?android:textAppearance" android:textSize="14.0sp" android:textStyle="normal" android:textColor="#a0a0a0" android:id="@id/pull_to_refresh_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textAppearance="?android:textAppearanceSmall" android:textColor="#a0a0a0" android:id="@id/pull_to_refresh_sub_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</merge>

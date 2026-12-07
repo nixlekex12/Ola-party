@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:paddingBottom="@dimen/dist_15dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#ff999999" android:layout_gravity="center_vertical" android:id="@id/timeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp">
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:background="#d8d8d8" android:layout_width="1.0dp" android:layout_height="4.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="5.0dp" android:src="@drawable/icon_bbs_location_grey" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#ff999999" android:layout_gravity="center_vertical" android:id="@id/contentTv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:id="@id/view" android:background="#d8d8d8" android:layout_width="1.0dp" android:layout_height="4.0dp" android:layout_marginLeft="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/iv_type" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginLeft="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="@color/color_999999" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/viewCountTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:drawablePadding="@dimen/dist_2dp" android:drawableStart="@drawable/icon_bbs_view_count_grey" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

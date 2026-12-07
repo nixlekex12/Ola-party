@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/vsrpid_middle" android:layout_width="1.0dp" android:layout_height="1.0dp" android:layout_centerInParent="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@drawable/color_space_room_profile_indicator_text" android:ellipsize="end" android:gravity="center" android:id="@id/info_text" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/text_space_room_profile_information" android:maxLines="1" android:lines="1" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="10.0dp" android:layout_toStartOf="@id/vsrpid_middle" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@drawable/color_space_room_profile_indicator_text" android:ellipsize="end" android:gravity="center" android:id="@id/online_text" android:layout_width="match_parent" android:layout_height="match_parent" android:maxLines="1" android:lines="1" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="10.0dp" android:layout_toEndOf="@id/vsrpid_middle" />
+    <View android:id="@id/vsrpid_slider" android:background="#ffef16" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_3dp" android:layout_marginBottom="@dimen/dist_8dp" android:layout_alignParentBottom="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rvTypeList" android:background="@drawable/shape_square_topics_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" app:from_source="layout_square_page" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/viewLine" android:background="#eeeeee" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.yy.hiyo.bbs.bussiness.common.CommonPostListView android:id="@id/postListView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

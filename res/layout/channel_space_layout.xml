@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/channel_zone_entrance_bg" android:layout_width="wrap_content" android:layout_height="@dimen/dist_22dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/dist_18dp" android:layout_height="@dimen/dist_18dp" android:src="@drawable/icon_channel_zone" android:layout_marginStart="@dimen/dist_6dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="#fff" android:layout_gravity="center_vertical" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/channel_zone_str" android:layout_marginStart="27.0dp" android:layout_marginEnd="@dimen/dist_6dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="end|top" android:id="@id/redPoint" android:visibility="gone" android:layout_width="@dimen/dist_7dp" android:layout_height="@dimen/dist_7dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

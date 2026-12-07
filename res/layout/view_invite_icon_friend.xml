@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/shape_friend_icon_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_avatar" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="1.5dp" app:borderRadius="13.5dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/view_status" android:layout_width="9.0dp" android:layout_height="9.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

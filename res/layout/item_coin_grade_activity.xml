@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/shape_item_coin_grade_activity" android:padding="4.0dp" android:layout_width="90.0dp" android:layout_height="120.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/riv_cover" android:layout_width="match_parent" android:layout_height="82.0dp" android:scaleType="centerCrop" app:borderRadius="6.0dp" app:cornerBottomLeft="false" app:cornerBottomRight="false" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/color_050505" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="4.0dp" android:maxLines="2" android:fontFamily="sans-serif-medium" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

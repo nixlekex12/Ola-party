@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d Amigo</item>
+        <item quantity="one">%d Amigo</item>
+        <item quantity="other">%d Amigos</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d archivos</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificación nueva</item>
+        <item quantity="other">%d notificaciones nuevas</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">Acabas de superar a &lt;font color=#ffd800>%d&lt;/font> amigo</item>
+        <item quantity="one">Acabas de superar a &lt;font color=#ffd800>%d&lt;/font> amigo</item>
+        <item quantity="other">Acabas de superar a &lt;font color=#ffd800>%d&lt;/font> amigos</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">Acabas de superar a &lt;font color=#ffd800>%d&lt;/font> jugador</item>
+        <item quantity="one">Acabas de superar a &lt;font color=#ffd800>%d&lt;/font> jugador</item>
+        <item quantity="other">Acabas de superar a &lt;font color=#ffd800>%d&lt;/font> jugadores</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d día</item>
+        <item quantity="one">%1$d día</item>
+        <item quantity="other">%1$d días</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d hora</item>
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d min</item>
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d mes</item>
+        <item quantity="one">%1$d mes</item>
+        <item quantity="other">%1$d meses</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d segundo</item>
+        <item quantity="one">%1$d segundo</item>
+        <item quantity="other">%1$d segundos</item>
+    </plurals>
+</resources>

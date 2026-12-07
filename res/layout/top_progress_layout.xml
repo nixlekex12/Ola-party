@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/ll_content" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYProgressBar android:id="@id/progressBar" android:layout_width="0.0dp" android:layout_height="0.0dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/progress_ff2cec_bg" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?android:progressBarStyleHorizontal" />
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/guide" android:visibility="visible" android:layout_width="1.0dp" android:layout_height="1.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/sweep_img" android:background="@drawable/icon_sweep_red" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0.0dp" android:rotationY="@integer/locale_rotate_icon" app:layout_constraintBottom_toBottomOf="@id/progressBar" app:layout_constraintEnd_toEndOf="@id/guide" app:layout_constraintTop_toTopOf="@id/progressBar" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

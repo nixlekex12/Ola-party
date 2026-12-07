@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="24.0sp" android:textStyle="bold" android:id="@id/mTvSelfScore" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="#ffffff" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=":" android:includeFontPadding="false" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="24.0sp" android:textStyle="bold" android:id="@id/mTvOthersScore" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</merge>

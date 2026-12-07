@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/sb" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:from_source="family_member_living" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/sb" android:layout_width="wrap_content" android:layout_height="50.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/ivBack" android:background="@drawable/select_1a000000_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:src="@drawable/icon_nav_back" android:layout_marginStart="10.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#0b0505" android:id="@id/simple_title_left_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="@string/title_family_living_member" android:layout_marginStart="12.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

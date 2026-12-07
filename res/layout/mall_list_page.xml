@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="mall_list" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="4" />
+    <com.yy.weight.YYPlaceHolderView android:layout_gravity="center" android:id="@id/emptyHolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-20.0dp" />
+</merge>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/upperBg" android:layout_width="match_parent" android:layout_height="240.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/upperCoverBg" android:layout_width="match_parent" android:layout_height="240.0dp" android:alpha="0.0" />
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/bottomBg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="240.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/appbarLayout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="30.0sp" android:textColor="@color/white" android:id="@id/titleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48.0dp" android:layout_marginStart="15.0dp" />
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/contentTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="20.0dp" android:lineSpacingExtra="4.0dp" android:lineSpacingMultiplier="1.0" android:layout_marginStart="15.0dp" android:layout_marginEnd="116.0dp" />
+                </com.yy.base.memoryrecycle.views.YYLinearLayout>
+                <com.yy.base.memoryrecycle.views.YYToolBar android:id="@id/toolBar" android:layout_width="match_parent" android:layout_height="48.0dp" android:minHeight="48.0dp" app:layout_collapseMode="pin">
+                    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="start|center" android:id="@id/backIv" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/nav_back_white" android:layout_marginStart="15.0dp" />
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="start|center" android:id="@id/topBarTitleTv" android:layout_width="wrap_content" android:layout_height="30.0dp" android:maxWidth="200.0dp" android:maxLines="1" android:fontFamily="sans-serif-medium" android:layout_marginStart="10.0dp" />
+                </com.yy.base.memoryrecycle.views.YYToolBar>
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:srlEnableRefresh="false">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recyclerView" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" app:from_source="layout_channel_category_list_page" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

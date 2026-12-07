@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:orientation="vertical" android:id="@id/clip_scrollview" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:layout_gravity="center_horizontal" android:id="@id/clip_lyric_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp" android:layout_marginBottom="30.0dp" app:from_source="view_clip_lyric" />
+            <com.yy.hiyo.record.common.mtv.lyric.widget.ClipHandleView android:id="@id/clip_handle_start" android:layout_width="match_parent" android:layout_height="wrap_content" app:view_position="start" />
+            <com.yy.hiyo.record.common.mtv.lyric.widget.ClipHandleView android:id="@id/clip_handle_end" android:layout_width="match_parent" android:layout_height="wrap_content" app:view_position="end" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    </androidx.core.widget.NestedScrollView>
+    <CheckBox android:textSize="@dimen/dist_11dp" android:textColor="#02091a" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/clip_sing_all_check" android:background="@drawable/shape_clip_sing_all" android:layout_width="100.0dp" android:layout_height="@dimen/dist_30dp" android:layout_marginBottom="@dimen/dist_40dp" android:button="@null" android:text="@string/clip_lyric_sing_all" android:maxLines="1" android:drawableStart="@drawable/selector_sing_all" android:fontFamily="Roboto-Medium" android:paddingStart="@dimen/dist_5dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

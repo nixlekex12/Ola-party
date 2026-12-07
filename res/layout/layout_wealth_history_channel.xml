@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/shape_white_3dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/rv_wealth_history_close" android:background="@drawable/icon_close_bocai_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="11.0dp" android:layout_marginRight="20.0dp" android:text="@string/tips_wealth_history_title" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#999999" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_wealth_history_null" android:paddingBottom="127.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="47.0dp" android:text="@string/tips_wealth_history_null" android:drawableTop="@drawable/icon_default_no_data" android:drawablePadding="26.0dp" />
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/srl_wealth_refresh" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_wealth_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" app:from_source="layout_wealth_history_channel" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

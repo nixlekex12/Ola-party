@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:gravity="center_vertical" android:id="@id/categoryToolbar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" app:contentInsetStart="@dimen/dist_15dp" app:contentInsetStartWithNavigation="0.0dp" app:navigationIcon="@drawable/icon_nav_back" app:titleTextColor="#0b0505" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/categoryStatusLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/categoryRv" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="channel_window_setting_category" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/mMentionChar" android:background="#f3f3f3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="6.0dp" android:paddingStart="18.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.image.CircleImageView android:id="@id/mHeader" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginTop="15.0dp" android:layout_marginStart="15.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/mMentionChar" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#0b0505" android:id="@id/mNick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginStart="17.0dp" app:layout_constraintStart_toEndOf="@id/mHeader" app:layout_constraintTop_toBottomOf="@id/mMentionChar" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="15.0dp" android:layout_marginStart="75.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/mHeader" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

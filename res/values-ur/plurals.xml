@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d دوست</item>
+        <item quantity="one">%d دوست</item>
+        <item quantity="other">%d دوست</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d فائلیں</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d نئی اطلاع</item>
+        <item quantity="other">%d نئی اطلاعات</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">آپ نے بالکل ابھی &lt;font color=#ffd800>%d&lt;/font> دوست سے سبقت لی ہے</item>
+        <item quantity="one">آپ نے بالکل ابھی &lt;font color=#ffd800>%d&lt;/font> دوست سے سبقت لی ہے</item>
+        <item quantity="other">آپ نے بالکل ابھی &lt;font color=#ffd800>%d&lt;/font> دوستوں سے سبقت لی ہے</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">آپ نے بالکل ابھی &lt;font color=#ffd800>%d&lt;/font> پلیئر سے سبقت لی ہے</item>
+        <item quantity="one">آپ نے بالکل ابھی &lt;font color=#ffd800>%d&lt;/font> پلیئر سے سبقت لی ہے</item>
+        <item quantity="other">آپ نے بالکل ابھی &lt;font color=#ffd800>%d&lt;/font> پلیئرز سے سبقت لی ہے</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d دن</item>
+        <item quantity="one">%1$d دن</item>
+        <item quantity="other">%1$d ایام</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d گھنٹہ</item>
+        <item quantity="one">%1$d گھنٹہ</item>
+        <item quantity="other">%1$d گھنٹے</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d منٹ</item>
+        <item quantity="one">%1$d منٹ</item>
+        <item quantity="other">%1$d منٹس</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d مہینہ</item>
+        <item quantity="one">%1$d مہینہ</item>
+        <item quantity="other">%1$d مہینے</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d سیکنڈ</item>
+        <item quantity="one">%1$d سیکنڈ</item>
+        <item quantity="other">%1$d سیکنڈز</item>
+    </plurals>
+</resources>

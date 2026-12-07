@@ -1,0 +1,45 @@
+.class final Lcom/yy/game/gamemodule/pkgame/gameresult/pkevent/PkEventResultPage$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/media/MediaPlayer$OnCompletionListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/game/gamemodule/pkgame/gameresult/pkevent/PkEventResultPage;->v()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Landroid/media/MediaPlayer;
+
+
+# direct methods
+.method constructor <init>(Landroid/media/MediaPlayer;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/game/gamemodule/pkgame/gameresult/pkevent/PkEventResultPage$b;->a:Landroid/media/MediaPlayer;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCompletion(Landroid/media/MediaPlayer;)V
+    .locals 0
+
+    iget-object p1, p0, Lcom/yy/game/gamemodule/pkgame/gameresult/pkevent/PkEventResultPage$b;->a:Landroid/media/MediaPlayer;
+
+    invoke-virtual {p1}, Landroid/media/MediaPlayer;->release()V
+
+    return-void
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/dragBarBg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/dragBarNewBg" android:background="@drawable/shape_channel_public_screen_drag_bar" android:layout_width="match_parent" android:layout_height="150.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/dragBarView" android:layout_width="match_parent" android:layout_height="40.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_horizontal" android:id="@id/dragBarIndicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:src="@drawable/icon_publicscreen_dragbar_expand" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="right" android:id="@id/collapsedBtn" android:background="@drawable/icon_collapsed_screen_btn" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginTop="8.0dp" android:layout_marginEnd="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="right" android:id="@id/expandBtn" android:background="@drawable/icon_expand_screen_btn" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginTop="65.0dp" android:layout_marginEnd="10.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/base_item_root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.WaveView android:id="@id/speak_anim" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/avatar" app:layout_constraintEnd_toEndOf="@id/avatar" app:layout_constraintStart_toStartOf="@id/avatar" app:layout_constraintTop_toTopOf="@id/avatar" />
+    <com.yy.weight.image.CircleImageView android:id="@id/avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="6.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/seat_index" android:layout_width="8.0dp" android:layout_height="8.0dp" android:includeFontPadding="false" app:layout_constraintBottom_toBottomOf="@id/avatar" app:layout_constraintStart_toStartOf="@id/avatar" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/micIcon" android:visibility="gone" android:layout_width="9.0dp" android:layout_height="9.0dp" android:scaleType="fitCenter" app:layout_constraintBottom_toBottomOf="@id/avatar" app:layout_constraintEnd_toEndOf="@id/avatar" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

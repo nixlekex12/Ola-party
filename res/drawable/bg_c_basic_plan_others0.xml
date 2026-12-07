@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/basic_pc_bg_topstart_radius" android:topRightRadius="@dimen/basic_pc_bg_topend_radius" android:bottomLeftRadius="@dimen/basic_pc_bg_bottomleft_radius" android:bottomRightRadius="@dimen/basic_pc_bg_bottomright_radius" />
+    <gradient android:startColor="#ffffff" android:endColor="#d9ffffff" android:angle="-90.0" android:type="linear" android:centerColor="#e6ffffff" />
+    <stroke android:width="1.0px" android:color="#26000000" />
+</shape>

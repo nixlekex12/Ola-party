@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/normal_snack_bar_rlv" android:background="@drawable/background_ksnack_normal" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:elevation="8.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#fff" android:gravity="left" android:id="@id/snack_bar_txt_message" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/snack_bar_btn_action" android:layout_centerVertical="true" />
+        <com.yy.base.memoryrecycle.views.YYButton android:textColor="@android:color/primary_text_dark" android:id="@id/snack_bar_btn_action" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Deneme" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:textAllCaps="false" style="@style/Base.TextAppearance.AppCompat.Widget.Button.Borderless.Colored" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

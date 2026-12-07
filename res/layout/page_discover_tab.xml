@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hago.android.discover.modules.title.DiscoverTabTitleView android:id="@id/topBar" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/titleDivider" android:background="#eaebf0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.yy.appbase.widget.NetworkUnavailableLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlFooterTriggerRate="16.0" app:srlHeaderMaxDragRate="1.2" app:srlHeaderTriggerRate="0.5">
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" app:elevation="0.0dp" app:layout_behavior="com.hago.android.discover.FixedAppBarLayoutBehavior">
+                <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/listView" android:layout_width="match_parent" android:layout_height="wrap_content" app:from_source="page_discover_tab" app:layout_scrollFlags="scroll" />
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:layout_gravity="center_vertical" android:id="@id/slidingTabLayout" android:layout_width="0.0dp" android:layout_height="50.0dp" android:layout_weight="1.0" app:tl_indicator_color="#ffef16" app:tl_indicator_corner_radius="@dimen/dist_1dp" app:tl_indicator_gravity="BOTTOM" app:tl_indicator_height="@dimen/dist_3dp" app:tl_indicator_margin_bottom="@dimen/dist_5dp" app:tl_indicator_margin_top="@dimen/dist_2dp" app:tl_indicator_width="@dimen/dist_20dp" app:tl_tab_padding="@dimen/dist_15dp" app:tl_textBold="SELECT" app:tl_textSelectColor="@color/color_050505" app:tl_textSelectSize="@dimen/size_18sp" app:tl_textUnselectColor="@color/color_050505" app:tl_textUnselectSize="@dimen/size_14sp" />
+                    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="bottom" android:id="@id/secretCallIv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_discover_secret_call" android:scaleType="centerCrop" android:layout_marginEnd="@dimen/dist_15dp" />
+                </com.yy.base.memoryrecycle.views.YYLinearLayout>
+                <com.yy.base.memoryrecycle.views.YYView android:id="@id/tabDivider" android:background="#eaebf0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            </com.google.android.material.appbar.AppBarLayout>
+            <com.yy.weight.viewpager.YYViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</merge>

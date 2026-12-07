@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/emjio_setting_add" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

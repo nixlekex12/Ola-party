@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/download_mark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="#48000000" app:borderRadius="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/download_animation" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/progress_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <com.yy.base.memoryrecycle.views.YYProgressBar android:id="@id/download_progress_bar" android:layout_width="160.0dp" android:layout_height="6.0dp" android:max="100" android:progress="5" android:progressDrawable="@drawable/download_progress_bar" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/progress_text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_white" android:gravity="center" android:id="@id/progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downloading_progress" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_white" android:id="@id/progress_size_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/downloading_progress" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/pause_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/pause_icon" android:background="@drawable/ico_pause" android:layout_width="30.0dp" android:layout_height="30.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/color_white" android:id="@id/pause_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/short_summary_pause" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/progress_bubble" android:layout_width="45.0dp" android:layout_height="45.0dp" android:layout_marginLeft="-22.0dp" android:layout_marginBottom="-6.0dp" android:layout_above="@id/progress_container" android:layout_alignLeft="@id/progress_container" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/download_finish_light" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="-195.0dp" android:src="@drawable/download_finish_light" android:scaleType="fitXY" android:layout_marginStart="-195.0dp" />
+</merge>

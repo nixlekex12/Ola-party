@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/videoIv" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:contentDescription="video" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.appbase.ui.widget.RadiusCardView android:id="@id/videoPlaceholder" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="@id/videoIv" app:layout_constraintEnd_toEndOf="@id/videoIv" app:layout_constraintStart_toStartOf="@id/videoIv" app:layout_constraintTop_toTopOf="@id/videoIv" app:rcv_bottomLeftRadius="5.0dp" app:rcv_bottomRightRadius="5.0dp" app:rcv_topLeftRadius="5.0dp" app:rcv_topRightRadius="5.0dp">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/videoCacheIV" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+            <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_small_play" />
+        </com.yy.appbase.ui.widget.RadiusCardView>
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffff" android:id="@id/timeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="7.0dp" android:layout_marginBottom="8.0dp" android:layout_marginEnd="7.0dp" app:layout_constraintBottom_toBottomOf="@id/videoIv" app:layout_constraintEnd_toEndOf="@id/videoIv" app:layout_constraintRight_toRightOf="@id/videoIv" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

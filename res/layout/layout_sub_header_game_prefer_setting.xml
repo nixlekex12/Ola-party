@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/divider" android:background="@color/color_f3f3f3" android:layout_width="match_parent" android:layout_height="6.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="@color/black_0b0505" android:ellipsize="end" android:gravity="start|center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="49.0dp" android:maxLines="1" android:includeFontPadding="false" android:paddingStart="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:gravity="center|top" android:id="@id/tv_no_data" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/tips_not_yet_select_interest_label" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

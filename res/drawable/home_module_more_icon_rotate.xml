@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate android:drawable="@drawable/home_module_more_icon" android:fromDegrees="@integer/locale_rotate_icon" android:toDegrees="@integer/locale_rotate_icon"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

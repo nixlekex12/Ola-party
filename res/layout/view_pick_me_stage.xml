@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:background="@drawable/bg_pickme_stage_normal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textColor="@color/color_white" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center" android:id="@id/tipView" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="174.0dp" android:layout_height="43.0dp" android:singleLine="true" android:includeFontPadding="false" android:paddingStart="@dimen/dist_16dp" android:paddingEnd="@dimen/dist_16dp" />
+</merge>

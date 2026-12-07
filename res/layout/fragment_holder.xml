@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/fragment_holder" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fragment_placeholder" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/top_shadow" android:background="@drawable/gradient_background_flipped" android:layout_width="match_parent" android:layout_height="@dimen/default_status_action_height" android:contentDescription="@null" />
+    <include android:id="@id/bottom_actions" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/bottom_actions" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

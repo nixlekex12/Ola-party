@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center" android:background="@color/white" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/icon_hago_square" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_square_active" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:src="@drawable/icon_more_entry" android:layout_alignTop="@id/tv_hago_square" android:layout_alignBottom="@id/tv_hago_square" android:layout_marginStart="2.0dp" android:layout_toEndOf="@id/tv_hago_square" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#0b0505" android:gravity="center" android:id="@id/tv_hago_square" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_go_to_hago_square" android:layout_alignTop="@id/icon_hago_square" android:layout_alignBottom="@id/icon_hago_square" android:layout_marginStart="2.0dp" android:layout_toEndOf="@id/icon_hago_square" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

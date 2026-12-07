@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_single_game_anim_item_lt" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginLeft="65.0dp" android:layout_marginStart="60.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_single_game_anim_item_lb" android:layout_width="46.0dp" android:layout_height="46.0dp" android:layout_marginBottom="29.0dp" android:layout_alignParentBottom="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_single_game_anim_item_rc" android:layout_width="46.0dp" android:layout_height="46.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="20.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/bg_live_function" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="34.0dp" android:paddingStart="15.0dp" android:paddingEnd="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_fun" android:background="@drawable/bg_live_pause" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/tv_fun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:maxWidth="90.0dp" android:text="@string/title_keep_shooting" android:layout_marginStart="4.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/vergi_whole" android:layout_width="250.0dp" android:layout_height="400.0dp" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/vergi_back_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <FrameLayout android:id="@id/vergi_video_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/vergi_front_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <View android:id="@id/vergi_line" android:layout_width="match_parent" android:layout_height="@dimen/dist_1dp" android:layout_marginBottom="80.0dp" android:layout_alignParentBottom="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/vergi_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/vergi_line" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

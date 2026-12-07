@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:paddingRight="@dimen/dist_15dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:paddingStart="@dimen/dist_15dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/imBack" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:src="@drawable/nav_back_black" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_18sp" android:textColor="@color/black_0b0505" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dist_10dp" android:text="@string/profile_label" android:layout_weight="1.0" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tvOk" android:background="@drawable/profile_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_label_ok" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_333333" android:id="@id/tvSelect" android:paddingRight="@dimen/dist_15dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rvSelected" android:paddingLeft="@dimen/dist_5dp" android:paddingRight="@dimen/dist_15dp" android:paddingBottom="12.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:from_source="layout_personal_label" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rvUnSelect" android:paddingLeft="@dimen/dist_5dp" android:paddingRight="@dimen/dist_15dp" android:paddingBottom="30.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_personal_label2" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

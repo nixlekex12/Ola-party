@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="15.0dp" android:paddingEnd="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.im.ui.widget.ImTimeTextView android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/content" android:padding="9.0dp" android:layout_width="254.0dp" android:layout_height="wrap_content" android:layout_below="@id/tv_time" android:layout_alignParentRight="true" android:layout_alignWithParentIfMissing="true" android:layout_alignParentEnd="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="#0b0505" android:id="@id/tv_txt_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginRight="9.0dp" android:includeFontPadding="false" android:layout_marginStart="7.0dp" android:layout_marginEnd="7.0dp" />
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/color_white" android:layout_width="210.0dp" android:layout_height="75.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="12.0dp" android:layout_below="@id/tv_txt_msg" android:layout_alignLeft="@id/tv_txt_msg" android:layout_alignWithParentIfMissing="true" android:layout_alignStart="@id/tv_txt_msg">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_icon" android:layout_width="204.0dp" android:layout_height="69.0dp" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.ClipLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.ClipMask android:id="@id/heartClip" android:background="@drawable/ic_hart" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/bgView" android:background="#41083c" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/progressSvga" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.yy.weight.ClipLayout>

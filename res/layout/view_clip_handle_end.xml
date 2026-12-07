@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dist_15dp" android:paddingEnd="@dimen/dist_15dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:background="#ffb802" android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#ffffff" android:gravity="center" android:background="@drawable/icon_clip_end" android:layout_width="wrap_content" android:layout_height="20.0dp" android:minWidth="@dimen/dist_40dp" android:text="@string/clip_lyric_end" android:paddingStart="@dimen/dist_12dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

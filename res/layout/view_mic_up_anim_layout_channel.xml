@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/view_svga" android:layout_width="match_parent" android:layout_height="202.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="top" android:orientation="horizontal" android:id="@id/fl_top_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="130.0dp" android:maxLines="1" android:textAllCaps="true" app:autoSizeMaxTextSize="14.0sp" app:autoSizeMinTextSize="10.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/iv_rules" android:background="@drawable/icon_mic_up_rules" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginRight="16.0dp" android:layout_marginEnd="16.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center|bottom" android:orientation="horizontal" android:id="@id/ll_bottom_container" android:layout_width="wrap_content" android:layout_height="24.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYTextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="#cccccc" android:gravity="center" android:layout_gravity="center" android:background="@drawable/seat_leave" android:layout_width="20.0dp" android:layout_height="20.0dp" android:text="@string/short_tips_room_off_line" android:maxLines="1" android:lines="1" android:singleLine="true" android:textAllCaps="true" app:autoSizeMaxTextSize="9.0sp" app:autoSizeMinTextSize="6.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

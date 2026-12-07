@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.hiyo.component.publicscreen.widge.BaseBasicUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true" />
+    <include android:layout_width="220.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/butv_c" android:layout_marginStart="@dimen/channel_chat_text_content_margin_start" android:layout_alignParentStart="true" layout="@layout/layout_share_link_msg_content" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

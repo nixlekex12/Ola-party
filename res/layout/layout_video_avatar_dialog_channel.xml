@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:gravity="center_vertical" android:id="@id/tvVideoMicDialogTitle" android:background="#f0f0f0" android:layout_width="match_parent" android:layout_height="35.0dp" android:text="@string/multi_video_dialog_title" android:paddingStart="@dimen/dist_15dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/csl_status" android:background="@color/white" android:layout_width="match_parent" android:layout_height="365.0dp" app:layout_constraintTop_toBottomOf="@id/tvVideoMicDialogTitle" />
+</merge>

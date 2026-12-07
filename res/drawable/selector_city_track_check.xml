@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <inset android:insetTop="6.0dp" android:insetBottom="6.0dp">
+            <shape android:shape="rectangle">
+                <size android:height="13.5dp" android:width="33.5dp" />
+                <corners android:radius="10.0dp" />
+                <solid android:color="@color/color_ffc102" />
+            </shape>
+        </inset>
+    </item>
+    <item android:state_checked="false">
+        <inset android:insetTop="6.0dp" android:insetBottom="6.0dp">
+            <shape android:shape="rectangle">
+                <size android:height="13.5dp" android:width="33.5dp" />
+                <corners android:radius="10.0dp" />
+                <solid android:color="@color/color_b3b3b3" />
+            </shape>
+        </inset>
+    </item>
+</selector>

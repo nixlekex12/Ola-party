@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.channel.module.recommend.v2.widget.BigCardView android:id="@id/bigCardView" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginTop="9.0dp" android:layout_marginStart="15.0dp" app:layout_constraintDimensionRatio="h,94:135" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.522" />
+    <com.yy.hiyo.channel.module.recommend.v2.widget.SmallCardView android:id="@id/smallCardView1" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginEnd="15.0dp" app:layout_constraintDimensionRatio="h,135:134" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/bigCardView" app:layout_constraintWidth_percent="0.386" />
+    <com.yy.hiyo.channel.module.recommend.v2.widget.SmallCardView android:id="@id/smallCardView2" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginEnd="15.0dp" app:layout_constraintBottom_toBottomOf="@id/bigCardView" app:layout_constraintDimensionRatio="h,135:134" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintWidth_percent="0.386" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

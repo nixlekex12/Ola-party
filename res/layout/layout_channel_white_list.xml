@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:id="@id/white_toolBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" app:contentInsetStart="15.0dp" app:contentInsetStartWithNavigation="0.0dp" app:navigationIcon="@drawable/icon_nav_back">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_white_list" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="20.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#0b0505" android:id="@id/white_addIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_black_member_add" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYToolBar>
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/divider" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="14.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/white_statusLayout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/white_data" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_channel_white_list" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

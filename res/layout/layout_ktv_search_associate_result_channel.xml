@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingTop="11.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/iv_head" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginLeft="20.0dp" android:layout_marginStart="20.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0dp" android:textColor="@color/color_999999" android:layout_gravity="center_vertical" android:id="@id/tv_ktv_associate_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginStart="15.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:background="@color/color_e7e7e7" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="11.0dp" android:layout_marginRight="15.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_bottom" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="70.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

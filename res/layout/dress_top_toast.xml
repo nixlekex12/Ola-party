@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center|top" android:orientation="horizontal" android:id="@id/lySuccessToast" android:background="@drawable/bg_white_6dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="34.0dp" android:layout_marginTop="116.0dp" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_10dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/statusIcon" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" android:src="@drawable/icon_toast_green" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/toastText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dress_save_successful" android:lines="1" android:maxEms="30" android:layout_marginStart="@dimen/dist_5dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

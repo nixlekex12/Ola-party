@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textStyle="bold" android:textColor="@color/color_0b0505" android:gravity="center_vertical" android:id="@id/layer_title" android:layout_width="match_parent" android:layout_height="42.0dp" android:text="@string/drawer_party_channel_info_title" android:paddingStart="@dimen/dist_15dp" />
+    <com.yy.hiyo.channel.subpage.module.channelinfo.FamilyModuleView android:id="@id/familyView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="120.0dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.hiyo.channel.subpage.module.channelinfo.GroupModuleView android:id="@id/groupView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.hiyo.channel.subpage.module.channelinfo.FamilyBannerView android:id="@id/familyBannerView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="96.0dp" android:layout_marginTop="@dimen/dist_12dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

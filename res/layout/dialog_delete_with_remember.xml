@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:paddingLeft="@dimen/big_margin" android:paddingTop="@dimen/big_margin" android:paddingRight="@dimen/big_margin" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.hiyo.camera.album.views.MyTextView android:textSize="@dimen/bigger_text_size" android:id="@id/delete_remember_title" android:paddingBottom="@dimen/activity_margin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/proceed_with_deletion" />
+    <com.yy.hiyo.camera.album.views.MyAppCompatCheckbox android:id="@id/delete_remember_checkbox" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/do_not_ask_again" android:layout_below="@id/delete_remember_title" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

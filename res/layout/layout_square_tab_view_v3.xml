@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.YYPlaceHolderView android:id="@id/progressHolder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:srlEnableLoadMore="false">
+        <com.yy.hiyo.channel.module.recommend.v3.widget.HomeNestedScrollView android:orientation="vertical" android:id="@id/nestedScrollView" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/headerRecyclerView" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" app:from_source="layout_square_tab_view_v3" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <com.yy.hiyo.bbs.bussiness.tag.square.v3.PostToolGuideView android:id="@id/postToolGuideView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginBottom="@dimen/dist_5dp" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/headerRecyclerView" />
+                <com.yy.hiyo.bbs.base.PublishPostGuideView android:id="@id/postGuideView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/postToolGuideView" />
+            </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+            <Space android:id="@id/empty" android:layout_width="0.0dp" android:layout_height="0.0dp" />
+            <com.yy.weight.YYPlaceHolderView android:id="@id/listHolder" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.hiyo.channel.module.recommend.v3.widget.HomeNestedScrollView>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

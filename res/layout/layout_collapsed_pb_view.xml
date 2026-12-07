@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@drawable/bg_collapsed_pb_view" android:layout_width="match_parent" android:layout_height="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.channel.module.main.game.NoTouchMaxHeightRecyclerView android:id="@id/rvList" android:layout_width="0.0dp" android:layout_height="match_parent" app:from_source="layout_collapsed_pb_view" app:layout_constraintEnd_toStartOf="@id/iconExpand" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iconExpand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_pb_to_expand" android:rotationX="180.0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/muskView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

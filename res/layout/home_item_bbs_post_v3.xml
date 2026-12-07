@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="130.0dp" android:layout_height="162.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/cover_iv" android:layout_width="130.0dp" android:layout_height="162.0dp" android:scaleType="centerCrop" app:borderRadius="@dimen/dist_8dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/video_play_iv" android:visibility="gone" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:src="@drawable/video_pause" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:id="@id/bottom_shadow_view" android:layout_width="match_parent" android:layout_height="@dimen/dist_48dp" android:layout_alignParentBottom="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/content_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dist_8dp" android:maxLines="2" android:includeFontPadding="false" android:textAlignment="viewStart" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

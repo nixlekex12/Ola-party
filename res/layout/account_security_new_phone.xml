@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/titleBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="24.0sp" android:textColor="#ff000000" android:layout_gravity="start" android:id="@id/secondTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/tips_account_security_new_mobile_phone" android:layout_marginStart="@dimen/login_phone_window_leftpadding" />
+    <com.yy.hiyo.login.phone.views.PhoneNumberItem android:id="@id/phoneItem" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.hiyo.login.phone.views.PhoneCodeItem android:id="@id/codeItem" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:enabled="false" android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/account_security_next_btn_text" android:gravity="center" android:id="@id/btn" android:background="@drawable/btn_account_security_next" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="50.0dp" android:text="@string/btn_confirm" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

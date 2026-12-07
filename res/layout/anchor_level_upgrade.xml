@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/icon_end_page_new_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/congratulationsLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="70.0dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/anchor_level_star" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#ffec00" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_congratulations" android:layout_marginStart="10.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/anchor_level_star" android:layout_marginStart="10.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/upgradeLevelTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bigLevelIcon" android:visibility="gone" android:layout_width="150.0dp" android:layout_height="150.0dp" android:layout_marginTop="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/avatarLevelIconLayout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/avatarLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/lightIv" android:layout_width="150.0dp" android:layout_height="150.0dp" android:src="@drawable/icon_anchor_level_light" />
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center" android:background="@drawable/shape_ffffff_40" android:layout_width="80.0dp" android:layout_height="80.0dp">
+                <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/avatarIv" android:layout_width="70.0dp" android:layout_height="70.0dp" android:src="@drawable/icon_avatar_default_female" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_horizontal" android:id="@id/levelIcon" android:layout_width="80.0dp" android:layout_height="30.0dp" android:layout_marginTop="100.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/rewardTv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/title_reward" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rewardListRecyclerView" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="96.0dp" android:layout_marginTop="10.0dp" app:from_source="anchor_level_upgrade" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/nextRewardTv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/short_tips_next_reward" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/nextRewardListRecyclerView" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" app:from_source="anchor_level_upgrade" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/closeIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dp" android:src="@drawable/anchor_level_close" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

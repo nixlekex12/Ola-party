@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/white" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/view_reply_down_divide" android:background="#999999" android:layout_width="20.0dp" android:layout_height="0.5dp" android:layout_marginLeft="55.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="55.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_offical_view_more" android:drawableRight="@drawable/icon_reply_view_down" android:drawableEnd="@drawable/icon_reply_view_down" app:layout_constraintLeft_toRightOf="@id/view_reply_down_divide" app:layout_constraintStart_toEndOf="@id/view_reply_down_divide" app:layout_constraintTop_toTopOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

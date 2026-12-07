@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_15dp" android:layout_marginBottom="@dimen/dist_10dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/countryIconIv" android:layout_width="34.0dp" android:layout_height="34.0dp" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_050505" android:ellipsize="end" android:gravity="center" android:id="@id/countryNameTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/countryIconIv" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

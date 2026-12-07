@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/tv_win_count" android:background="@drawable/bg_win_count" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="13.0dp" android:paddingStart="15.0dp" android:paddingEnd="2.0dp" android:layout_marginStart="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="24.0dp" android:layout_height="17.0dp" android:src="@drawable/icon_win_count" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d Friend</item>
+        <item quantity="one">%d Friend</item>
+        <item quantity="other">%d Friends</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">You just surpassed &lt;font color=#ffd800>%d&lt;/font> friend</item>
+        <item quantity="one">You just surpassed &lt;font color=#ffd800>%d&lt;/font> friend</item>
+        <item quantity="other">You just surpassed &lt;font color=#ffd800>%d&lt;/font> friends</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">You just surpassed &lt;font color=#ffd800>%d&lt;/font> player</item>
+        <item quantity="one">You just surpassed &lt;font color=#ffd800>%d&lt;/font> player</item>
+        <item quantity="other">You just surpassed &lt;font color=#ffd800>%d&lt;/font> players</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d day</item>
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d hour</item>
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d min</item>
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d mins</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d month</item>
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d second</item>
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+</resources>

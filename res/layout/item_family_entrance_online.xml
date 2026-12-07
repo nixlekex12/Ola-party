@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/avatarIv" android:layout_width="14.0dp" android:layout_height="14.0dp" app:border_color="#f2f4f7" app:border_width="0.5dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

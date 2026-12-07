@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/turntable_out_bg" android:layout_width="285.0dp" android:layout_height="285.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_turntable_pointer" android:background="@drawable/turntable_inner_bg" android:layout_width="217.0dp" android:layout_height="217.0dp" android:layout_marginTop="19.0dp" android:layout_centerHorizontal="true">
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_first" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="88.0dp" android:layout_marginTop="15.0dp" android:layout_marginStart="88.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_two" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="140.0dp" android:layout_marginTop="30.0dp" android:layout_marginStart="140.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_third" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="160.0dp" android:layout_marginTop="85.0dp" android:layout_marginStart="160.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_four" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="140.0dp" android:layout_marginTop="140.0dp" android:layout_marginStart="140.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_five" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="88.0dp" android:layout_marginTop="160.0dp" android:layout_marginStart="88.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_six" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="35.0dp" android:layout_marginTop="140.0dp" android:layout_marginStart="35.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_seven" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="85.0dp" />
+        <com.yy.hiyo.tools.revenue.turntable.ui.TurnTableItemView android:id="@id/iv_gift_eight" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="30.0dp" android:layout_marginStart="30.0dp" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_turntable_pointer_bg" android:background="@drawable/turntable_pointer" android:layout_width="80.0dp" android:layout_height="96.0dp" android:layout_marginTop="80.0dp" android:layout_centerHorizontal="true">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_turntable_pointer" android:background="@drawable/turntable_go" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.5dp" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYProgressBar android:id="@id/pb_turntable" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:indeterminateDrawable="@drawable/turntable_loading" android:layout_centerHorizontal="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

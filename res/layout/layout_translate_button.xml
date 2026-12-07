@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYProgressBar android:layout_gravity="center_vertical" android:id="@id/pb_loading" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" style="@style/translate_loading_style" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/color_ffb802" android:id="@id/tv_translate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/translate" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" />
+</merge>

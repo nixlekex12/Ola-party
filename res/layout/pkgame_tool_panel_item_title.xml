@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="8.0sp" android:textColor="#ff432c1a" android:gravity="start|center" android:id="@id/tools_description" android:layout_width="match_parent" android:layout_height="20.0dp" android:maxLines="1" android:includeFontPadding="false" android:textAlignment="viewStart" app:autoSizeMaxTextSize="8.0sp" app:autoSizeMinTextSize="5.0sp" app:autoSizeStepGranularity="0.20000005sp" app:autoSizeTextType="uniform" />
+    <View android:id="@id/divider" android:background="#f3e7ce" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginBottom="5.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

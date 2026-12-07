@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/color_272735" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="480.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/wordTitleTv" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/title_bomb_week_rank" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/wordBackIv" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_select_word_back" android:layout_marginStart="15.0dp" app:layout_constraintBottom_toBottomOf="@id/wordTitleTv" app:layout_constraintStart_toStartOf="@id/wordTitleTv" app:layout_constraintTop_toTopOf="@id/wordTitleTv" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/ruleIv" android:background="@drawable/icon_bomb_rank_help" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginEnd="13.0dp" app:layout_constraintBottom_toBottomOf="@id/wordTitleTv" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/wordTitleTv" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rankListRv" android:layout_width="match_parent" android:layout_height="0.0dp" app:from_source="layout_bud_redhead_panel" app:layout_constraintBottom_toTopOf="@id/myRankV" app:layout_constraintTop_toBottomOf="@id/wordTitleTv" />
+    <com.yy.hiyo.plugintools.bomb.ui.rank.MyRankView android:id="@id/myRankV" android:layout_width="match_parent" android:layout_height="60.0dp" app:layout_constraintBottom_toBottomOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

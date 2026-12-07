@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/black" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:text="@string/title_detail_valid_day" android:layout_marginStart="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="#e2e5eb" android:visibility="visible" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="3.0dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="horizontal" android:id="@id/priceRecyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:layout_marginBottom="@dimen/dist_10dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" app:from_source="dress_detail_price_list" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</merge>

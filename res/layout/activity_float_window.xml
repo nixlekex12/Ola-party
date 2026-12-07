@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fl_push_float" android:background="@drawable/bg_white_6dp" android:layout_width="match_parent" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:id="@id/ic_logo" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/push_logo" android:layout_marginStart="12.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/color_0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hago_app_name" android:layout_marginStart="3.0dp" android:layout_toEndOf="@id/ic_logo" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_below="@id/ic_logo">
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:id="@id/iv_push_avatar" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginLeft="12.0dp" android:scaleType="centerCrop" android:layout_below="@id/ic_logo" android:layout_marginStart="12.0dp" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_below="@id/ic_logo" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff4a6d" android:ellipsize="end" android:id="@id/tv_float_push_tittle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tittle_default_push" android:maxLines="1" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#800b0505" android:ellipsize="end" android:id="@id/tv_float_push_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

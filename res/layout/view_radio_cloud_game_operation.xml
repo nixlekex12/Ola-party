@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/vrcgo_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dist_15dp" android:layout_alignParentStart="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true">
+        <View android:id="@id/vrcgo_volume" android:background="@drawable/selector_radio_cloud_game_volume" android:visibility="gone" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:layout_marginEnd="7.0dp" />
+        <View android:id="@id/vrcgo_share" android:background="@drawable/icon_radio_cloud_game_share" android:visibility="gone" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:layout_marginEnd="7.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/vrcgo_setting" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/icon_radio_cloud_game_gift_settings" />
+        <View android:id="@id/vrcgo_close" android:background="@drawable/icon_radio_cloud_game_close" android:visibility="gone" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:layout_marginStart="7.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

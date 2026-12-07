@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_10sp" android:textColor="@color/color_ffffff" android:gravity="center" android:id="@id/seatIndexTv" android:background="@drawable/seat_item_selector" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginBottom="@dimen/dist_10dp" android:text="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.571" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/selectStatus" android:layout_width="@dimen/dist_12dp" android:layout_height="12.0dp" android:src="@drawable/seat_item_tag_selector" app:layout_constraintBottom_toBottomOf="@id/seatIndexTv" app:layout_constraintEnd_toEndOf="@id/seatIndexTv" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

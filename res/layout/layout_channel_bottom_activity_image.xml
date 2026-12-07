@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/mDynamicImage" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/mDynamicRecycleImage" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/mTvActivityCountdown" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:shadowColor="#9e141d" android:shadowDx="1.2" android:shadowDy="1.2" android:shadowRadius="1.0" />
+</merge>

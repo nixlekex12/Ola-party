@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.image.CircleImageView android:id="@id/ivSharePlatform" android:layout_width="40.0dp" android:layout_height="40.0dp" app:border_width="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,21 @@
+.class public final Lcom/yy/appbase/recommend/bean/q;
+.super Lcom/yy/appbase/recommend/bean/d;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "id"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0, p1}, Lcom/yy/appbase/recommend/bean/d;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

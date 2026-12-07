@@ -1,0 +1,15 @@
+.class public Lorg/jacoco/core/data/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:C = '\u1007'
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method

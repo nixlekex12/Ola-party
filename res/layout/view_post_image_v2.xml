@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.RadiusCardView android:id="@id/imageSectionCardView" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="@color/white" app:cardCornerRadius="5.0dp" app:cardElevation="0.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:rcv_bottomLeftRadius="5.0dp" app:rcv_bottomRightRadius="5.0dp" app:rcv_topLeftRadius="5.0dp" app:rcv_topRightRadius="5.0dp">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/imageRv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dp" android:paddingStart="-2.0dp" android:nestedScrollingEnabled="false" app:from_source="view_post_image_v2" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_21sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end|bottom" android:id="@id/postImageShadow" android:background="#66000000" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dp" android:text="+1" android:layout_marginStart="-2.0dp" />
+    </com.yy.appbase.ui.widget.RadiusCardView>
+</merge>

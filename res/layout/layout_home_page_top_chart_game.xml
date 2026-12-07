@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/stbHomeTopChartTitleBar" android:layout_width="match_parent" android:layout_height="48.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/csl_status" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/topChartViewHolder" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="48.0dp" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

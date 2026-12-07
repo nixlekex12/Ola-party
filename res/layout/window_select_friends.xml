@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/color_f3f3f3" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/topBarView" android:layout_width="match_parent" android:layout_height="48.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/friendListView" android:layout_width="match_parent" android:layout_height="wrap_content" app:from_source="window_select_friends" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        <com.yy.appbase.widget.AZSidebar android:layout_gravity="end" android:id="@id/slideBarView" android:layout_width="20.0dp" android:layout_height="wrap_content" android:layout_marginTop="71.0dp" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

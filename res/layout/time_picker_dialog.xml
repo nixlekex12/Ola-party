@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="#fff" android:layout_width="310.0dp" android:layout_height="234.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:paddingTop="17.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.yy.appbase.ui.dialog.CommonPickerListView android:id="@id/year_listView" android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="150.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="5.0dp" android:listSelector="@android:color/transparent" android:layout_weight="1.0" android:layout_marginStart="15.0dp" android:layout_marginEnd="5.0dp" />
+        <com.yy.appbase.ui.dialog.CommonPickerListView android:id="@id/month_listView" android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="150.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:listSelector="@android:color/transparent" android:layout_weight="1.0" />
+        <com.yy.appbase.ui.dialog.CommonPickerListView android:id="@id/day_listView" android:scrollbars="none" android:layout_width="0.0dp" android:layout_height="150.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="15.0dp" android:listSelector="@android:color/transparent" android:layout_weight="1.0" android:layout_marginStart="5.0dp" android:layout_marginEnd="15.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="end|center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/date_packer_ok" android:id="@id/cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="35.0dp" android:text="@string/contact_dialog_cancel" android:layout_marginEnd="35.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/date_packer_ok" android:id="@id/sure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0dp" android:text="@string/date_picker_confirm" android:layout_marginEnd="25.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@color/transparent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#050505" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/area_window_cur_city" android:layout_marginStart="15.0sp" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/black" android:id="@id/curCityName" android:background="@drawable/bg_filter_area_unselect_item" android:paddingTop="7.0dp" android:paddingBottom="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:paddingStart="29.5dp" android:paddingEnd="9.5dp" android:layout_marginStart="15.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" />
+    <com.yy.base.imageloader.view.RecycleImageView android:background="@drawable/icon_area_text_location" android:layout_width="15.0dp" android:layout_height="16.0dp" android:layout_marginStart="10.0dp" app:layout_constraintBottom_toBottomOf="@id/curCityName" app:layout_constraintStart_toStartOf="@id/curCityName" app:layout_constraintTop_toTopOf="@id/curCityName" />
+</merge>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_share_view" android:layout_width="270.0dp" android:layout_height="270.0dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_game_image" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="60.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+            <com.yy.weight.image.RoundImageView android:id="@id/iv_user_avatar" android:layout_width="30.0dp" android:layout_height="30.0dp" app:borderRadius="15.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0dp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_user_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:maxLines="1" android:layout_marginStart="8.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="90.0dp" android:layout_height="30.0dp" android:src="@drawable/ic_share_logo" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textColor="@color/black" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tv_game_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:maxLines="1" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_share_platform" android:layout_width="270.0dp" android:layout_height="60.0dp" />
+</merge>

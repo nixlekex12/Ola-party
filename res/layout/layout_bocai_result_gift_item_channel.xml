@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="36.0dp" android:layout_height="50.0dp" android:layout_marginBottom="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_leave_avatar" android:visibility="gone" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_centerInParent="true" app:borderRadius="12.5dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_gift_container" android:background="@drawable/bg_bocai_result_gift" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_gift" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_centerHorizontal="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0dp" android:textColor="#ffec00" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="1" android:layout_below="@id/iv_gift" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="6.0dp" app:cardElevation="4.0dp" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:background="@drawable/bg_channel_notice_layout" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" android:src="@drawable/icon_notice" android:layout_marginStart="@dimen/dist_10dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textColor="#333" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/tvNotice" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:layout_weight="1.0" android:layout_marginStart="@dimen/dist_10dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/close" android:layout_width="@dimen/dist_40dp" android:layout_height="@dimen/dist_40dp" android:src="@drawable/platform_close" android:layout_marginStart="@dimen/dist_10dp" android:layout_marginEnd="@dimen/dist_10dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</androidx.cardview.widget.CardView>

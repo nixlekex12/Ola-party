@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="200.0dp" android:layout_height="160.0dp" android:layout_marginTop="@dimen/dist_40dp" android:src="@drawable/default_no_data" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="@color/color_999999" android:gravity="center" android:id="@id/tip_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_12dp" android:layout_marginStart="@dimen/dist_16dp" android:layout_marginEnd="@dimen/dist_16dp" app:fontFamily="sans-serif-medium" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_f3f3f3" android:layout_width="match_parent" android:layout_height="@dimen/dist_10dp" android:layout_marginTop="@dimen/dist_30dp" />
+</merge>

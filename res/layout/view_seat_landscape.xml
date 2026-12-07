@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_avatar" android:layout_width="45.0dp" android:layout_height="45.0dp" android:layout_marginLeft="@dimen/landscape_seat_avatar_lr_margin" android:layout_marginTop="5.0dp" android:layout_marginRight="@dimen/landscape_seat_avatar_lr_margin" android:src="@drawable/img_empty_seat" android:layout_centerHorizontal="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_cover" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/img_seat_loading" android:layout_centerHorizontal="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_flag" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginBottom="3.0dp" android:src="@drawable/ic_homeowner_flag" android:layout_alignRight="@id/iv_avatar" android:layout_alignBottom="@id/iv_avatar" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/landscape_seat_name_lr_margin" android:layout_marginTop="8.0dp" android:layout_marginRight="@dimen/landscape_seat_name_lr_margin" android:maxLines="1" android:layout_below="@id/iv_avatar" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

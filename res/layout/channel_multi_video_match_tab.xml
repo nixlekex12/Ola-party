@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="104.0dp" android:layout_height="112.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="center" android:id="@id/unselected_view" android:background="@drawable/bg_white_cor_8dp" android:visibility="gone" android:layout_width="86.0dp" android:layout_height="86.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/img_unselected" android:layout_width="50.0dp" android:layout_height="50.0dp" app:layout_constraintBottom_toTopOf="@id/tv_unselected" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#333333" android:id="@id/tv_unselected" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_unselected" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center" android:id="@id/selected_view" android:background="@drawable/bg_multi_video_match_tab_selected" android:visibility="gone" android:layout_width="104.0dp" android:layout_height="112.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_horizontal" android:id="@id/img_selected" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginTop="24.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center|bottom" android:id="@id/tv_selected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</merge>

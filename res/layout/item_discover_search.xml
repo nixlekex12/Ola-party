@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hago.android.discover.modules.search.DiscoverSearchView android:layout_gravity="center" android:id="@id/searchView" android:layout_width="match_parent" android:layout_height="32.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

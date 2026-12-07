@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/shape_ffc102_stroke_23" android:layout_width="match_parent" android:layout_height="46.0dp" android:layout_marginBottom="@dimen/dist_10dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:src="@drawable/icon_share_link" android:scaleType="centerCrop" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/color_0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_find_friend_share_link" android:layout_marginStart="@dimen/dist_5dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

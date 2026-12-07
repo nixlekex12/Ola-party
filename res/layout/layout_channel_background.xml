@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="48.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/placeholder_view" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/loading_status" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/placeholder_view">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="vertical" android:id="@id/background_container" android:paddingLeft="10.0dp" android:paddingTop="12.0dp" android:paddingRight="2.0dp" android:paddingBottom="10.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingStart="10.0dp" android:paddingEnd="2.0dp" app:from_source="layout_channel_background" />
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

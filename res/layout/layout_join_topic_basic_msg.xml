@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeRelativeLayout android:layout_gravity="center_horizontal" android:id="@id/content" android:layout_width="260.0dp" android:layout_height="wrap_content" app:theme_key="msg_topic_tip_bg">
+        <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeTextView android:textSize="@dimen/channel_group_chat_title_text_size" android:textColor="@color/black" android:id="@id/tv_c_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tips_topic_join_tips" android:lineSpacingExtra="3.0dp" app:theme_key="msg_topic_tip_text" />
+        <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeTextView android:textSize="10.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/tv_c_join" android:paddingLeft="2.0dp" android:paddingRight="2.0dp" android:layout_width="wrap_content" android:layout_height="@dimen/basic_pc_join_height" android:layout_marginTop="10.0dp" android:minWidth="@dimen/basic_pc_join_min_width" android:text="@string/im_push_join" android:layout_below="@id/tv_c_text" android:layout_alignParentRight="true" android:textAlignment="center" android:paddingStart="2.0dp" android:paddingEnd="2.0dp" app:theme_key="msg_topic_tip_btn" />
+    </com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

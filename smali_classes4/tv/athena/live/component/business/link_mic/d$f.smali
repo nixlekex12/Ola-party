@@ -1,0 +1,215 @@
+.class public final Ltv/athena/live/component/business/link_mic/d$f;
+.super Ltv/athena/live/utils/l$f;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ltv/athena/live/component/business/link_mic/d;->m(JIJLtv/athena/live/api/IDataCallback;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ltv/athena/live/utils/l$f<",
+        "Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+.end annotation
+
+
+# instance fields
+.field final synthetic b:Ltv/athena/live/api/IDataCallback;
+
+
+# direct methods
+.method constructor <init>(Ltv/athena/live/api/IDataCallback;)V
+    .locals 0
+
+    iput-object p1, p0, Ltv/athena/live/component/business/link_mic/d$f;->b:Ltv/athena/live/api/IDataCallback;
+
+    invoke-direct {p0}, Ltv/athena/live/utils/l$f;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    new-instance v0, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;
+
+    invoke-direct {v0}, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;-><init>()V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic get()Lcom/google/protobuf/nano/h;
+    .locals 1
+
+    invoke-virtual {p0}, Ltv/athena/live/component/business/link_mic/d$f;->a()Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public onMessageFail(Ltv/athena/service/api/ServiceFailResult;Ljava/lang/Exception;)V
+    .locals 1
+    .param p1    # Ltv/athena/service/api/ServiceFailResult;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/Exception;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    const-string p2, "errorCode"
+
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v0, "getApplyConnectListReq onMessageFail "
+
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 v0, 0x20
+
+    invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    const-string v0, "LinkMicViewModel"
+
+    invoke-static {v0, p2}, Ltv/athena/live/utils/a;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object p2, p0, Ltv/athena/live/component/business/link_mic/d$f;->b:Ltv/athena/live/api/IDataCallback;
+
+    if-eqz p2, :cond_0
+
+    invoke-virtual {p1}, Ltv/athena/service/api/ServiceFailResult;->getResultCode()I
+
+    move-result v0
+
+    invoke-virtual {p1}, Ltv/athena/service/api/ServiceFailResult;->getDescription()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {p2, v0, p1}, Ltv/athena/live/api/IDataCallback;->onDataNotAvailable(ILjava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onMessageSuccess(Ltv/athena/service/api/MessageResponse;)V
+    .locals 2
+    .param p1    # Ltv/athena/service/api/MessageResponse;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ltv/athena/service/api/MessageResponse<",
+            "Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "response"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "getApplyConnectListReq onMessageSuccess [code : "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ltv/athena/service/api/MessageResponse;->getMessage()Lcom/google/protobuf/nano/h;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;
+
+    iget v1, v1, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;->code:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x5d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "LinkMicViewModel"
+
+    invoke-static {v1, v0}, Ltv/athena/live/utils/a;->f(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ltv/athena/service/api/MessageResponse;->getMessage()Lcom/google/protobuf/nano/h;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;
+
+    iget v0, v0, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;->code:I
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Ltv/athena/live/component/business/link_mic/d$f;->b:Ltv/athena/live/api/IDataCallback;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Ltv/athena/service/api/MessageResponse;->getMessage()Lcom/google/protobuf/nano/h;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;
+
+    iget v1, v1, Lcom/yy/liveplatform/proto/nano/LpfLiveinterconnect$GetApplyConnectListResp;->code:I
+
+    invoke-virtual {p1}, Ltv/athena/service/api/MessageResponse;->getDescption()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {v0, v1, p1}, Ltv/athena/live/api/IDataCallback;->onDataNotAvailable(ILjava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Ltv/athena/live/component/business/link_mic/d$f;->b:Ltv/athena/live/api/IDataCallback;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Ltv/athena/service/api/MessageResponse;->getMessage()Lcom/google/protobuf/nano/h;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ltv/athena/live/api/IDataCallback;->onDataLoaded(Ljava/lang/Object;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:paddingLeft="2.0dp" android:paddingRight="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/left_holder" android:visibility="invisible" android:layout_width="17.0dp" android:layout_height="17.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:layout_marginRight="3.0dp" android:maxLines="1" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/right_loading" android:visibility="invisible" android:layout_width="5.0dp" android:layout_height="15.0dp" android:src="@drawable/ico_ktv_btn_loading" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

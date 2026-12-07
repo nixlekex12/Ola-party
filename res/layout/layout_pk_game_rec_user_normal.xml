@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordLy" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/sheet_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:behavior_peekHeight="47.0dp" app:layout_behavior="@string/bottom_sheet_behavior">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/title_layout" android:background="@drawable/bg_rank_game_rec_group_title" android:layout_width="match_parent" android:layout_height="47.0dp">
+                <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/bg_rank_game_rec_group_line" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#21282d" android:gravity="center" android:id="@id/tv_title" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="47.0dp" android:text="@string/game_pk_recommend_title" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:background="#3d3d3d" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/title_layout" />
+        </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</merge>

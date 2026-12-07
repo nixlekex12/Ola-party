@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/mLayout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="end|bottom" android:orientation="horizontal" android:id="@id/llChallenge" android:background="@drawable/icon_enter_game_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="50.0dp" android:layout_marginBottom="82.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivGameIcon" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/icon_game_btn" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/btn_video_enter_game" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="3.0dp" android:layout_marginEnd="6.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/imageBack" android:padding="@dimen/dist_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_back" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

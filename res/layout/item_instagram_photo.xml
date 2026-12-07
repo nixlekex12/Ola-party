@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundConerImageView android:id="@id/rviv_photo" android:layout_width="75.0dp" android:layout_height="75.0dp" app:border_radius="3.0dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rlyt_no_photo" android:background="@drawable/shape_ins_no_photo" android:layout_width="75.0dp" android:layout_height="75.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_bab9b9" android:gravity="center" android:layout_width="60.0dp" android:layout_height="wrap_content" android:text="@string/no_photo" android:layout_centerInParent="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:layout_width="5.0dp" android:layout_height="75.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

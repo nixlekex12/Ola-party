@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ico_share_line_channel" />
+    <item>
+        <shape>
+            <corners android:radius="180.0dp" />
+            <solid android:color="#99000000" />
+        </shape>
+    </item>
+</layer-list>

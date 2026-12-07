@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/rootView" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginBottom="50.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintDimensionRatio="w,10:12" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/closeBtn" android:padding="@dimen/dist_7dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/btn_float_web_close" android:layout_marginEnd="3.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/minBtn" android:padding="@dimen/dist_7dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/btn_float_web_min" app:layout_constraintEnd_toStartOf="@id/closeBtn" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/dragBtn" android:padding="@dimen/dist_7dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/btn_float_web_drag" android:layout_marginStart="3.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

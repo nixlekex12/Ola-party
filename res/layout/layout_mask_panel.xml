@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="#f3272735" android:layout_width="match_parent" android:layout_height="210.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/mMaskRcv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="3.0dp" android:layout_marginStart="12.0dp" app:from_source="layout_mask_panel" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="5" />
+    <com.yy.weight.DotProgressBar android:layout_gravity="center" android:id="@id/mMaskLoadingView" android:padding="30.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="210.0dp" app:activeDotColor="#ff999999" app:dotSize="6.0dp" app:dotSpacing="6.0dp" app:inactiveDotsColor="#99999999" app:jumpSpeed="100" />
+</merge>

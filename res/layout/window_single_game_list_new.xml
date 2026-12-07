@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.game.gamemodule.simplegame.single.list.widget.SingleGameListView android:id="@id/single_game_list_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="start" android:id="@id/single_game_item_back" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="10.0dp" android:layout_marginTop="15.0dp" android:src="@drawable/nav_back_white" android:layout_marginStart="10.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end" android:id="@id/single_game_item_share" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/btn_title_share_white" android:layout_marginEnd="10.0dp" />
+    <com.yy.game.gamemodule.simplegame.single.list.widget.SingleGamePlayButton android:layout_gravity="bottom" android:id="@id/single_game_item_play" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="45.0dp" android:layout_marginRight="45.0dp" android:layout_marginBottom="90.0dp" android:layout_marginStart="45.0dp" android:layout_marginEnd="45.0dp" />
+    <ViewStub android:id="@id/single_game_new_guide_layout" android:layout="@layout/layout_single_game_new_guide" android:inflatedId="@id/single_game_new_guide_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/status_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="bottom" android:id="@id/iv_mpl_banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_mpl_single_game_transition" android:scaleType="centerCrop" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

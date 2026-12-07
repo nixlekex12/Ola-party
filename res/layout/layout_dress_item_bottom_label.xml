@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_dress_item_bottom_label" android:layout_width="wrap_content" android:layout_height="@dimen/dist_14dp" android:paddingStart="@dimen/dist_4dp" android:paddingEnd="@dimen/dist_4dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/labelIcon" android:layout_width="@dimen/dist_10dp" android:layout_height="@dimen/dist_10dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_8sp" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/labelTxt" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+</merge>

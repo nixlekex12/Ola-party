@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_bg_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_panel_bg" android:background="@drawable/bg_bocai_game_panel" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_close_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_close" android:paddingLeft="7.0dp" android:paddingBottom="7.0dp" android:visibility="gone" android:layout_width="27.0dp" android:layout_height="27.0dp" android:src="@drawable/ic_bocai_close" android:paddingStart="7.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_record" android:padding="9.0dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/ic_bocai_record" android:layout_toLeftOf="@id/fl_close_container" android:layout_toStartOf="@id/fl_close_container" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_rule" android:padding="9.0dp" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/ic_bocai_rule" android:layout_toLeftOf="@id/iv_record" android:layout_toStartOf="@id/iv_record" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0dp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_game_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="11.0dp" android:layout_marginRight="10.0dp" android:layout_toLeftOf="@id/iv_rule" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/iv_rule" />
+</merge>

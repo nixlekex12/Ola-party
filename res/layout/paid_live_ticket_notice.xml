@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" app:bb_arrowDirection="Down" app:bb_arrowPosDelta="20.0dp" app:bb_arrowPosPolicy="SelfBegin" app:bb_cornerRadius="8.0dp" app:bb_fillColor="#e5ffffff"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewFlipper android:id="@id/flipper" android:paddingTop="10.0dp" android:paddingBottom="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+</com.yy.weight.bubble.BubbleLinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/loopMicWaitingAvatarIv" android:layout_width="88.0dp" android:layout_height="88.0dp" app:border_color="#26ffffff" app:border_radius="44.0dp" app:border_width="4.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_18sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/loopMicWaitingTitleTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp" android:layout_marginStart="@dimen/dist_30dp" android:layout_marginEnd="@dimen/dist_30dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="@color/color_80ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/loopMicWaitingTipsTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/radio_room_loop_mic_no_anchor" android:layout_marginStart="@dimen/dist_30dp" android:layout_marginEnd="@dimen/dist_30dp" />
+</merge>

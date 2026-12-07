@@ -1,0 +1,69 @@
+.class Lcom/snapchat/kit/sdk/core/controller/a$4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/snapchat/kit/sdk/core/controller/a;->d()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/snapchat/kit/sdk/core/controller/a;
+
+
+# direct methods
+.method constructor <init>(Lcom/snapchat/kit/sdk/core/controller/a;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/snapchat/kit/sdk/core/controller/a$4;->a:Lcom/snapchat/kit/sdk/core/controller/a;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/snapchat/kit/sdk/core/controller/a$4;->a:Lcom/snapchat/kit/sdk/core/controller/a;
+
+    invoke-static {v0}, Lcom/snapchat/kit/sdk/core/controller/a;->b(Lcom/snapchat/kit/sdk/core/controller/a;)Ljava/util/Collection;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/snapchat/kit/sdk/core/controller/LoginStateController$OnLoginStartListener;
+
+    invoke-interface {v1}, Lcom/snapchat/kit/sdk/core/controller/LoginStateController$OnLoginStartListener;->onLoginStart()V
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+.end method

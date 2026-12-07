@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/img_icon" style="@style/CommonTitleBarIcon"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

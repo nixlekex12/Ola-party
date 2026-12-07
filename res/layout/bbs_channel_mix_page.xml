@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:gravity="center_vertical" android:id="@id/titleBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" app:contentInsetStart="0.0dp" app:contentInsetStartWithNavigation="0.0dp" app:navigationIcon="@drawable/tool_bar_back">
+        <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:layout_gravity="center" android:id="@id/tabLayout" android:layout_width="wrap_content" android:layout_height="@dimen/commom_titlebar_height" app:tl_indicator_color="@color/color_ffc102" app:tl_indicator_gravity="BOTTOM" app:tl_indicator_height="3.0dp" app:tl_indicator_width="30.0dp" app:tl_tab_padding="20.0dp" app:tl_textBold="SELECT" app:tl_textSelectColor="@color/color_ffc102" app:tl_textUnselectColor="@color/color_999999" app:tl_textsize="15.0sp" />
+    </com.yy.base.memoryrecycle.views.YYToolBar>
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <com.yy.hiyo.channel.module.recommend.mixmodule.MixViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintTop_toBottomOf="@id/tabLayout" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

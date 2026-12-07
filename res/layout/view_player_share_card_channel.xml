@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="600.0px" android:layout_height="314.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/iv_avatar" android:layout_width="96.0px" android:layout_height="96.0px" android:layout_marginLeft="32.0px" android:layout_marginTop="52.0px" android:layout_marginStart="32.0px" app:border_color="@color/white" app:border_width="4.0px" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="26.0px" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_nick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0px" android:layout_marginTop="64.0px" android:maxWidth="300.0px" android:maxLines="1" android:layout_toRightOf="@id/iv_avatar" android:layout_marginStart="20.0px" android:layout_toEndOf="@id/iv_avatar" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="22.0px" android:textStyle="bold" android:textColor="#4cffffff" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0px" android:text="@string/short_title_mic_up_together" android:layout_toRightOf="@id/iv_avatar" android:layout_below="@id/tv_nick" android:layout_marginStart="20.0px" android:layout_toEndOf="@id/iv_avatar" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="120.0px" android:layout_alignParentBottom="true">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="200.0px" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="40.0px" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_ranking_num" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0px" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/short_tips_mic_up_rank" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="200.0px" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="40.0px" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_get_mic_num" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0px" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/short_tips_mic_up_result_mic_num" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="200.0px" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="40.0px" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_score_num" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0px" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/face_dance_result_score" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

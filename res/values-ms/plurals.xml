@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d Rakan</item>
+        <item quantity="one">%d Rakan</item>
+        <item quantity="other">%d Rakan</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d fail</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d pemberitahuan baharu</item>
+        <item quantity="other">%d pemberitahuan baharu</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">Anda baru sahaja melepasi &lt;font color=#ffd800>%d&lt;/font> rakan</item>
+        <item quantity="one">Anda baru sahaja melepasi &lt;font color=#ffd800>%d&lt;/font> rakan</item>
+        <item quantity="other">Anda baru sahaja melepasi &lt;font color=#ffd800>%d&lt;/font> rakan</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">Anda baru sahaja melepasi &lt;font color=#ffd800>%d&lt;/font> pemain</item>
+        <item quantity="one">Anda baru sahaja melepasi &lt;font color=#ffd800>%d&lt;/font> pemain</item>
+        <item quantity="other">Anda baru sahaja melepasi &lt;font color=#ffd800>%d&lt;/font> pemain</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d hari</item>
+        <item quantity="one">%1$d hari</item>
+        <item quantity="other">%1$d hari</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d jam</item>
+        <item quantity="one">%1$d jam</item>
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d minit</item>
+        <item quantity="one">%1$d minit</item>
+        <item quantity="other">%1$d minit</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d bulan</item>
+        <item quantity="one">%1$d bulan</item>
+        <item quantity="other">%1$d bulan</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d saat</item>
+        <item quantity="one">%1$d saat</item>
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+</resources>

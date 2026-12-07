@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0dp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/tvLogin" android:background="@drawable/bg_guest_login" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="60.0dp" android:minWidth="110.0dp" android:text="@string/sign_in_tips" app:layout_constraintEnd_toEndOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/imgGuide" android:visibility="gone" android:layout_width="@dimen/dist_48dp" android:layout_height="@dimen/dist_60dp" android:src="@drawable/online_logo" app:layout_constraintEnd_toEndOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

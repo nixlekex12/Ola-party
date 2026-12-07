@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.channel.component.seat.seatview.CustomRecyclerView android:layout_gravity="center_horizontal" android:id="@id/seat_list" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingEnd="3.0dp" android:nestedScrollingEnabled="false" app:from_source="assistgame_seat_style" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="8" />
+</merge>

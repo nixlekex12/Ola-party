@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="200.0dp" android:layout_height="160.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_post_publish_guide" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/tip_bbs_no_posts" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:id="@id/llPostBtn" android:background="@drawable/selector_tag_no_data_btn_bg" android:layout_width="wrap_content" android:layout_height="36.0dp" android:layout_marginTop="22.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ivIcon">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_post_publish_btn" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0dp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvPostBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_bbs_post_something" android:layout_marginStart="6.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:paddingLeft="15.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignWithParentIfMissing="true" android:paddingStart="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.UnRecycleSvgaView android:id="@id/sv_c_msg" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginLeft="5.0dp" android:layout_marginTop="6.0dp" android:layout_toRightOf="@id/iv_user_avatar" android:layout_alignTop="@id/iv_user_avatar" android:layout_marginStart="5.0dp" />
+    <com.yy.im.ui.widget.ImTimeTextView android:gravity="center_horizontal" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:maxLines="1" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+    <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/iv_user_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_time" app:circleimageview_layout_width_height="25.0dp" app:is_max_size="false" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

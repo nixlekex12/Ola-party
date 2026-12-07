@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/color_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/lnmv_tab_indicator" android:layout_width="match_parent" android:layout_height="42.0dp" app:tl_indicator_color="@color/color_ffc102" app:tl_indicator_gravity="BOTTOM" app:tl_indicator_height="3.0dp" app:tl_indicator_width="30.0dp" app:tl_tab_padding="30.0dp" app:tl_textBold="SELECT" app:tl_textSelectColor="@color/color_ffc102" app:tl_textUnselectColor="@color/color_999999" app:tl_textsize="15.0sp" />
+    <com.yy.weight.viewpager.YYViewPager android:id="@id/lnmv_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center" android:id="@id/loadingFragment" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/loading_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svga_loading_progress" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginRight="6.0dp" android:layout_centerInParent="true" app:autoPlay="true" app:clearsAfterStop="false" app:loopCount="0" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

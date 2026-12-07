@@ -1,0 +1,113 @@
+.class public final Lbaseonline/HeartBeatRes$Builder;
+.super Lcom/squareup/wire/Message$Builder;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lbaseonline/HeartBeatRes;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/squareup/wire/Message$Builder<",
+        "Lbaseonline/HeartBeatRes;",
+        "Lbaseonline/HeartBeatRes$Builder;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public next:J
+
+.field public result:Lcommon/Result;
+
+.field public timestamp:J
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/squareup/wire/Message$Builder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public build()Lbaseonline/HeartBeatRes;
+    .locals 5
+
+    new-instance v0, Lbaseonline/HeartBeatRes;
+
+    iget-object v1, p0, Lbaseonline/HeartBeatRes$Builder;->result:Lcommon/Result;
+
+    iget-wide v2, p0, Lbaseonline/HeartBeatRes$Builder;->next:J
+
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    iget-wide v3, p0, Lbaseonline/HeartBeatRes$Builder;->timestamp:J
+
+    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v3
+
+    invoke-super {p0}, Lcom/squareup/wire/Message$Builder;->buildUnknownFields()Lokio/ByteString;
+
+    move-result-object v4
+
+    invoke-direct {v0, v1, v2, v3, v4}, Lbaseonline/HeartBeatRes;-><init>(Lcommon/Result;Ljava/lang/Long;Ljava/lang/Long;Lokio/ByteString;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic build()Lcom/squareup/wire/Message;
+    .locals 1
+
+    invoke-virtual {p0}, Lbaseonline/HeartBeatRes$Builder;->build()Lbaseonline/HeartBeatRes;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public next(Ljava/lang/Long;)Lbaseonline/HeartBeatRes$Builder;
+    .locals 2
+
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lbaseonline/HeartBeatRes$Builder;->next:J
+
+    return-object p0
+.end method
+
+.method public result(Lcommon/Result;)Lbaseonline/HeartBeatRes$Builder;
+    .locals 0
+
+    iput-object p1, p0, Lbaseonline/HeartBeatRes$Builder;->result:Lcommon/Result;
+
+    return-object p0
+.end method
+
+.method public timestamp(Ljava/lang/Long;)Lbaseonline/HeartBeatRes$Builder;
+    .locals 2
+
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lbaseonline/HeartBeatRes$Builder;->timestamp:J
+
+    return-object p0
+.end method

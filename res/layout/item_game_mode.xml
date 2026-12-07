@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYButton android:textSize="16.0sp" android:textColor="@color/item_game_mode_textcolor" android:gravity="center" android:id="@id/first_choose" android:background="@drawable/item_game_mode_bg" android:layout_width="match_parent" android:layout_height="40.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

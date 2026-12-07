@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/nsati_blank" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="@dimen/dist_10dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="46.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_16sp" android:textColor="#333333" android:id="@id/nsati_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dist_15dp" android:layout_alignParentStart="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#999999" android:id="@id/nsati_more_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_more" android:maxLines="1" android:lines="1" android:layout_centerVertical="true" android:layout_marginEnd="27.0dp" android:layout_alignParentEnd="true" />
+        <View android:id="@id/nsati_more_image" android:background="@drawable/icon_search_game_more" android:layout_width="@dimen/dist_8dp" android:layout_height="@dimen/dist_8dp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dist_15dp" android:layout_alignParentEnd="true" />
+        <View android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

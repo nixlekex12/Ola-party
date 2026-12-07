@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_add_new_friends" android:tag="layout/im_create_channel_entrance_0" android:background="@drawable/bg_item_selector" style="?listLayoutOneLineWithAvatar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:bind="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_icon" android:background="@drawable/icon_im_create_channel" android:layout_centerVertical="true" android:layout_marginStart="?listSpaceEdge" style="?listImageAvatar" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_add_new_friends" android:text="@string/tip_channel_create_channel_group" android:layout_toRightOf="@id/iv_icon" android:layout_centerVertical="true" android:layout_marginStart="?listSpaceImageToText" android:layout_toEndOf="@id/iv_icon" style="?listTextHeadOneLine" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_enter" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/icon_gift_more" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:rotation="@integer/locale_rotate_icon" android:layout_marginEnd="?listSpaceEdge" android:layout_alignParentEnd="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

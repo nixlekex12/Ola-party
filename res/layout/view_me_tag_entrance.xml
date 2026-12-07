@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="34.0dp" android:layout_height="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/tagSvga" android:visibility="gone" android:layout_width="27.0dp" android:layout_height="27.0dp" android:layout_centerInParent="true" app:autoPlay="true" app:clearsAfterStop="false" app:loopCount="1" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/tagBtn" android:background="@drawable/select_1a000000_bg" android:visibility="gone" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/icon_discovery_tag_enter_new" android:minWidth="36.0dp" android:layout_centerInParent="true" />
+    <com.yy.base.memoryrecycle.views.YYView android:gravity="center" android:id="@id/tagRedDot" android:background="@drawable/main_nav_red_dot" android:visibility="gone" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="@dimen/dist_10dp" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

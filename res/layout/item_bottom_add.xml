@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="90.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/itemBg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/itemIv" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/itemRed" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:src="@drawable/bg_red_dot" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="right|top" android:id="@id/tvRedCount" android:background="@drawable/bg_tool_item_red_count" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="-3.0dp" android:layout_marginRight="-3.0dp" app:hg_font="HAGO_NUMBER" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:ellipsize="end" android:gravity="center" android:id="@id/itemTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="2" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

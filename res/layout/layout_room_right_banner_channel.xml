@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.appbase.ui.widget.banner.BannerViewPager android:id="@id/bannerViewPager" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/circleIndicator" android:visibility="visible" android:layout_width="match_parent" android:layout_height="5.0dp" android:layout_marginTop="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#ffffff" android:gravity="center" android:id="@id/numIndicator" android:background="@drawable/black_background" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="8.0dp" android:text="1/1" android:layout_alignParentRight="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/titleView" android:background="#44000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_below="@id/circleIndicator">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#ffffff" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/bannerTitle" android:paddingLeft="10.0dp" android:focusable="true" android:focusableInTouchMode="true" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" android:layout_weight="1000.0" />
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textColor="#ffffff" android:gravity="center_vertical" android:id="@id/numIndicatorInside" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="1/1" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/indicatorInside" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.weight.image.RoundImageView android:id="@id/bannerDefaultImage" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,61 @@
+.class Lcom/yy/hiyo/channel/service/request/join/e$d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yy/hiyo/channel/base/service/j$e;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/channel/service/request/join/e;->c0()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(ILjava/lang/String;Ljava/lang/Exception;)V
+    .locals 0
+
+    const/4 p1, 0x0
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string p2, "ChannelRequest_Join"
+
+    const-string p3, "leaveLastJoinChannel error!"
+
+    invoke-static {p2, p3, p1}, Lcom/yy/base/logger/m;->l(Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public b(Ljava/lang/String;Lcom/yy/hiyo/channel/base/bean/ChannelLeaveResp;)V
+    .locals 1
+
+    const/4 p1, 0x0
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string p2, "ChannelRequest_Join"
+
+    const-string v0, "leaveLastJoinChannel success!"
+
+    invoke-static {p2, v0, p1}, Lcom/yy/base/logger/m;->l(Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method

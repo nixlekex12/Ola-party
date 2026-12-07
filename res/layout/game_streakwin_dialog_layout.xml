@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/rl_content" android:layout_width="300.0dp" android:layout_height="330.0dp" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.game.module.streakwin.ui.StreakWinDialogView android:id="@id/streakwin_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/ll_share_container" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:background="#ff0b0505" android:layout_width="24.0dp" android:layout_height="1.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#cc0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:text="@string/winning_streak_show_off" />
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_vertical" android:background="#ff0b0505" android:layout_width="24.0dp" android:layout_height="1.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_share_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="32.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_save_album_btn" android:layout_width="@dimen/winning_streak_share_icon_size" android:layout_height="@dimen/winning_streak_share_icon_size" android:layout_marginLeft="7.0dp" android:layout_marginRight="7.0dp" android:src="@drawable/ico_save_album" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

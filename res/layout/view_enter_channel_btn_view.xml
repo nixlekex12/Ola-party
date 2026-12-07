@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@drawable/bg_ffffff_d7d7d7_circle" android:paddingTop="7.0dp" android:paddingBottom="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="@dimen/dist_10dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#999999" android:id="@id/tvCreate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_channel_enter" android:drawableRight="@drawable/icon_enter_add_btn" android:drawablePadding="@dimen/dist_2dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

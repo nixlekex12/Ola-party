@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/bg_cloud_game_intro" android:layout_width="match_parent" android:layout_height="480.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/vgi_back" android:layout_width="@dimen/dist_28dp" android:layout_height="@dimen/dist_28dp" android:src="@drawable/icon_cloud_game_intro_back" android:layout_marginStart="15.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/vgi_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:paddingEnd="10.0dp" android:layout_marginStart="4.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="329.0dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="10.0dp">
+                <com.yy.weight.image.RoundImageView android:id="@id/vgi_logo" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginStart="20.0dp" app:borderRadius="@dimen/dist_10dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:id="@id/vgi_title_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:paddingEnd="10.0dp" android:layout_marginStart="10.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/text_cloud_game_game_introduction" android:layout_marginStart="20.0dp" />
+            <HorizontalScrollView android:id="@id/vgi_image_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="214.0dp" android:layout_marginTop="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/vgi_image_container_layout" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </HorizontalScrollView>
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/vgi_intro_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+            <HorizontalScrollView android:id="@id/vgi_gift_list_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="13.5dp">
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/vgi_gift_list_container_layout" android:layout_width="wrap_content" android:layout_height="56.0dp" android:paddingStart="10.0dp" android:paddingEnd="20.0dp" />
+            </HorizontalScrollView>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/vgi_income_container" android:background="@drawable/bg_cloud_game_intro_income_ratio" android:padding="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_cloud_game_income_ratio_statement" android:maxLines="1" android:singleLine="true" android:paddingEnd="10.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/vgi_income_ratio_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lineSpacingMultiplier="1.3" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYScrollView>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_16sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/vgi_start" android:background="@drawable/bg_cloud_game_intro_start" android:layout_width="match_parent" android:layout_height="45.0dp" android:layout_marginTop="15.0dp" android:text="@string/text_cloud_game_start" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

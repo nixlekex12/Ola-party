@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.weight.image.NiceImageView android:id="@id/banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/multi_video_banner_bg" android:scaleType="centerCrop" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:corner_radius="6.0dp" app:layout_constraintDimensionRatio="h,255:88" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/groupTab" android:background="@color/white" android:layout_width="match_parent" android:layout_height="42.0dp" app:layout_constraintTop_toBottomOf="@id/banner" app:tl_indicator_color="#ffc102" app:tl_indicator_height="3.0dp" app:tl_indicator_width="15.0dp" app:tl_tab_padding="0.0dp" app:tl_tab_start_padding="0.0dp" app:tl_textAllCaps="false" app:tl_textBold="SELECT" app:tl_textMarginEnd="10.0dp" app:tl_textMarginStart="10.0dp" app:tl_textSelectColor="@color/color_0b0505" app:tl_textSelectSize="14.0sp" app:tl_textUnselectColor="@color/color_0b0505" app:tl_textUnselectSize="12.0sp" />
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/divider" android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" app:layout_constraintTop_toBottomOf="@id/groupTab" />
+        <com.yy.weight.viewpager.YYViewPager android:id="@id/groupViewPage" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/divider" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.bubble.BubbleFrameLayout android:layout_gravity="center_horizontal" android:id="@id/bubbleLayout" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:bb_arrowDirection="Up" app:bb_arrowHeight="6.0dp" app:bb_arrowPosPolicy="TargetCenter" app:bb_arrowWidth="16.0dp" app:bb_cornerRadius="@dimen/dist_10dp" app:bb_fillColor="#aa6616">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center_horizontal" android:id="@id/contentText" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.yy.weight.bubble.BubbleFrameLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

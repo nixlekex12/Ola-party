@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:id="@id/ll_root" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/content_layout" android:background="@drawable/bg_top_match" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="-24.0dp" android:layout_marginTop="-20.0dp" android:layout_marginRight="-24.0dp" android:elevation="12.0dp">
+        <Space android:visibility="invisible" android:layout_width="0.0px" android:layout_height="56.0dp" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_vertical" android:id="@id/layout_normal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="center_vertical" android:layout_width="41.0dp" android:layout_height="39.0dp" android:layout_marginLeft="13.0dp">
+                <com.yy.weight.image.RoundImageView android:id="@id/iv_im_toast_header" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_centerInParent="true" app:type="circle" />
+                <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_im_toast_friend_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/im_toast_friend_icon" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+            </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="1.0dp" android:layout_marginRight="15.0dp" android:layout_weight="1.0">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#262626" android:ellipsize="end" android:id="@id/tv_im_toast_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#0b0505" android:ellipsize="end" android:id="@id/tv_im_toast_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:singleLine="true" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_vertical" android:id="@id/laout_wemeet_matches" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="39.0dp" android:layout_marginLeft="13.0dp">
+                <com.yy.weight.image.CircleImageView android:id="@id/iv_wemeet_header1" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_centerVertical="true" />
+                <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="39.0dp" android:layout_height="39.0dp" android:layout_marginLeft="26.0dp" android:layout_centerVertical="true">
+                    <com.yy.base.memoryrecycle.views.YYImageView android:background="@drawable/shape_wemeet_toast_head_circle" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <com.yy.weight.image.CircleImageView android:id="@id/iv_wemeet_header2" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_centerInParent="true" />
+                </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+            </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="1.0dp" android:layout_marginRight="20.0dp" android:layout_weight="1.0">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ff4a6d" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_wemeet_push_toast" android:singleLine="true" />
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#0b0505" android:ellipsize="end" android:id="@id/tv_wemeet_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:singleLine="true" android:layout_weight="1.0" />
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/short_summary_wemeet_push_toast_match" android:lines="1" android:singleLine="true" />
+                </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="13.0dp">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_im_toast_action" android:background="@drawable/bg_red_corner" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="wrap_content" android:layout_height="32.0dp" android:maxWidth="80.0dp" android:minWidth="50.0dp" android:text="@string/im_push_join" android:maxLines="1" android:textAllCaps="true" app:autoSizeMaxTextSize="15.0sp" app:autoSizeMinTextSize="5.0sp" app:autoSizeStepGranularity="1.0px" app:autoSizeTextType="uniform" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/toast_action_container" android:background="@drawable/shape_im_toast_action" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="32.0dp">
+                <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/im_toast_action_svga" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginStart="10.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/white" android:gravity="center" android:id="@id/tv_im_toast_action_v2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_invite_to_channel_toast_enter" android:textAllCaps="true" android:layout_marginStart="5.0dp" android:layout_marginEnd="8.0dp" app:autoSizeMaxTextSize="15.0sp" app:autoSizeMinTextSize="5.0sp" app:autoSizeStepGranularity="1.0px" app:autoSizeTextType="uniform" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

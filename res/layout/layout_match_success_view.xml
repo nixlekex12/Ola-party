@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="19.0sp" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:background="@drawable/bg_match_success" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="281.0dp" android:layout_height="56.0dp" android:text="@string/short_tips_match_success" android:maxLines="1" android:layout_centerHorizontal="true" />
+    <com.yy.hiyo.game.base.widget.MatchSuccessAvatarView android:id="@id/view_avatars" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_title" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="25.0dp" android:layout_marginRight="20.0dp" android:layout_below="@id/view_avatars" android:layout_centerHorizontal="true" />
+</merge>

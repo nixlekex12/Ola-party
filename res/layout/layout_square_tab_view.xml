@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMore="false">
+        <com.yy.hiyo.channel.module.recommend.v3.widget.HomeNestedScrollView android:orientation="vertical" android:id="@id/nestedScrollView" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Space android:layout_width="match_parent" android:layout_height="1.0px" />
+                <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/hotTagRv" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:layout_marginStart="11.0dp" app:from_source="layout_square_tab_view" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/topicSlidingTabs" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="42.0dp" android:elevation="@dimen/elevation_top_bar" app:tl_indicator_color="@color/color_ffc102" app:tl_indicator_height="3.0dp" app:tl_indicator_width="30.0dp" app:tl_tab_padding="15.0dp" app:tl_textBold="SELECT" app:tl_textSelectColor="@color/color_ffc102" app:tl_textSelectSize="14.0sp" app:tl_textUnselectColor="#999999" app:tl_textUnselectSize="12.0sp" />
+            <com.yy.weight.viewpager.YYViewPager android:id="@id/topicViewPager" android:background="@color/white" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="1.0dp" android:overScrollMode="never" />
+        </com.yy.hiyo.channel.module.recommend.v3.widget.HomeNestedScrollView>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</merge>

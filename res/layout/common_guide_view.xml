@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="start|top" android:id="@id/guideSvga" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.weight.bubble.BubbleTextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/bubbleTextView" android:padding="8.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dp" android:layout_below="@id/guideSvga" android:layout_alignEnd="@id/guideSvga" app:bb_arrowDirection="Up" app:bb_arrowTo="@id/guideSvga" app:bb_cornerRadius="4.0dp" app:bb_fillColor="#00cb68" />
+</merge>

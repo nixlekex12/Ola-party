@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/connect_contact_quiz_enter_layout" android:tag="layout/im_connect_contact_quiz_enter_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:bind="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/bg_item_selector" android:layout_width="match_parent" android:layout_marginTop="0.5dp" style="?listLayoutTwoLine">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_connect_icon" android:layout_marginLeft="?listSpaceEdge" android:src="@drawable/icon_contact_quiz_enter" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="?listImageAvatar" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="?listSpaceImageToText" android:layout_toRightOf="@id/iv_connect_icon" android:layout_centerVertical="true">
+            <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/tv_contact_title" android:text="@string/title_quiz_enter" android:layout_centerVertical="true" style="?listTextHeadTwoLine" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:layout_marginTop="?listSpaceLineGap" android:text="@string/summary_play_quiz_enter" android:layout_centerVertical="true" style="?listTextSubHeadTwoLine" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_enter" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginRight="?listSpaceEdge" android:src="@drawable/icon_gift_more" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

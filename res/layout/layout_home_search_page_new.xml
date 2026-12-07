@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_home_search_top_bar" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="10.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.core.widget.NestedScrollView android:id="@id/main_content" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/lhsp_history_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp">
+                            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_home_search_history" android:layout_centerVertical="true" android:fontFamily="sans-serif" android:layout_marginStart="18.0dp" android:layout_alignParentStart="true" />
+                            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/delete_history_iv" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/icon_search_history_delete" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" />
+                        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+                        <com.yy.hiyo.search.ui.window.NewSearchHistoryFlowLayout android:id="@id/history_flow_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="15.0dp" />
+                    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_999999" android:gravity="center_vertical" android:id="@id/hotSearchTitleTv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/title_search_hot" android:layout_centerVertical="true" android:fontFamily="sans-serif" android:layout_marginStart="18.0dp" />
+                    <com.yy.hiyo.game.base.widget.label.GameFlowLayout android:id="@id/hot_word_flow_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="15.0dp" />
+                    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_999999" android:gravity="center_vertical" android:id="@id/hotTagTitleTv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/title_search_hot_tag" android:layout_centerVertical="true" android:fontFamily="sans-serif" android:layout_marginStart="18.0dp" />
+                    <com.yy.hiyo.game.base.widget.label.GameFlowLayout android:id="@id/hotTagFl" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="15.0dp" />
+                    <com.yy.weight.YYPlaceHolderView android:id="@id/recommend_voice_room" android:visibility="gone" android:layout_width="match_parent" android:layout_height="205.0dp" />
+                    <com.yy.weight.YYPlaceHolderView android:id="@id/recommendChannelContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.hiyo.search.ui.newui.NSearchInputAssociateView android:id="@id/lhspn_associate" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

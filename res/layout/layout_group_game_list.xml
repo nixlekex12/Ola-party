@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:paddingTop="17.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/dist_12dp" android:paddingEnd="@dimen/dist_13dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/dist_11dp" android:layout_marginEnd="@dimen/dist_11dp" app:from_source="game_group" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

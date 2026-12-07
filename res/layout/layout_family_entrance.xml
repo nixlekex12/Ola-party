@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/mFamilyFloatWindowLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/mEntryView" android:background="@drawable/bg_family_entry" android:layout_width="wrap_content" android:layout_height="40.0dp">
+            <com.yy.hiyo.channel.component.familygroup.views.MyFlipperView android:id="@id/mFlipperView" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <com.yy.weight.image.RoundConerImageView android:id="@id/mRedPoint" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginTop="-2.0dp" android:src="#ff4d6e" android:layout_alignTop="@id/mFlipperView" android:layout_marginStart="2.0dp" android:layout_alignStart="@id/mFlipperView" app:border_radius="6.0dp" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+        <com.yy.hiyo.channel.component.familygroup.views.FamilyNoticeMsgView android:id="@id/noticeMsgView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.hiyo.channel.component.familyluckybag.widget.FamilyLuckyBagCountdownLayout android:id="@id/mLuckyBagCountdownLayoutHalf" android:background="@drawable/shape_family_lucky_bag_countdown_bg_half" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dp" app:luckyBagCountdownIconHeight="30.0dp" app:luckyBagCountdownIconWidth="30.0dp" app:luckyBagCountdownPaddingEnd="5.0dp" app:luckyBagCountdownPaddingStart="5.0dp" app:luckyBagCountdownTextMarginStart="7.0dp" app:luckyBagCountdownTextSize="15.0sp" />
+        <com.yy.hiyo.channel.component.familyluckybag.widget.FamilyLuckyBagFloatLayout android:layout_gravity="right|center" android:id="@id/mLuckyBagLayoutHalf" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dp" app:luckyBagBackground="@drawable/channel_family_lucky_bag_float_bg_half" app:luckyBagIconHeight="30.0dp" app:luckyBagIconWidth="30.0dp" app:luckyBagPaddingEnd="5.0dp" app:luckyBagPaddingStart="5.0dp" app:luckyBagTextSize="15.0sp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</merge>

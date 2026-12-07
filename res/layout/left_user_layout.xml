@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_black_4c_round" android:paddingLeft="20.0dp" android:layout_width="85.0dp" android:layout_height="25.0dp" android:layout_marginLeft="25.0dp" android:layout_centerVertical="true" android:layoutDirection="ltr" android:paddingStart="20.0dp" android:layout_marginStart="25.0dp">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/img_sex" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/icon_girl" android:layout_alignParentLeft="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="9.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="left|center" android:id="@id/tv_user_name" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="3.0dp" android:maxWidth="36.0dp" android:maxLines="1" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="50.0dp" android:layout_height="50.0dp" android:layoutDirection="ltr">
+        <com.yy.weight.WaveView android:id="@id/wv_left_header" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerInParent="true" />
+        <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/img_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:circleimageview_border_color="@color/white" app:circleimageview_border_width="2.0dp" app:circleimageview_layout_width_height="@dimen/game_room_avatar_size" app:is_max_size="false" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/im_mic_status" android:layout_width="13.0dp" android:layout_height="13.0dp" android:layout_marginLeft="6.0dp" android:layout_marginTop="6.0dp" android:src="@drawable/small_mic_close" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

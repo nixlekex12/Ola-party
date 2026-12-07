@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_avatar" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginStart="10.0dp" app:borderRadius="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_width="5.0dp" android:layout_height="1.0dp" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_role" android:visibility="gone" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginTop="1.5dp" android:layout_marginEnd="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="200.0dp" android:lines="1" android:singleLine="true" />
+    <com.yy.appbase.user.official.HagoOfficialLabel android:layout_gravity="center_vertical" android:id="@id/lctsv_bbs_logo" android:visibility="gone" android:layout_width="13.0dp" android:layout_height="13.0dp" android:layout_marginStart="3.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#80ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+</merge>

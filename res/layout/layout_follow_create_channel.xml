@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="57.0dp">
+        <com.yy.weight.image.RoundImageView android:id="@id/lfcc_logo_one" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_centerVertical="true" android:layout_marginStart="15.0dp" android:layout_alignParentStart="true" app:borderRadius="17.0dp" />
+        <View android:id="@id/lfcc_online" android:background="@drawable/icon_bbs_online" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="38.0dp" android:layout_alignParentTop="true" android:layout_marginStart="38.0dp" android:layout_alignParentStart="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="#999999" android:id="@id/lfcc_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_centerVertical="true" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/lfcc_time" android:layout_toEndOf="@id/lfcc_logo_one">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#0b0505" android:ellipsize="end" android:id="@id/lfcc_title_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" />
+                <View android:id="@id/lfcc_official" android:background="@drawable/icon_follow_create_channel_official" android:layout_width="12.0dp" android:layout_height="12.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="#999999" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/text_follow_create_a_channel" android:maxLines="1" android:lines="1" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="88.0dp" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp">
+        <com.yy.weight.image.RoundImageView android:id="@id/lfcc_channel_bg" android:layout_width="match_parent" android:layout_height="match_parent" app:borderRadius="@dimen/dist_5dp" app:type="round" />
+        <View android:background="@drawable/shape_following_create_channel_channel" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.yy.weight.image.RoundImageView android:id="@id/lfcc_logo_two" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_centerVertical="true" android:layout_marginStart="15.0dp" android:layout_alignParentStart="true" app:borderRadius="8.0dp" app:type="round" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/lfcc_join" android:background="@drawable/shape_following_create_channel_join" android:layout_width="wrap_content" android:layout_height="27.0dp" android:text="@string/join" android:layout_centerVertical="true" android:paddingStart="17.0dp" android:paddingEnd="17.0dp" android:layout_marginEnd="@dimen/dist_15dp" android:layout_alignParentEnd="true" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dist_12dp" android:layout_marginEnd="8.0dp" android:layout_toStartOf="@id/lfcc_join" android:layout_toEndOf="@id/lfcc_logo_two">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#333333" android:ellipsize="end" android:id="@id/lfcc_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                <View android:background="@drawable/icon_follow_create_channel_count" android:layout_width="10.0dp" android:layout_height="10.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textColor="#999999" android:id="@id/lfcc_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+                <View android:background="#bfbfbf" android:layout_width="@dimen/dist_1dp" android:layout_height="13.0dp" android:layout_marginStart="6.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textColor="#666666" android:id="@id/lfcc_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <View android:id="@id/lfcc_blank_layout" android:layout_width="match_parent" android:layout_height="30.0dp" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/lfcc_bottom_all_layout" android:layout_width="match_parent" android:layout_height="45.0dp">
+        <View android:background="@drawable/icon_follow_card_more" android:layout_width="@dimen/dist_24dp" android:layout_height="18.0dp" android:layout_centerVertical="true" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#333333" android:id="@id/lfcc_bottom_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" android:layout_alignParentStart="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

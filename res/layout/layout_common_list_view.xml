@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.YYPlaceHolderView android:id="@id/progressView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/commonStatusLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMore="true" app:srlEnableRefresh="true">
+            <com.yy.hiyo.bbs.bussiness.common.PostRecyclerView android:orientation="vertical" android:id="@id/rvList" android:background="@null" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:overScrollMode="never" app:from_source="layout_common_list_view" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</merge>

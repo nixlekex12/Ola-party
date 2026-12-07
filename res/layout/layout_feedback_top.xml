@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="#ff4a6d" android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="50.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/login_fail_feedback" android:includeFontPadding="false" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ffffff" android:id="@id/tv_login_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/login_fail_tips_send" android:layout_centerVertical="true" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_login_feedback" android:background="@drawable/login_feedback_bg" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:maxHeight="40.0dp" android:text="@string/login_feedback" android:includeFontPadding="false" android:layout_centerVertical="true" android:textAllCaps="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" app:autoSizeMaxTextSize="12.0sp" app:autoSizeMinTextSize="8.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/ws_logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="33.0dp" android:src="@drawable/sp_bottom" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/ws_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="33.0dp" android:layout_above="@id/ws_logo" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/white" android:gravity="center" android:id="@id/ws_skip" android:background="@drawable/splash_skip_btn_bg_shape" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/dist_30dp" android:layout_marginTop="@dimen/dist_10dp" android:layout_alignParentTop="true" android:paddingStart="@dimen/dist_10dp" android:paddingEnd="@dimen/dist_10dp" android:layout_marginEnd="@dimen/dist_10dp" android:layout_alignParentEnd="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

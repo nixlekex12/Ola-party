@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:background="@drawable/bg_bubble_msg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.weight.image.CircleImageView android:layout_gravity="center_vertical" android:id="@id/header_image" android:layout_width="16.0dp" android:layout_height="16.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/black" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/content_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="210.0dp" android:minHeight="16.0dp" android:maxLines="1" android:layout_marginStart="@dimen/dist_4dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

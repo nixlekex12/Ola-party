@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_height="58.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:id="@id/contentText" android:text="@string/setting_account_security_entry" style="@style/style_setting_item_text" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="#ff4463" android:gravity="center" android:id="@id/rightTips" android:visibility="gone" android:text="@string/setting_security_no_protection" android:includeFontPadding="false" android:drawablePadding="2.0dp" android:drawableStart="@drawable/setting_security_entry_no_protect" android:layout_marginEnd="?listSpaceLineGap" style="?listTextSubHeadOneLine" />
+    <com.yy.base.memoryrecycle.views.YYImageView style="@style/style_setting_item_arrow_1" />
+</merge>

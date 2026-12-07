@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/cover" android:layout_width="match_parent" android:layout_height="0.0dp" android:scaleType="centerCrop" app:borderRadius="5.0dp" app:layout_constraintDimensionRatio="h,340:112" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

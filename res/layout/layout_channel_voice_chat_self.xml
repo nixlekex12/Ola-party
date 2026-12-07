@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseSelfUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginRight="@dimen/basic_pc_msg_margin_start" android:layout_marginEnd="@dimen/basic_pc_msg_margin_start" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.hiyo.component.publicscreen.widge.GroupMsgStatusView android:id="@id/channel_msg_item_status_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginRight="10.0dp" android:layout_marginEnd="10.0dp" />
+        <com.yy.weight.YYPlaceHolderView android:id="@id/container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

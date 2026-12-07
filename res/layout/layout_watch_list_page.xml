@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_10sp" android:textColor="@color/color_999999" android:gravity="center_vertical" android:id="@id/tvOnlineTips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_9dp" android:text="@string/tips_follow_online_tips" android:layout_marginStart="@dimen/dist_10dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/status_layout" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/tvOnlineTips">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="record_reminder_list" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</merge>

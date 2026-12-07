@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="150.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#80ffffff" android:gravity="center" android:id="@id/tv_coin_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/img_back" android:layout_centerHorizontal="true" android:textAlignment="center" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/streak_win_area" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginTop="5.0dp" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textColor="#ffea00" android:layout_gravity="center_vertical" android:id="@id/streak_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-2.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center_vertical" android:id="@id/streak_text" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="7.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

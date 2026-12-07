@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="end|bottom" android:id="@id/contentView" android:layout_width="90.0dp" android:layout_height="120.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundConerImageView android:id="@id/blurBackground" android:layout_width="match_parent" android:layout_height="match_parent" app:border_radius="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/blurMask" android:background="@drawable/link_mic_audio_blur_mask" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end|top" android:id="@id/optionsIcon" android:paddingTop="2.0dp" android:paddingBottom="20.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_link_mic_options" android:paddingStart="20.0dp" android:paddingEnd="2.0dp" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/avatarSvga" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="fitXY" app:autoPlay="false" app:loopCount="0" />
+    <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/avatarIcon" android:layout_width="35.0dp" android:layout_height="35.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/nickText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:maxLines="1" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/optionsHolder" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

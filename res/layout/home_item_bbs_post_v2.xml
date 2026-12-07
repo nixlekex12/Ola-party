@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/home_item_round_5dp" android:layout_width="140.0dp" android:layout_height="160.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/coverV2" android:layout_width="140.0dp" android:layout_height="110.0dp" android:src="@drawable/yylite_launcher" android:scaleType="centerCrop" app:borderRadius="@dimen/dist_5dp" app:cornerBottomLeft="false" app:cornerBottomRight="false" app:cornerTopLeft="true" app:cornerTopRight="true" />
+    <com.yy.weight.image.CircleImageView android:id="@id/avatarV2" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:layout_marginTop="95.0dp" android:src="@drawable/icon_avatar_default_male" android:layout_marginStart="@dimen/dist_8dp" app:border_color="@color/white" app:border_width="1.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="#ff333333" android:ellipsize="end" android:id="@id/nameV2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_2dp" android:maxLines="2" android:layout_below="@id/avatarV2" android:layout_marginStart="@dimen/dist_11dp" android:layout_marginEnd="8.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

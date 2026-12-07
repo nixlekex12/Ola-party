@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/bg_stub" android:layout="@layout/layout_home_module_bg" android:inflatedId="@id/module_bg" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/inner_bg_stub" android:layout="@layout/layout_home_module_inner_bg" android:inflatedId="@id/inner_module_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/header_stub" android:layout="@layout/layout_home_module_header" android:inflatedId="@id/head_container" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/module_content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/head_container" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/bottomMoreHolder" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_below="@id/module_content" />
+</merge>

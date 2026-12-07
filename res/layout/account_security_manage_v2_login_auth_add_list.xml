@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="bottom" android:background="@drawable/white_top_radius_10dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="50.0dp" android:text="@string/account_security_login_history" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/closeIcon" android:layout_width="35.0dp" android:layout_height="35.0dp" android:src="@drawable/btn_close" android:layout_marginEnd="5.0dp" app:layout_constraintBottom_toBottomOf="@id/title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/title" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="308.0dp" app:layout_constraintBottom_toTopOf="@id/addDeviceBtn" app:layout_constraintTop_toBottomOf="@id/title">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/questionList" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:id="@id/addDeviceBtn" android:background="#ffef16" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/add" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" app:layout_constraintBottom_toBottomOf="parent" app:radius="5.0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

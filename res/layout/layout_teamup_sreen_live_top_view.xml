@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/channel_topbar_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/backIv" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/nav_back_white" android:contentDescription="back" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/seat_holder" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/seat_holder" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/seat_holder" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/topExpandIv" app:layout_constraintStart_toEndOf="@id/backIv" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/topExpandIv" android:layout_width="wrap_content" android:layout_height="28.0dp" android:src="@drawable/icon_assist_game_top_expand" app:layout_constraintBottom_toBottomOf="@id/seat_holder" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/seat_holder" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

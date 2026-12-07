@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_horizontal" android:id="@id/ivCreateRoom" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" android:src="@drawable/icon_party_game_create_room" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_10sp" android:textColor="#4d000000" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_6dp" android:text="@string/home_party_game_team_up" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

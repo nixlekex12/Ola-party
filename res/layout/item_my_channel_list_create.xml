@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/text_group_setting_item_selector" android:layout_height="70.0dp" style="?listLayoutOneLineWithAvatar"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/channel_notification_create_channle" android:layout_marginStart="?listSpaceEdge" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textStyle="bold" android:id="@id/titleTv" android:layout_width="0.0dp" android:layout_weight="1.0" android:layout_marginStart="?listSpaceImageToText" style="?listTextHeadOneLine" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="@dimen/dist_12dp" android:layout_height="@dimen/dist_12dp" android:src="@drawable/icon_arrow_right" android:scaleType="center" android:rotationY="@integer/locale_rotate_icon" android:layout_marginEnd="@dimen/dist_15dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

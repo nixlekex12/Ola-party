@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="95.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#0b0505" android:id="@id/more_friend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:text="@string/btn_quiz_allfriends" app:layout_constraintEnd_toStartOf="@id/more_icon" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/more_icon" android:layout_width="@dimen/dist_8dp" android:layout_height="@dimen/dist_8dp" android:src="@drawable/channel_drawer_star_icon_more" app:layout_constraintBottom_toBottomOf="@id/more_friend" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/more_friend" app:layout_constraintTop_toTopOf="@id/more_friend" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

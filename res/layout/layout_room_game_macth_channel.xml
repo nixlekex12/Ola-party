@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/match_game_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="23.0sp" android:textStyle="bold" android:textColor="@color/color_black" android:id="@id/tv_room_game_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/color_4A4A4A" android:id="@id/tv_room_game_play_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <include android:id="@id/layout_matching" android:visibility="visible" layout="@layout/layout_room_game_matching_channel" />
+        <include android:id="@id/layout_match_success" android:visibility="gone" layout="@layout/layout_room_game_match_success_channel" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/btn_cancel" android:visibility="visible" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginBottom="55.0dp" android:src="@drawable/ico_close" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

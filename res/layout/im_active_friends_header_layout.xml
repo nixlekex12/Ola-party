@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#333333" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tvTitle" android:layout_width="0.0dp" android:layout_height="36.0dp" android:singleLine="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" app:layout_constraintEnd_toStartOf="@id/ivEnter" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivEnter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_me_enter" android:layout_marginEnd="15.0dp" app:layout_constraintBottom_toBottomOf="@id/tvTitle" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tvTitle" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rvList" android:layout_width="match_parent" android:layout_height="79.0dp" app:from_source="im_active_friends_header_layout" app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+</merge>

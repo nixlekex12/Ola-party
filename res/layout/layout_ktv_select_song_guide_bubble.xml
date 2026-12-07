@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.weight.bubble.BubbleFrameLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:bb_arrowDirection="Left" app:bb_arrowHeight="6.0dp" app:bb_arrowPosPolicy="TargetCenter" app:bb_arrowWidth="12.0dp" app:bb_borderColor="#eeeeee" app:bb_borderWidth="0.5dp" app:bb_cornerRadius="6.0dp" app:bb_fillColor="@color/white"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/dist_12dp" android:textColor="@color/color_black" android:paddingTop="@dimen/dist_7dp" android:paddingBottom="@dimen/dist_7dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="173.5dp" android:text="@string/ktv_select_song_guide" android:paddingStart="@dimen/dist_14dp" android:paddingEnd="@dimen/dist_10dp" />
+</com.yy.weight.bubble.BubbleFrameLayout>

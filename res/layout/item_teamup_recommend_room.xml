@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:clipChildren="false" android:layout_width="36.0dp" android:layout_height="36.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_user_bg" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/team_up_recommend_empty_icon" app:borderRadius="180.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_user" android:visibility="gone" android:layout_width="34.0dp" android:layout_height="34.0dp" app:borderRadius="180.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.weight.image.RoundImageView android:id="@id/sex_icon" android:visibility="gone" android:layout_width="13.0dp" android:layout_height="13.0dp" android:src="@drawable/icon_team_up_sex_man" app:borderRadius="180.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

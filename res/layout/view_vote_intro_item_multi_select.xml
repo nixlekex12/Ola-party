@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/switchMultiBtn" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#40ffffff" android:gravity="center_vertical" android:id="@id/panelTitleLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_voter_entrance_panel_mutli_select_title" android:paddingEnd="@dimen/dist_15dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#40ffffff" android:gravity="center_vertical" android:id="@id/panelContentLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.5dp" android:text="@string/tips_voter_entrance_panel_mutli_select_content" android:paddingEnd="@dimen/dist_15dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/switchMultiBtn" android:layout_width="35.0dp" android:layout_height="25.0dp" android:src="@drawable/icon_on" android:layout_centerVertical="true" android:alpha="1.0" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_white_10a" android:layout_width="0.0dp" android:layout_height="0.5dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

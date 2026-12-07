@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dist_40dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_5dp" android:text="@string/title_discover_more_master" android:includeFontPadding="false" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="@dimen/dist_8dp" android:layout_height="@dimen/dist_8dp" android:layout_marginBottom="@dimen/dist_5dp" android:src="@drawable/icon_discover_arrow" android:scaleType="centerCrop" android:rotationY="@integer/locale_rotate_icon" android:layout_marginStart="@dimen/dist_2dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.pk.video.business.pkgift.PkDoubleTimeView android:id="@id/pk_gift_right_flag" android:visibility="gone" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="@color/color_ffc102" android:id="@id/pkGiftRightTv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_2dp" />
+</merge>

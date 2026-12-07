@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/bgIv" android:layout_width="37.0dp" android:layout_height="37.0dp" android:layout_centerInParent="true" app:border_color="@color/white" app:border_width="2.0dp" />
+    <com.yy.weight.image.CircleImageView android:id="@id/bodyIv" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_centerInParent="true" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/bodySvga" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_centerInParent="true" app:clearsAfterStop="false" app:loopCount="1" />
+    <com.yy.weight.CircleProgressView android:id="@id/progressView" android:layout_width="35.0dp" android:layout_height="35.0dp" android:progress="100" android:layout_centerInParent="true" app:progressNormalColor="@color/color_00ffffff" app:progressNormalSize="3.0dp" app:progressRadius="16.0dp" app:progressReachColor="#00fffe" app:progressReachSize="2.0dp" app:progressTextVisible="false" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/transitionSvga" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_centerInParent="true" app:loopCount="1" />
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/bg_white_12_radius" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="40.0dp" android:layout_marginEnd="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|top" android:id="@id/close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_close" android:tint="#d8d8d8" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_marginBottom="30.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#1b1b1b" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/the_tag_name_you_want_to_create_has_existed" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tagCreateFailedFirstBtn" android:background="@drawable/bg_view_tag" android:layout_width="184.0dp" android:layout_height="35.0dp" android:layout_marginTop="23.0dp" android:textAllCaps="false" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ffc102" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tagCreateFailedSecondBtn" android:background="@drawable/bg_create_tag" android:layout_width="184.0dp" android:layout_height="35.0dp" android:layout_marginTop="17.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

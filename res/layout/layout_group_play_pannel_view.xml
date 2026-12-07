@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/cl_panel_page" android:background="@drawable/bg_group_play_panel" android:paddingBottom="55.0dp" android:layout_width="match_parent" android:layout_height="match_parent" app:behavior_peekHeight="0.0dp" app:layout_behavior="@string/bottom_sheet_behavior">
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/dragTop" android:background="@drawable/bg_group_play_panel_top_button" android:layout_width="40.0dp" android:layout_height="8.0dp" android:layout_marginTop="47.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.yy.base.memoryrecycle.views.YYView android:id="@id/drag_bt" android:layout_width="0.0dp" android:layout_height="25.0dp" app:layout_constraintBottom_toBottomOf="@id/dragTop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/dragTop" />
+            <com.yy.weight.YYPlaceHolderView android:id="@id/gameVoiceSeatLayout" android:layout_width="0.0dp" android:layout_height="50.0dp" android:layout_marginTop="66.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.yy.weight.YYPlaceHolderView android:id="@id/gameLayout" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/gameVoiceSeatLayout" />
+            <com.yy.weight.YYPlaceHolderView android:id="@id/voiceSeatLayout" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginTop="66.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</merge>

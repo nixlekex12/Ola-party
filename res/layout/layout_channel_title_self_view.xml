@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.FlowLayout android:id="@id/flowLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:flChildSpacing="@dimen/channel_chat_title_icon_space" app:flRowVerticalGravity="center" app:flRtl="true">
+        <com.yy.appbase.user.official.HagoOfficialLabel android:id="@id/lctsv_bbs_logo" android:visibility="gone" android:layout_width="13.0dp" android:layout_height="13.0dp" />
+        <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeTextView android:textSize="@dimen/channel_group_chat_subtitle_text_size" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_c_nick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="140.0dp" android:maxLines="1" android:singleLine="true" app:theme_key="msg_nick" />
+        <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeTextView android:textSize="@dimen/channel_group_chat_subtitle_text_size" android:gravity="center_vertical" android:id="@id/tv_c_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="3.0dp" app:theme_key="msg_distance" />
+    </com.yy.weight.FlowLayout>
+    <Space android:id="@id/sp" android:layout_width="@dimen/basic_pc_avatar_margin_end" android:layout_height="1.0dp" />
+    <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/iv_c_head" android:layout_width="wrap_content" android:layout_height="wrap_content" app:circleimageview_border_color="@color/basic_pc_avatar_stroke_color" app:circleimageview_border_width="@dimen/basic_pc_avatar_stroke_width" app:circleimageview_layout_width_height="@dimen/basic_pc_avatar_size" app:is_max_size="true" />
+</merge>

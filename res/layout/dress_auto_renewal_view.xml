@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/selectIcon" android:padding="@dimen/dim5" android:visibility="visible" android:layout_width="@dimen/dist_22dp" android:layout_height="@dimen/dist_22dp" android:src="@drawable/dress_auto_renewal_select" android:layout_marginStart="@dimen/dim5" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_10sp" android:textColor="#ff999999" android:gravity="start" android:id="@id/tvMsg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:layout_marginBottom="@dimen/dist_5dp" android:layout_marginEnd="@dimen/dp_10" />
+</merge>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="@dimen/dist_30dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/cp_img" android:visibility="gone" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:src="@drawable/icon_cp_seat" />
+    <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/riv_avatar" android:layout_width="23.0dp" android:layout_height="23.0dp" android:alpha="0.7" app:border_color="@color/transparent" app:border_width="1.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/avatar_border_img" android:background="@drawable/shape_border_avatar" android:layout_width="25.0dp" android:layout_height="25.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="end|bottom" android:id="@id/tv_number" android:layout_width="12.0dp" android:layout_height="12.0dp" android:includeFontPadding="false" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

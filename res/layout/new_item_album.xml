@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/editPhoto" android:layout_width="match_parent" android:layout_height="120.0dp" android:src="@drawable/ico_profile_default_avatar" android:scaleType="centerCrop" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/editAddPhoto" android:layout_width="match_parent" android:layout_height="120.0dp" android:src="@drawable/profile_edit_add_photo" android:scaleType="centerCrop" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

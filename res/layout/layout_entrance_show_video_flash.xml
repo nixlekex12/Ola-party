@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="center|bottom" android:layout_width="280.0dp" android:layout_height="34.0dp" android:layout_marginBottom="13.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bgImg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:rotationY="@integer/locale_rotate_icon" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/bgSvga" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="25.0dp" android:layout_marginEnd="25.0dp">
+        <com.yy.weight.image.CircleImageView android:id="@id/avatarImg" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_avatar_default_male" android:layout_weight="0.0" />
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/medalImg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_weight="0.0" android:layout_marginStart="5.0dp" />
+        <com.yy.hiyo.channel.base.widget.UserTagsLayout android:id="@id/userTagLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" app:content_text_size="@dimen/size_10sp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/username" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="5.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/tips_enter" android:maxLines="1" android:layout_weight="0.0" android:layout_marginStart="5.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

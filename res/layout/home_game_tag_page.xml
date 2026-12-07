@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:gravity="center_vertical" android:id="@id/titleBar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" android:paddingStart="@dimen/dp_10" app:navigationIcon="@drawable/nav_back_black" app:theme="@style/AppTheme.Toolbar" app:title="@string/more_game_lowercase" app:titleTextAppearance="@style/Window.Toolbar.TitleText" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/contentLayout" android:visibility="invisible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="40.0dp">
+                <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/tabLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="10.0dp" android:layout_marginEnd="45.0dp" app:tl_indicator_color="@color/color_ffc102" app:tl_indicator_corner_radius="10.0dp" app:tl_indicator_gravity="BOTTOM" app:tl_indicator_height="3.0dp" app:tl_indicator_margin_bottom="4.0dp" app:tl_indicator_width="16.0dp" app:tl_tab_padding="0.0dp" app:tl_tab_start_padding="0.0dp" app:tl_textBold="BOTH" app:tl_textPaddingEnd="5.0dp" app:tl_textPaddingStart="5.0dp" app:tl_textSelectColor="@color/color_ffc102" app:tl_textSelectSize="14.0sp" app:tl_textUnselectColor="@color/color_999999" app:tl_textUnselectSize="12.0dp" app:tl_textsize="14.0sp" />
+                <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="end|center" android:id="@id/moreTagBtn" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="start" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/home_btn_more" android:scaleType="centerInside" android:layout_marginEnd="@dimen/dist_15dp" />
+                    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="end" android:background="#fff" android:layout_width="@dimen/dist_15dp" android:layout_height="match_parent" />
+                </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" />
+            <com.yy.weight.viewpager.YYViewPager android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</merge>

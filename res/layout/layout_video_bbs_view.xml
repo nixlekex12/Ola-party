@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center" android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/imageIv" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/imPause" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="bottom" android:id="@id/videoBottomShadow" android:background="@drawable/bbs_video_shadow_bottom" android:visibility="gone" android:layout_width="match_parent" android:layout_height="120.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_18sp" android:textColor="@color/white" android:layout_gravity="bottom" android:id="@id/tvProgress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dist_55dp" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="bottom" android:id="@id/llProgress" android:paddingLeft="@dimen/toast_styles2_text_top_image_size" android:paddingRight="@dimen/toast_styles2_text_top_image_size" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/emotion_span_size">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/channel_chat_name_fnt" android:textColor="@color/white" android:id="@id/tvVideoStart" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <SeekBar android:layout_gravity="center" android:id="@id/videoProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="0" android:layout_weight="1.0" android:paddingStart="@dimen/commom_titlebar_iconpadding" android:paddingEnd="@dimen/commom_titlebar_iconpadding" style="@style/CustomSeekbarStyle" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/channel_chat_name_fnt" android:textColor="@color/white" android:id="@id/tvVideoEnd" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <include android:id="@id/video_error" android:visibility="gone" layout="@layout/video_view_error" />
+    <include layout="@layout/video_view_loading" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/playIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_small_play" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="bottom" android:id="@id/imageMute" android:padding="@dimen/dist_5dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_mute_off" />
+</merge>

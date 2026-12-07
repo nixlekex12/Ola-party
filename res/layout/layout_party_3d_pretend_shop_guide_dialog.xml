@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="start|bottom" android:id="@id/iv_area" android:layout_width="51.0dp" android:layout_height="51.0dp" android:layout_marginBottom="2.0dp" android:src="@drawable/bg_dress_mall_guide_guangquan" />
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="start|bottom" android:id="@id/iv_virtual_person" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/bottom_party_3d_virtual_btn" android:layout_marginStart="8.0dp" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="start|bottom" android:id="@id/iv_guide" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginBottom="@dimen/dist_2dp" android:layout_marginStart="31.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textStyle="bold" android:textColor="#0b0505" android:gravity="center" android:layout_gravity="start|bottom" android:id="@id/tv_guide_text" android:background="@drawable/bg_pretend_shop_text" android:padding="@dimen/dist_10dp" android:layout_width="wrap_content" android:layout_height="50.0dp" android:layout_marginBottom="52.0dp" android:text="@string/party3d_pretend_shop_guide_text" android:layout_marginStart="31.0dp" android:layout_marginEnd="33.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:id="@id/ktvMusicBarrageLayout" android:background="@drawable/bg_080808_corner_25" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="30.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/musicBarrageHeader" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#38b95f" android:id="@id/musicBarrageTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Singing" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/musicBarrageHeader" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#ffffff" android:id="@id/musicBarrageNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:drawablePadding="2.0dp" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/musicBarrageTips" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

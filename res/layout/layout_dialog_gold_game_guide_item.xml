@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/bg_ffffff_round_10" android:padding="3.0dp" android:layout_width="84.0dp" android:layout_height="130.0dp" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/iv_cover" android:layout_width="78.0dp" android:layout_height="78.0dp" app:borderRadius="6.0dp" app:cornerBottomLeft="false" app:cornerBottomRight="false" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="#c05800" android:gravity="center" android:id="@id/tv_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="3.0dp" android:fontFamily="sans-serif-medium" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

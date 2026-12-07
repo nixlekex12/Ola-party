@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYEditText android:textColor="#333333" android:textColorHint="#d3d3d3" android:background="@drawable/teamup_fillin_edittext_bg" android:padding="@dimen/dp_10" android:layout_width="match_parent" android:layout_height="42.0dp" android:textCursorDrawable="@drawable/teamup_input_cursor_ffc102"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

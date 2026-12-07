@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/dist_5dp" android:paddingTop="@dimen/dist_4dp" android:paddingRight="@dimen/dist_5dp" android:paddingBottom="@dimen/dist_4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/dist_30dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/ivIcon" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textStyle="bold" android:textColor="@color/black_333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_family_activity_entrance" android:layout_marginStart="@dimen/dist_2dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="188.0dp" app:cardCornerRadius="@dimen/dist_8dp" app:cardUseCompatPadding="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/cover_iv" android:layout_width="130.0dp" android:layout_height="130.0dp" android:scaleType="centerCrop" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.imageloader.view.RecycleImageView android:layout_width="@dimen/dist_12dp" android:layout_height="@dimen/dist_12dp" android:layout_marginTop="@dimen/dist_10dp" android:src="@drawable/icon_tag" android:scaleType="centerCrop" android:layout_marginStart="@dimen/dist_8dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_333333" android:ellipsize="end" android:id="@id/tag_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginBottom="@dimen/dist_4dp" android:maxLines="2" android:includeFontPadding="false" android:textAlignment="viewStart" android:layout_marginStart="@dimen/dist_4dp" android:layout_marginEnd="@dimen/dist_8dp" app:fontFamily="sans-serif-medium" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ffc102" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/short_title_matcher_gold_entry" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="2.0dp" android:src="@drawable/ico_gold_coins_s" android:layout_marginStart="2.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#ffc102" android:id="@id/tv_coins_entry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginStart="5.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

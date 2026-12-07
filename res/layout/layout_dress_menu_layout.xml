@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.bubble.BubbleLinearLayout android:orientation="vertical" android:id="@id/settingBubble" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/dim5" app:bb_arrowHeight="1.0dp" app:bb_arrowWidth="12.0dp" app:bb_shadowColor="#26000000" app:bb_shadowRadius="5.0dp">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/recyclerView" android:layout_width="190.0dp" android:layout_height="wrap_content" android:layout_margin="@dimen/dim5" app:from_source="dress_menu_list" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.yy.weight.bubble.BubbleLinearLayout>
+</merge>

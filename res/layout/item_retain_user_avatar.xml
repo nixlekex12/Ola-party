@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="@dimen/dist_40dp" android:layout_height="@dimen/dist_40dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundConerImageView android:id="@id/avatar" android:padding="1.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_default_channel_avatar" app:border_color="@color/white" app:border_radius="20.0dp" app:border_width="1.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/addIcon" android:layout_width="@dimen/dist_40dp" android:layout_height="@dimen/dist_40dp" android:src="@drawable/empty_avatar" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|bottom" android:id="@id/sexLabel" android:layout_width="@dimen/dist_13dp" android:layout_height="@dimen/dist_13dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseSelfUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+    <com.yy.framework.core.ui.UnRecycleSvgaView android:id="@id/sv_c_msg" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginEnd="@dimen/basic_pc_msg_margin_start" android:layout_alignParentEnd="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_c_img" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginEnd="@dimen/basic_pc_msg_margin_start" android:layout_alignParentEnd="true" />
+    <com.yy.hiyo.component.publicscreen.widge.GroupMsgStatusView android:id="@id/channel_msg_item_status_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/sv_c_msg" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

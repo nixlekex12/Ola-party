@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/background" android:top="@dimen/dist_14dp" android:bottom="@dimen/dist_14dp">
+        <shape android:shape="rectangle">
+            <size android:height="@dimen/sephiroth_range_progress_bar_height_material" />
+            <corners android:radius="@dimen/dist_1dp" />
+            <solid android:color="#f3f3f3" />
+        </shape>
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/secondaryProgress" android:top="@dimen/dist_14dp" android:bottom="@dimen/dist_14dp">
+        <scale android:scaleWidth="100%">
+            <selector>
+                <item android:state_enabled="false" android:drawable="@android:color/transparent" />
+                <item>
+                    <shape android:shape="rectangle">
+                        <corners android:radius="0.0dp" />
+                        <size android:height="@dimen/sephiroth_range_progress_bar_height_material" />
+                        <corners android:radius="@dimen/dist_1dp" />
+                        <solid android:color="#f3f3f3" />
+                    </shape>
+                </item>
+            </selector>
+        </scale>
+    </item>
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/progress" android:top="@dimen/dist_14dp" android:bottom="@dimen/dist_14dp">
+        <shape android:shape="rectangle">
+            <size android:height="@dimen/sephiroth_range_progress_bar_height_material" />
+            <corners android:radius="1.0dp" />
+            <solid android:color="#ffc102" />
+        </shape>
+    </item>
+</layer-list>

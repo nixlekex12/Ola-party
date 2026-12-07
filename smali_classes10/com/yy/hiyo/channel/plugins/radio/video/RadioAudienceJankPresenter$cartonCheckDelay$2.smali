@@ -1,0 +1,118 @@
+.class final Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Ljava/lang/Integer;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;
+
+    invoke-direct {v0}, Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;-><init>()V
+
+    sput-object v0, Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;->INSTANCE:Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;
+
+    return-void
+.end method
+
+.method constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Integer;
+    .locals 2
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    sget-object v0, Lcom/yy/appbase/unifyconfig/UnifyConfig;->INSTANCE:Lcom/yy/appbase/unifyconfig/UnifyConfig;
+
+    sget-object v1, Lcom/yy/appbase/unifyconfig/BssCode;->RADIO_LIVE_CONFIG:Lcom/yy/appbase/unifyconfig/BssCode;
+
+    invoke-virtual {v0, v1}, Lcom/yy/appbase/unifyconfig/UnifyConfig;->getConfigData(Lcom/yy/appbase/unifyconfig/BssCode;)Lcom/yy/appbase/unifyconfig/config/a;
+
+    move-result-object v0
+
+    instance-of v1, v0, Lcom/yy/appbase/unifyconfig/config/q9;
+
+    if-eqz v1, :cond_0
+
+    check-cast v0, Lcom/yy/appbase/unifyconfig/config/q9;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/yy/appbase/unifyconfig/config/q9;->b()Lcom/yy/appbase/unifyconfig/config/r9;
+
+    move-result-object v0
+
+    if-nez v0, :cond_2
+
+    :cond_1
+    sget-object v0, Lcom/yy/appbase/unifyconfig/config/r9;->x:Lcom/yy/appbase/unifyconfig/config/r9$a;
+
+    invoke-virtual {v0}, Lcom/yy/appbase/unifyconfig/config/r9$a;->a()Lcom/yy/appbase/unifyconfig/config/r9;
+
+    move-result-object v0
+
+    :cond_2
+    invoke-virtual {v0}, Lcom/yy/appbase/unifyconfig/config/r9;->t()I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/channel/plugins/radio/video/RadioAudienceJankPresenter$cartonCheckDelay$2;->invoke()Ljava/lang/Integer;
+
+    move-result-object v0
+
+    return-object v0
+.end method

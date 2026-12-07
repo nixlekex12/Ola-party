@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/progressHolder" app:srlEnableLoadMore="false">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.weight.YYPlaceHolderView android:id="@id/lndfp_list_holder" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <include android:id="@id/lndfp_post_refresh" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/layout_refresh_posts_tips" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/progressHolder" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/lndfp_guide" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_horizontal" android:background="@drawable/bg_follow_guide_arrow" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="80.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:background="@drawable/shape_00d672_3_corner" android:padding="10.0dp" android:layout_width="148.0dp" android:layout_height="wrap_content" android:text="@string/tips_following_guide" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

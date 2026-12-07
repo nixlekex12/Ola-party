@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/toolbar" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" app:leftTitle="@string/title_window_listen_together" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:paddingTop="@dimen/dist_14dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMore="true" app:srlEnableRefresh="true">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:orientation="vertical" android:id="@id/recyclerView" android:background="@null" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:overScrollMode="never" android:paddingStart="9.0dp" android:paddingEnd="@dimen/dp_10" app:from_source="window_listen_together" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

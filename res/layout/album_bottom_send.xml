@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="50.0dp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="#000000" android:id="@id/album_tv_select_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="@string/button_sure_default" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/album_fl_send" android:background="@drawable/selector_msg_send_btn_bg" android:clickable="true" android:layout_width="50.0dp" android:layout_height="30.0dp" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:layout_width="13.5dp" android:layout_height="13.5dp" android:src="@drawable/ic_msg_send_btn" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

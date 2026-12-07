@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/card_bg" android:layout_width="match_parent" android:layout_height="match_parent" app:borderRadius="@dimen/home_game_card_radius" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/card_new_svga" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:autoPlay="false" app:loopCount="1" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/card_wave_svga" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:autoPlay="false" app:loopCount="0" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/home_friend_entrance_title_size" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/card_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="5.0dp" android:maxLines="1" android:includeFontPadding="false" />
+    <com.yy.hiyo.mixmodule.base.discover.RotateListView android:id="@id/card_recommend_list" android:layout_width="wrap_content" android:layout_height="@dimen/home_recommend_user_head_size" android:layout_marginTop="9.0dp" android:layout_below="@id/card_title" android:layout_centerHorizontal="true" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/card_recommend_svga" android:layout_width="120.0dp" android:layout_height="@dimen/home_wemeet_user_head_size" android:layout_alignTop="@id/card_recommend_list" android:layout_centerHorizontal="true" app:autoPlay="true" app:loopCount="0" />
+    <com.yy.hiyo.gamelist.home.ui.widget.rotate.NewFriendsTipsView android:id="@id/new_friends_layout" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/card_title" android:layout_centerHorizontal="true" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:background="@color/black" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="15.0dp" android:paddingEnd="15.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tvTip" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/game_shortcut_add_toast_description" android:singleLine="false" android:layout_weight="1.0" android:layout_marginEnd="10.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="#ffc102" android:autoLink="all" android:id="@id/tvLearnMore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/btn_add_shortcut_problem" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

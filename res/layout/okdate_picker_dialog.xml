@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@null" android:layout_width="310.0dp" android:layout_height="234.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="234.0dp">
+        <com.yy.appbase.ui.dialog.HDatePicker android:id="@id/date_picker" android:layout_width="match_parent" android:layout_height="0.0dp" android:startYear="1910" android:endYear="2100" android:layout_weight="1.0" android:calendarViewShown="false" android:datePickerMode="spinner" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="end|center" android:layout_width="match_parent" android:layout_height="60.0dp" android:textAlignment="viewEnd">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/date_packer_ok" android:id="@id/date_picker_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="35.0dp" android:text="@string/contact_dialog_cancel" android:layout_marginEnd="35.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/date_packer_ok" android:id="@id/date_picker_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0dp" android:text="@string/date_picker_confirm" android:layout_marginEnd="25.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

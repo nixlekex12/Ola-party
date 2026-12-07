@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/mPublishAudioPreviewLayout" android:background="@drawable/shape_bbs_publish_audio" android:layout_width="230.0dp" android:layout_height="40.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/mPublishAudioPlay" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/bbs_publish_audio_play" android:layout_marginStart="8.0dp" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/mSvgaAudio" android:layout_width="116.0dp" android:layout_height="20.0dp" android:layout_marginStart="8.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="8.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/mPublishAudioDeletePublish" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/bbs_publish_audio_preview_delete" android:layout_marginStart="8.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

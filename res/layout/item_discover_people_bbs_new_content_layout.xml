@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/idpbnc_images" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.weight.image.RoundImageView android:id="@id/image1" android:visibility="invisible" android:layout_width="85.0dp" android:layout_height="85.0dp" app:borderRadius="@dimen/dist_6dp" app:type="round" />
+        <com.yy.weight.image.RoundImageView android:id="@id/image2" android:visibility="invisible" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginStart="2.0dp" app:borderRadius="@dimen/dist_6dp" app:type="round" />
+        <com.yy.weight.image.RoundImageView android:id="@id/image3" android:visibility="invisible" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_marginStart="2.0dp" app:borderRadius="@dimen/dist_6dp" app:cornerBottomLeft="false" app:cornerBottomRight="true" app:cornerTopLeft="false" app:cornerTopRight="true" app:type="round" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

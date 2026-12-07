@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_discover_new_tab_default" />
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="#38d984" android:endColor="#38d08d" android:angle="180.0" />
+            <corners android:radius="13.0dp" />
+        </shape>
+    </item>
+</layer-list>

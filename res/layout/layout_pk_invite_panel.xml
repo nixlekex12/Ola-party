@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="bottom" android:background="#272735" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/configList" android:background="@color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_pk_invite_panel" />
+    <include layout="@layout/layout_pk_invite_user_list" />
+    <include layout="@layout/panel_vs_pk_timer_picker" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/inviteStatusLayout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end" android:id="@id/reInviteCloseBtn" android:visibility="gone" android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/guide_dialog_close" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

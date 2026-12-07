@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_gift_amount" android:layout_width="100.0dp" android:layout_height="38.0dp" android:includeFontPadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

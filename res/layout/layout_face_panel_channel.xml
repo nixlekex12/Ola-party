@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.hiyo.channel.component.bigface.view.BigFaceTabTipView android:id="@id/tipsView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_face_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tipsView" android:overScrollMode="never" app:from_source="layout_face_panel_channel" />
+            <com.yy.appbase.ui.widget.status.LoadingStatusLayout android:id="@id/lsl_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

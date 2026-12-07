@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient android:startColor="@color/color_black_15" android:endColor="@color/transparent" android:angle="90.0" android:centerY="50.0%" />
+            <size android:height="14.0dp" />
+        </shape>
+    </item>
+    <item android:top="14.0dp">
+        <shape>
+            <solid android:color="@color/white" />
+            <size android:height="@dimen/main_nav_bar_height" />
+        </shape>
+    </item>
+</layer-list>

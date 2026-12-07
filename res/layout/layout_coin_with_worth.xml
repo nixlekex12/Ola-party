@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:background="@drawable/shape_bg_coin_worth" android:layout_width="wrap_content" android:layout_height="28.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="3.0dp" android:src="@drawable/icon_coin_grade_primary" android:layout_marginStart="3.0dp" />
+    <TextSwitcher android:layout_gravity="center_vertical" android:id="@id/ts_coin_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:inAnimation="@anim/slide_in_from_bottom" android:outAnimation="@anim/slide_out_to_top" />
+    <TextSwitcher android:layout_gravity="center_vertical" android:id="@id/ts_worth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:inAnimation="@anim/slide_in_from_bottom" android:outAnimation="@anim/slide_out_to_top" android:layout_marginStart="4.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/icon_home_module_coin_mall_arrow" android:scaleType="centerCrop" android:layout_marginStart="5.0dp" android:layout_marginEnd="5.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

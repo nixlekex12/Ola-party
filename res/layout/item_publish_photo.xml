@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="80.0dp" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:layout_gravity="top" android:id="@id/mPublishPhoto" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:borderRadius="3.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|top" android:id="@id/mPublishPhotoClose" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/bbs_publish_delete_photo" android:layout_marginEnd="5.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

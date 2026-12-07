@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="23.0sp" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rl_mode_select" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginTop="3.0dp" android:layout_below="@id/tv_title" android:layout_centerHorizontal="true">
+        <com.yy.game.gamemodule.teamgame.teammatch.ui.widget.ModeSwitcher android:id="@id/ts_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginStart="20.0dp" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_mode_select_arrow" android:visibility="invisible" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/ic_game_mode_select_arrow" android:layout_centerVertical="true" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:id="@id/ll_coins" android:paddingLeft="30.0dp" android:paddingRight="30.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/rl_mode_select" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/tv_gold_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="center" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/tv_gold_change" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/guide_tip_back" android:background="@drawable/black_gradient" android:visibility="gone" android:layout_width="match_parent" android:layout_height="93.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_back" android:padding="10.0dp" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_room_back" android:rotationY="@integer/locale_rotate_icon" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_rules" android:padding="10.0dp" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_room_rules" android:layout_alignParentRight="true" />
+    <com.yy.game.gamemodule.teamgame.teammatch.ui.component.normal.TeamTipView android:id="@id/team_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_toLeftOf="@id/iv_rules" />
+</merge>

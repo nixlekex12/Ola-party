@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" app:layout_constraintTop_toTopOf="parent" app:leftTitle="@string/teamup_room_list_match_label" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/divider_line" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="7.0dp" app:layout_constraintTop_toBottomOf="@id/title_bar" />
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/status_layout" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/divider_line">
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/ly_refresh" android:background="#f3f3f3" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_list" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="window_team_up_list" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

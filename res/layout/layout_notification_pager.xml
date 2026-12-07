@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:background="@color/bg_img" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/bg_img" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/stb_title_bar" android:layout_width="match_parent" android:layout_height="@dimen/navigation_bar_height" android:layout_marginBottom="10.0dp" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_mute_notification" android:background="@drawable/setting_item_selector" android:layout_marginTop="1.0px" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYTextView android:ellipsize="end" android:id="@id/mute_msg_text" android:text="@string/mute_notification" style="@style/style_setting_item_text" />
+            <com.yy.weight.SwitchButton android:id="@id/mute_msg_switch" android:layout_width="46.0dp" android:layout_height="29.0dp" app:sb_background="#eaeaea" app:sb_checked_color="#ffdf16" app:sb_show_indicator="false" app:sb_uncheck_color="#eaeaea" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_friends_message" android:background="@drawable/setting_item_selector" android:layout_height="80.0dp" android:layout_marginTop="10.0dp" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/friends_message" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#999999" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/friends_message_desc" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.weight.SwitchButton android:id="@id/friend_message_switch" android:layout_width="46.0dp" android:layout_height="29.0dp" app:sb_background="#eaeaea" app:sb_checked_color="#ffdf16" app:sb_show_indicator="false" app:sb_uncheck_color="#eaeaea" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_invite_message" android:background="@drawable/setting_item_selector" android:layout_height="80.0dp" android:layout_marginTop="1.0px" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/invite_message" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#999999" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/invite_message_desc" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.weight.SwitchButton android:id="@id/invite_message_switch" android:layout_width="46.0dp" android:layout_height="29.0dp" app:sb_background="#eaeaea" app:sb_checked_color="#ffdf16" app:sb_show_indicator="false" app:sb_uncheck_color="#eaeaea" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_chat_room_message" android:background="@drawable/setting_item_selector" android:layout_height="80.0dp" android:layout_marginTop="1.0px" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chat_room_messages" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/chat_room_messages_desc" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.weight.SwitchButton android:id="@id/chat_room_message_switch" android:layout_width="46.0dp" android:layout_height="29.0dp" app:sb_background="#eaeaea" app:sb_checked_color="#ffdf16" app:sb_show_indicator="false" app:sb_uncheck_color="#eaeaea" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_channel_im_message" android:background="@drawable/setting_item_selector" android:layout_height="80.0dp" android:layout_marginTop="1.0px" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_chat_room_im_message" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/desc_chat_room_im_message2" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.weight.SwitchButton android:id="@id/channel_im_message_switch" android:layout_width="46.0dp" android:layout_height="29.0dp" app:sb_background="#eaeaea" app:sb_checked_color="#ffdf16" app:sb_show_indicator="false" app:sb_uncheck_color="#eaeaea" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/goBlockMsgSetting" android:background="@drawable/setting_item_selector" android:visibility="gone" android:layout_height="80.0dp" android:layout_marginTop="10.0dp" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_block_im_float_msg_title" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/tips_block_im_float_msg_desc" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_marginEnd="12.0dp" style="@style/style_setting_item_arrow" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_go_system_setting" android:background="@drawable/setting_item_selector" android:layout_height="80.0dp" android:layout_marginTop="1.0px" android:layout_below="@id/ll_notification" style="@style/style_setting_item">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="10.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_text" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/manage_system_notification" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:text="@string/manage_system_notification_desc" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_marginEnd="12.0dp" style="@style/style_setting_item_arrow" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

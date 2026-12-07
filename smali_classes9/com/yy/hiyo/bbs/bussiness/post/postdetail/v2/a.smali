@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/f;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/f;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/a;->a:Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/f;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/a;->a:Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/f;
+
+    invoke-static {v0, p1}, Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/f;->hc(Lcom/yy/hiyo/bbs/bussiness/post/postdetail/v2/f;Landroid/view/View;)V
+
+    return-void
+.end method

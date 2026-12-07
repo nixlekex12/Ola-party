@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:layout_width="match_parent" android:layout_height="17.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="@color/color_8d5a00" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/game_list_tip" android:background="@drawable/shape_im_game_list_tip_bg" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:paddingBottom="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="12.0dp" android:maxLines="2" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:autoSizeMaxTextSize="11.0sp" app:autoSizeMinTextSize="10.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:layout_gravity="center_horizontal" android:id="@id/game_list_recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" app:from_source="im_new_game_list_layout" />
+</merge>

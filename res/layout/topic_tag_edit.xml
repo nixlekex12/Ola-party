@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYToolBar android:gravity="center_vertical" android:id="@id/toolBar" android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/commom_titlebar_height" android:minHeight="@dimen/commom_titlebar_height" android:backgroundTint="@color/white" app:navigationIcon="@drawable/tool_bar_back">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="end" android:id="@id/okBtn" android:background="@drawable/bg_ffb802_24_radius" android:visibility="gone" android:layout_width="64.0dp" android:layout_height="32.0dp" android:text="@string/btn_ok" android:layout_marginEnd="15.0dp" />
+    </com.yy.base.memoryrecycle.views.YYToolBar>
+    <com.yy.appbase.ui.widget.status.CommonStatusLayout android:id="@id/statusLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="180.0dp">
+                <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:foreground="#99000000">
+                    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                </com.yy.base.memoryrecycle.views.YYFrameLayout>
+                <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_edit_profile_edit_photo" />
+            </com.yy.base.memoryrecycle.views.YYFrameLayout>
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#333333" android:id="@id/tagIntroductionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/tip_tag_introduction_title" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" />
+            <com.yy.base.memoryrecycle.views.YYEditText android:textSize="14.0sp" android:textColor="#0b0505" android:id="@id/tagIntroduction" android:background="@null" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="17.0dp" android:hint="@string/tip_briefly_introduce_your_topic" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" />
+            <com.yy.base.memoryrecycle.views.YYView android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="10.299988dp" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="#999999" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.6999817dp" android:text="@string/tip_tag_introduction_tips" android:layout_marginStart="15.0dp" android:layout_marginEnd="15.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.appbase.ui.widget.status.CommonStatusLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

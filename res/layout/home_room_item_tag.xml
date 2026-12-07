@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:id="@id/llFollowTag" android:background="@drawable/shape_home_live_tag_bg" android:layout_width="wrap_content" android:layout_height="20.0dp" android:paddingStart="6.0dp" android:paddingEnd="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:id="@id/roomTagIcon" android:layout_width="14.0dp" android:layout_height="14.0dp" android:scaleType="centerCrop" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0dp" android:textColor="@color/color_333333" android:layout_gravity="center_vertical" android:id="@id/roomTagText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/gift_Img" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_gift_box" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/common_color_9" android:gravity="center" android:id="@id/gift_num_tv" android:layout_width="26.0dp" android:layout_height="wrap_content" android:maxLines="1" app:autoSizeMaxTextSize="10.0sp" app:autoSizeMinTextSize="6.0sp" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

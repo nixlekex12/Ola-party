@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:tag="layout/im_friend_list_page_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/v_line" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_add_friend" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include layout="@layout/im_add_friends_entrance" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:tag="binding_2" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="7.0dp" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/ll_container" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

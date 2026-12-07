@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="18.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="18.0dp" android:text="@string/short_title_mic_up_guide_title" />
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/shape_mic_up_rule_card_bg" android:layout_width="275.0dp" android:layout_height="wrap_content">
+            <com.yy.appbase.ui.widget.MoveSpotLayout android:id="@id/spot_rule" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_centerHorizontal="true" />
+            <com.yy.hiyo.channel.cbase.widget.CustomScrollViewPager android:id="@id/vp_rule" android:layout_width="match_parent" android:layout_height="380.0dp" android:overScrollMode="never" app:canScroll="true" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_next" android:background="@drawable/shape_rule_next_btn_bg" android:layout_width="176.0dp" android:layout_height="35.0dp" android:layout_marginBottom="20.0dp" android:text="@string/btn_mic_up_rule_next" android:layout_below="@id/vp_rule" android:layout_centerHorizontal="true" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_horizontal" android:id="@id/iv_close" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginTop="25.0dp" android:src="@drawable/icon_result_close" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

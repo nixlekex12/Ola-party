@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeLinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeTextView android:textSize="11.0sp" android:id="@id/tv_text" android:tag="basic_background_tag" android:paddingLeft="10.0dp" android:paddingTop="2.0dp" android:paddingRight="10.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/basic_pc_msg_max_width" android:layout_centerInParent="true" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+</com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeLinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:background="@drawable/bg_item_palette" android:layout_width="74.0dp" android:layout_height="31.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/bgPalette" android:background="@drawable/bg_item_palette" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iconPalette" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/paint_lock" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/tvPalette" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iconCurColor" android:layout_width="8.0dp" android:layout_height="8.0dp" app:layout_constraintBottom_toBottomOf="@id/iconPalette" app:layout_constraintEnd_toEndOf="@id/iconPalette" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0dp" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tvPalette" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/palette" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iconPalette" app:layout_constraintTop_toTopOf="parent" />
+</merge>

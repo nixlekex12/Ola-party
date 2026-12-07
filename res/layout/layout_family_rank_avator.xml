@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/img_avtor" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_centerInParent="true" app:circleimageview_border_color="@color/white" app:circleimageview_border_width="1.0dp" app:circleimageview_layout_width_height="24.0dp" app:is_max_size="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/imgTopRight" android:visibility="visible" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginBottom="18.0dp" android:rotationY="@integer/locale_rotate_icon" android:layout_marginEnd="10.0dp" app:layout_constraintBottom_toBottomOf="@id/img_avtor" app:layout_constraintEnd_toEndOf="@id/img_avtor" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

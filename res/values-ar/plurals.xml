@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">%d صديق</item>
+        <item quantity="one">%d صديق</item>
+        <item quantity="other">%d صديق</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d ملفات</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">لقد تجاوزت &lt;font color=#ffd800>%d&lt;/font> أصدقاء</item>
+        <item quantity="one">لقد تجاوزت &lt;font color=#ffd800>%d&lt;/font> أصدقاء</item>
+        <item quantity="other">لقد تجاوزت للتو &lt;font color=#ffd800>%d&lt;/font> أصدقاء</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">لقد تجاوزت للتو &lt;font color=#ffd800>%d&lt;/font> لاعبين</item>
+        <item quantity="one">لقد تجاوزت للتو &lt;font color=#ffd800>%d&lt;/font> لاعبين</item>
+        <item quantity="other">لقد تجاوزت للتو &lt;font color=#ffd800>%d&lt;/font> لاعبين</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d من الأيام</item>
+        <item quantity="one">%1$d من الأيام</item>
+        <item quantity="other">%1$d من الأيام</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d من الساعات</item>
+        <item quantity="one">%1$d من الساعات</item>
+        <item quantity="other">%1$d من الساعات</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d من الدقائق</item>
+        <item quantity="one">%1$d من الدقائق</item>
+        <item quantity="other">%1$d من الدقائق</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d من الأشهر</item>
+        <item quantity="one">%1$d من الأشهر</item>
+        <item quantity="other">%1$d من الأشهر</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d من الثواني</item>
+        <item quantity="one">%1$d من الثواني</item>
+        <item quantity="other">%1$d من الثواني</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="60.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/mOrangeFilterIcon" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/icon_filter_none" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/mFilterSelected" android:background="@drawable/shape_filter_selected" android:layout_width="60.0dp" android:layout_height="60.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|bottom" android:id="@id/mOrangeFilterStateIcon" android:layout_width="15.0dp" android:layout_height="15.0dp" app:layout_constraintBottom_toBottomOf="@id/mOrangeFilterIcon" app:layout_constraintEnd_toEndOf="@id/mOrangeFilterIcon" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/color_white_80" android:gravity="center" android:id="@id/mOrangeFilterName" android:layout_width="60.0dp" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/title_none" app:layout_constraintStart_toStartOf="@id/mFilterSelected" app:layout_constraintTop_toBottomOf="@id/mFilterSelected" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

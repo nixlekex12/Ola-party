@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/gameContainer" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/gameTouchView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/expireTip" android:background="@drawable/bg_profile_solo_show_expire_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="28.0dp" android:layout_marginBottom="26.0dp" android:paddingStart="19.0dp" android:paddingEnd="10.0dp" android:layout_marginEnd="14.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+            <com.yy.base.memoryrecycle.views.YYView android:id="@id/expireIconStart" android:layout_width="1.0dp" android:layout_height="1.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toStartOf="@id/expireTip" />
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/expireIcon" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_soloshow_assets" app:layout_constraintBottom_toBottomOf="@id/expireTip" app:layout_constraintStart_toEndOf="@id/expireIconStart" app:layout_constraintTop_toTopOf="@id/expireTip" />
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/createRoomIcon" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_create_party" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/soloLoadSvga" android:visibility="visible" android:layout_width="52.0dp" android:layout_height="52.0dp" app:autoPlay="true" app:clearsAfterStop="false" app:fillMode="Forward" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

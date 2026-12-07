@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.viewpager.YYViewPager android:id="@id/viewPager" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_30dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

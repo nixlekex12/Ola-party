@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_10" android:layout_marginRight="@dimen/dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/beautyFr" android:background="@drawable/select_beautyfilter_bg" android:layout_width="60.0dp" android:layout_height="60.0dp">
+        <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/beautyImage" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_centerVertical="true" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_ccffffff" android:layout_gravity="center_horizontal" android:id="@id/beautyName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

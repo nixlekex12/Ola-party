@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintCircleRadius="@dimen/dist_5dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/img_icon" android:layout_width="wrap_content" android:layout_height="@dimen/dist_20dp" android:scaleType="fitXY" app:fw_riv_corner_radius_bottom_left="@dimen/dist_5dp" app:fw_riv_corner_radius_top_left="@dimen/dist_5dp" app:layout_constraintStart_toStartOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bgImg" android:layout_width="0.0dp" android:layout_height="@dimen/dist_20dp" android:scaleType="fitXY" android:layout_alignBottom="@id/img_icon" android:layout_alignStart="@id/tvContent" android:layout_alignEnd="@id/tvContent" app:fw_riv_corner_radius_bottom_right="@dimen/dist_5dp" app:fw_riv_corner_radius_top_right="@dimen/dist_5dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tvContent" android:layout_width="wrap_content" android:layout_height="@dimen/dist_20dp" android:maxWidth="120.0dp" android:maxLines="1" android:layout_alignBottom="@id/img_icon" android:paddingStart="@dimen/dist_2dp" android:paddingEnd="@dimen/dist_6dp" android:layout_toEndOf="@id/img_icon" />
+</merge>

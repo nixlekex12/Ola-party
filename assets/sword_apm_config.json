@@ -1,0 +1,129 @@
+{
+  "plugins": [
+    {
+      "name": "trace-canary",
+      "enable": true,
+      "sampleRate": 0.0005,
+      "sampleLevel": 2,
+      "FPSEnable": true,
+      "methodTraceEnable": true,
+      "appMethodBeatEnable": true,
+      "idleHandlerTraceEnable": true,
+      "evilThresholdMs": 1000,
+      "timeSliceMs": 10000,
+      "frozenThreshold": 42,
+      "highThreshold": 24,
+      "middleThreshold": 9,
+      "normalThreshold": 3,
+      "fetchDeviceInfo": false,
+      "maxSampleThreshold": 100
+    },
+    {
+      "name": "java-leak",
+      "enable": true,
+      "sampleRate": 0.0001,
+      "sampleLevel": 2,
+      "keepHprof": false,
+      "loopInterval": 60000
+    },
+    {
+      "name": "thread-leak",
+      "enable": false,
+      "sampleRate": 0.0001,
+      "sampleLevel": 2,
+      "loopInterval": 120000,
+      "threadLeakDelay": 180000,
+      "enableNativeLog": false
+    },
+    {
+      "name": "file-storage-clean",
+      "enable": true,
+      "sampleRate": 1,
+      "sampleLevel": 1,
+      "storageItems": []
+    },
+    {
+      "name": "file-storage-monitor",
+      "enable": true,
+      "sampleRate": 0.0005,
+      "sampleLevel": 2,
+      "fullReportConfig": {
+        "enable": false,
+        "fileMinSize": 512000,
+        "onlyReportDir": false,
+        "dirIgnoreMinSizeLimit": true,
+        "depth": 3
+      },
+      "inspectConfig": {
+        "enable": true,
+        "subFileMaxNum": 10000,
+        "fileMaxSize": 1073741824,
+        "endLevelSubFileMaxNum": 1000,
+        "endLevelFileMaxSize": 209715200,
+        "singleFileMaxSize": 10485760,
+        "checkEmptyFile": false,
+        "skipEmptyFileSuffix": [
+          ".check",
+          "jsb.sqlite-journal",
+          ".nomedia",
+          ".tmp"
+        ],
+        "skipBigFileSuffix": [
+          ".pkg"
+        ],
+        "fileMinSize": 102400,
+        "onlyReportDir": true,
+        "dirIgnoreMinSizeLimit": true,
+        "depth": 2,
+        "subFileOverNum": 30000,
+        "fileOverSize": 4294967296,
+        "singleFileOverSize": 524288000
+      },
+      "whitelist": {
+        "enable": true,
+        "items": [
+          {
+            "rootDir": 1,
+            "dirName": "image_manager_disk_cache"
+          },
+          {
+            "rootDir": 3,
+            "dirName": "image_manager_disk_cache"
+          },
+          {
+            "rootDir": 3,
+            "dirName": "webview"
+          },
+          {
+            "rootDir": 2,
+            "dirName": "webview"
+          },
+          {
+            "rootDir": 3,
+            "dirName": "music"
+          }
+        ]
+      }
+    },
+    {
+      "name": "basic-perf",
+      "enable": true,
+      "sampleRate": 0.001,
+      "sampleLevel": 0,
+      "enableInLowPhone": true,
+      "loopInterval": 60000
+    },
+    {
+      "name": "monitor-base",
+      "enable": true,
+      "traceOOM": true,
+      "sampleRate": 1,
+      "sampleLevel": 0,
+      "loopInterval":60000
+    }
+  ],
+  "enable": true,
+  "downgrade_multiple_low": 3,
+  "downgrade_multiple_mid": 2,
+  "downgrade_multiple_high": 1
+}

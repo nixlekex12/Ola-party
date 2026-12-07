@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/closeIv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_minimize_close" android:layout_centerVertical="true" android:rotationY="@integer/locale_rotate_icon" android:layout_marginStart="-16.0dp" android:layout_toEndOf="@id/layout_avatar" />
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/layout_avatar" android:background="@drawable/icon_min_room_bg" android:layout_width="63.0dp" android:layout_height="63.0dp" android:layout_centerVertical="true">
+        <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/bgIv" android:layout_width="53.0dp" android:layout_height="53.0dp" app:border_color="@color/white" app:border_width="3.0dp" />
+        <com.yy.weight.image.CircleImageView android:layout_gravity="center" android:id="@id/bodyIv" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" />
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/bodySvga" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" app:clearsAfterStop="false" app:loopCount="1" />
+        <com.yy.weight.CircleProgressView android:layout_gravity="center" android:id="@id/progressView" android:layout_width="50.0dp" android:layout_height="50.0dp" android:progress="100" app:progressNormalColor="@color/color_00ffffff" app:progressNormalSize="3.0dp" app:progressRadius="23.0dp" app:progressReachColor="#00fffe" app:progressReachSize="3.0dp" app:progressTextVisible="false" />
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/transitionSvga" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" app:loopCount="1" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</merge>

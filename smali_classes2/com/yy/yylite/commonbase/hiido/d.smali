@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/yy/yylite/commonbase/hiido/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/yylite/commonbase/hiido/HiidoGroupReporter$a;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/yylite/commonbase/hiido/HiidoGroupReporter$a;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/yylite/commonbase/hiido/d;->a:Lcom/yy/yylite/commonbase/hiido/HiidoGroupReporter$a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/yylite/commonbase/hiido/d;->a:Lcom/yy/yylite/commonbase/hiido/HiidoGroupReporter$a;
+
+    invoke-static {v0}, Lcom/yy/yylite/commonbase/hiido/HiidoGroupReporter$a;->c(Lcom/yy/yylite/commonbase/hiido/HiidoGroupReporter$a;)V
+
+    return-void
+.end method

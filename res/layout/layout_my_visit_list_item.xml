@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.CircleImageView android:id="@id/lmlli_logo" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="?listSpaceEdge" android:layout_alignParentStart="true" style="?listImageAvatar" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/lmlli_more" android:background="@drawable/icon_my_like_list_more" android:layout_width="@dimen/dist_7dp" android:layout_height="@dimen/dist_11dp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dist_15dp" android:layout_alignParentEnd="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#999999" android:ellipsize="end" android:id="@id/lmlli_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/lmlli_more" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_marginEnd="50.0dp" android:layout_toStartOf="@id/lmlli_time" android:layout_toEndOf="@id/lmlli_logo">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#0b0505" android:ellipsize="end" android:id="@id/lmlli_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="140.0dp" android:maxLines="1" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/lmlli_sex" android:layout_width="12.0dp" android:layout_height="12.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#0b0505" android:id="@id/lmlli_age" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#0b0505" android:ellipsize="end" android:id="@id/lmlli_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="4.0dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="#999999" android:ellipsize="end" android:id="@id/lmlli_from" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:maxLines="1" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:layout_alignParentBottom="true" android:layout_marginStart="58.0dp" style="?listDivider" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

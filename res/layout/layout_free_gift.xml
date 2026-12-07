@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/riv_icon_free_gift" android:layout_width="39.0dp" android:layout_height="39.0dp" android:src="@drawable/icon_gift_default" android:scaleType="centerCrop" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:layout_width="61.0dp" android:layout_height="61.0dp" android:src="@drawable/fg_free_gift" android:scaleType="centerCrop" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.CircleImageView android:id="@id/ivHeaderBg" android:layout_width="42.0dp" android:layout_height="42.0dp" android:layout_marginTop="10.0dp" android:src="#ffc102" />
+    <com.yy.weight.image.CircleImageView android:id="@id/ivHeader" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginTop="12.0dp" android:layout_marginStart="2.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end" android:id="@id/ivGameWinMask" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="19.0dp" android:src="@drawable/im_game_result_win_icon" />
+</merge>

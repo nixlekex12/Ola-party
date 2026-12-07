@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:gravity="center" android:orientation="horizontal" android:background="@drawable/paid_live_top_rank_entry" android:layout_width="wrap_content" android:layout_height="24.0dp" android:paddingStart="5.0dp" android:paddingEnd="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/paid_live_top_rank_entry_icon" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_rank" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/paid_live_top_rank_entry" android:includeFontPadding="false" android:layout_marginStart="2.0dp" android:layout_marginEnd="2.0dp" />
+</androidx.appcompat.widget.LinearLayoutCompat>

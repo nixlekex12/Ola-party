@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center" android:layout_width="@dimen/game_single_game_list_item_w" android:layout_height="15.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="@dimen/game_single_game_list_item_w" android:layout_height="match_parent" android:src="@drawable/game_single_game_list_play_btn_bg" android:alpha="0.3" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="left" android:id="@id/iv_single_game_download_progress" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/game_single_game_list_play_btn_bg" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_single_game_downloading_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYButton android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/color_white" android:layout_gravity="center" android:id="@id/btn_single_game_play" android:background="@drawable/game_single_game_list_play_btn_bg" android:layout_width="@dimen/game_single_game_list_item_w" android:layout_height="50.0dp" android:text="@string/single_game_btn_play" />
+</merge>

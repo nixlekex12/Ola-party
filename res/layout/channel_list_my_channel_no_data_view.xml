@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="45.0dp" android:src="@drawable/ic_my_channel_no_data" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0dp" android:textColor="#999999" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:text="@string/title_my_channel_no_channels" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0dp" android:textColor="#999999" android:gravity="center" android:id="@id/tvTips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="6.0dp" android:layout_marginRight="15.0dp" android:text="@string/tips_join_recommend_channel" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvView" android:background="@drawable/shape_my_channel_view_channels" android:layout_width="110.0dp" android:layout_height="28.0dp" android:layout_marginTop="20.0dp" android:text="@string/btn_view_channels" />
+</merge>

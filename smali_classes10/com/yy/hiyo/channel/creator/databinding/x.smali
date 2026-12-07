@@ -1,0 +1,82 @@
+.class public final Lcom/yy/hiyo/channel/creator/databinding/x;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/viewbinding/a;
+
+
+# instance fields
+.field private final a:Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method private constructor <init>(Lcom/yy/base/memoryrecycle/views/YYLinearLayout;)V
+    .locals 0
+    .param p1    # Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/hiyo/channel/creator/databinding/x;->a:Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+
+    return-void
+.end method
+
+.method public static a(Landroid/view/View;)Lcom/yy/hiyo/channel/creator/databinding/x;
+    .locals 1
+    .param p0    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    if-eqz p0, :cond_0
+
+    new-instance v0, Lcom/yy/hiyo/channel/creator/databinding/x;
+
+    check-cast p0, Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+
+    invoke-direct {v0, p0}, Lcom/yy/hiyo/channel/creator/databinding/x;-><init>(Lcom/yy/base/memoryrecycle/views/YYLinearLayout;)V
+
+    return-object v0
+
+    :cond_0
+    new-instance p0, Ljava/lang/NullPointerException;
+
+    const-string v0, "rootView"
+
+    invoke-direct {p0, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public b()Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    iget-object v0, p0, Lcom/yy/hiyo/channel/creator/databinding/x;->a:Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+
+    return-object v0
+.end method
+
+.method public bridge synthetic getRoot()Landroid/view/View;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/yy/hiyo/channel/creator/databinding/x;->b()Lcom/yy/base/memoryrecycle/views/YYLinearLayout;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/layout_gift_main" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/bg_image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/gift_contribution_1" android:scaleType="fitXY" android:rotationY="@integer/locale_rotate_icon" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/layout_contribution" android:paddingRight="2.0dp" android:layout_width="wrap_content" android:layout_height="18.0dp" android:paddingEnd="2.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="11.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/tv_contribution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4.0dp" android:paddingEnd="6.0dp" android:layout_marginStart="26.0dp" />
+                <com.yy.hiyo.channel.component.contribution.view.FlowLayout android:layout_gravity="center" android:id="@id/fl_avatar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="14.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_flow_crown" android:background="@drawable/week_crown" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="2.0dp" android:layout_alignParentLeft="true" android:layout_alignParentStart="true" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="start|center" android:layout_gravity="start|bottom" android:orientation="horizontal" android:id="@id/layout_contribution_rolling" android:layout_width="wrap_content" android:layout_height="18.0dp" android:layout_marginStart="26.0dp">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_contribution_unit_rolling_right" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.hiyo.channel.component.contribution.rolling.RollingTextView android:id="@id/tv_contribution_rolling" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_contribution_unit_rolling" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textColor="@color/white" android:gravity="start|bottom" android:layout_gravity="start|bottom" android:id="@id/tv_big_rolling" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="26.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

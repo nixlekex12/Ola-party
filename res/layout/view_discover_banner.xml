@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.banner.Banner android:id="@id/discoverBanner" android:layout_width="match_parent" android:layout_height="match_parent" app:banner_border_radius="@dimen/dist_5dp" app:delay_time="5000" app:is_auto_play="true" />
+</merge>

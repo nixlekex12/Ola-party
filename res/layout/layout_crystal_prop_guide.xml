@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/prop_guide_ly" android:background="@drawable/icon_crystal_prop_guide_bg" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/prop_guide_icon_tv" android:visibility="gone" android:layout_width="@dimen/dist_40dp" android:layout_height="@dimen/dist_40dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/prop_guide_text_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="220.0dp" android:layout_marginStart="1.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/prop_guide_svga_iv" android:layout_width="50.0dp" android:layout_height="50.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/prop_guide_ly" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

@@ -1,0 +1,81 @@
+.class final Lcom/yy/hiyo/channel/plugins/teamup/TeamUpGameService$updateMatchInfo$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/channel/plugins/teamup/TeamUpGameService;->G0(Ljava/lang/String;Ljava/util/List;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Lcom/yy/hiyo/channel/base/bean/TeamUpGameInfoBean;",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $gid:Ljava/lang/String;
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/hiyo/channel/plugins/teamup/TeamUpGameService$updateMatchInfo$1;->$gid:Ljava/lang/String;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Lcom/yy/hiyo/channel/base/bean/TeamUpGameInfoBean;)Ljava/lang/Boolean;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    invoke-virtual {p1}, Lcom/yy/hiyo/channel/base/bean/TeamUpGameInfoBean;->getGid()Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/yy/hiyo/channel/plugins/teamup/TeamUpGameService$updateMatchInfo$1;->$gid:Ljava/lang/String;
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lcom/yy/hiyo/channel/base/bean/TeamUpGameInfoBean;
+
+    invoke-virtual {p0, p1}, Lcom/yy/hiyo/channel/plugins/teamup/TeamUpGameService$updateMatchInfo$1;->invoke(Lcom/yy/hiyo/channel/base/bean/TeamUpGameInfoBean;)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    return-object p1
+.end method

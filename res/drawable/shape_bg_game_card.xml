@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="12.0dp" android:topRightRadius="3.0dp" android:bottomLeftRadius="12.0dp" android:bottomRightRadius="12.0dp" />
+    <gradient android:startColor="@color/white" android:endColor="@color/c_white_95" android:angle="0.0" />
+    <stroke android:width="0.5dp" android:color="@color/login_country_select_item_press" />
+</shape>

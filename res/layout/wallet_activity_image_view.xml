@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.weight.image.RoundImageView android:id="@id/action_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/action_svga" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/action_h5_holder" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/color_ffd700" android:gravity="center_vertical" android:id="@id/action_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/short_tips_gift_recharge" android:includeFontPadding="false" android:paddingStart="3.0dp" android:paddingEnd="3.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="5.0dp" />
+</merge>

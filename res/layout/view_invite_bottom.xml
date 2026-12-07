@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYView android:background="#6a7380" android:layout_width="6.0dp" android:layout_height="1.0dp" android:layout_marginRight="10.0dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="13.0sp" android:textColor="@color/invite_tip_text" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/team_game_invite_title" />
+        <com.yy.base.memoryrecycle.views.YYView android:background="#6a7380" android:layout_width="6.0dp" android:layout_height="1.0dp" android:layout_marginLeft="10.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_invite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/ll_title" android:layout_centerHorizontal="true" app:from_source="view_invite_bottom" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

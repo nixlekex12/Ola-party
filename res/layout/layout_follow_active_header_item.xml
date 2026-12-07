@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="68.0dp" android:layout_height="90.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/lfahi_logo" android:layout_width="@dimen/dist_48dp" android:layout_height="@dimen/dist_48dp" android:layout_marginTop="@dimen/dist_9dp" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" app:borderRadius="@dimen/dist_24dp" />
+    <View android:id="@id/lfahi_online" android:background="@drawable/icon_active_header_online" android:layout_width="@dimen/dist_15dp" android:layout_height="@dimen/dist_15dp" android:layout_alignBottom="@id/lfahi_logo" android:layout_alignEnd="@id/lfahi_logo" />
+    <View android:id="@id/lfahi_game_icon" android:background="@drawable/icon_tag_game" android:layout_width="@dimen/dist_15dp" android:layout_height="@dimen/dist_15dp" android:layout_alignBottom="@id/lfahi_logo" android:layout_alignEnd="@id/lfahi_logo" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/view_channel_bg" android:visibility="gone" android:layout_width="66.0dp" android:layout_height="66.0dp" android:scaleType="fitXY" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_10sp" android:textColor="#999999" android:ellipsize="end" android:gravity="center" android:id="@id/lfahi_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_60dp" android:maxLines="1" android:lines="1" android:layout_alignParentTop="true" android:layout_marginStart="5.0dp" android:layout_marginEnd="@dimen/dist_5dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:orientation="vertical" android:background="@drawable/bg_b3000000_circle" android:layout_width="56.0dp" android:layout_height="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center" android:id="@id/mMaskIcon" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|bottom" android:id="@id/mMaskStateIcon" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="15.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

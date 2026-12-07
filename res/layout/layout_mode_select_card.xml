@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="150.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="@dimen/home_card_radius" app:cardElevation="5.0dp" app:cardPreventCornerOverlap="false" app:cardUseCompatPadding="true">
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="130.0dp">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/card_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:rotationY="@integer/locale_rotate_icon" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="25.0sp" android:textColor="@color/white" android:id="@id/werewolf_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="30.0dp" android:layout_marginStart="20.0dp" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="5.0dp" android:layout_below="@id/werewolf_title" android:layout_marginStart="20.0dp">
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="160.0dp" android:text="@string/game_player" android:lineSpacingExtra="5.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+            <ViewStub android:id="@id/game_new_tag_anim_stub" android:layout="@layout/game_card_svga" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+            <com.yy.hiyo.game.base.widget.GameTagView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/game_tag" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="6.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:paddingStart="4.0dp" android:paddingEnd="6.0dp" android:layout_alignParentEnd="true" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:id="@id/ll_selected_cover" android:background="@drawable/shape_card_selected_border" android:visibility="gone" android:layout_width="match_parent" android:layout_height="130.0dp" />
+    </androidx.cardview.widget.CardView>
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svga_guide" android:layout_width="120.0dp" android:layout_height="120.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:elevation="10.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardBackgroundColor="#15000000" app:cardCornerRadius="@dimen/dist_10dp" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:layout_gravity="center" android:id="@id/theme_config_svga_iv" android:layout_width="@dimen/dist_55dp" android:layout_height="@dimen/dist_55dp" android:layout_margin="10.0dp" android:scaleType="fitXY" />
+</androidx.cardview.widget.CardView>

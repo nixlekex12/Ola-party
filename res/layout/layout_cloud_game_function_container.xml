@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.game.gamemodule.cloudgame.widget.DragView android:layout_gravity="start" android:id="@id/clDragContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:translationY="26.0dp">
+        <com.yy.base.memoryrecycle.views.YYConstraintLayout android:id="@id/clCollapseBar" android:background="@drawable/icon_bg_function_bar_left" android:visibility="gone" android:layout_width="36.0dp" android:layout_height="38.0dp" android:rotationY="@integer/locale_rotate_icon_negative">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="9.0dp" android:src="@drawable/icon_function_bar_spread" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/clFloat" android:background="@drawable/icon_bg_cloud_game_float" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp">
+            <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/ivArrowLeft" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_function_bar_spread" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    </com.yy.game.gamemodule.cloudgame.widget.DragView>
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="start" android:id="@id/clSpreadBar" android:background="@drawable/icon_bg_function_bar_left" android:layout_width="wrap_content" android:layout_height="38.0dp" android:translationY="26.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivExitGame" android:layout_width="@dimen/dist_16dp" android:layout_height="@dimen/dist_16dp" android:layout_marginLeft="10.0dp" android:src="@drawable/icon_game_exit" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivResolution" android:layout_width="@dimen/dist_16dp" android:layout_height="@dimen/dist_16dp" android:layout_marginLeft="16.0dp" android:src="@drawable/icon_cloud_game_resolution" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/ivExitGame" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/ivCollapse" android:layout_width="@dimen/dist_16dp" android:layout_height="@dimen/dist_16dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="13.0dp" android:src="@drawable/icon_function_bar_collapse" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/ivResolution" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+</merge>

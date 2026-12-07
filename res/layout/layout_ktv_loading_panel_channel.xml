@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/iv_close_panel" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginRight="5.0dp" android:src="@drawable/game_btn_close" android:layout_marginEnd="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_loading_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ico_ktv_btn_loading" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/pull_to_refresh_refreshing_label" android:layout_marginStart="10.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

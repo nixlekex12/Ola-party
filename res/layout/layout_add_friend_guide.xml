@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:background="@drawable/shape_00d672_3_corner" android:padding="10.0dp" android:layout_width="130.0dp" android:layout_height="wrap_content" android:text="@string/title_tip_move_add_friend" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/bg_add_friend_guide_arrow" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginTop="12.0dp" android:rotationY="@integer/locale_rotate_icon" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

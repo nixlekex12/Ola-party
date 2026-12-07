@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/closeIv" android:layout_width="26.0dp" android:layout_height="26.0dp" android:layout_marginTop="21.0dp" android:src="@drawable/icon_close_white" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/channelAvatarIv" android:layout_width="match_parent" android:layout_height="360.0dp" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/replaceAvatarTv" android:background="@drawable/bg_ffc102_5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/title_replace_channel_avatar" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:textAllCaps="true" android:fontFamily="sans-serif" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseSelfUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:maxWidth="212.0dp" />
+    <include android:id="@id/layoutCard" android:tag="basic_background_tag" android:background="@drawable/pb_shape_bg_share_card_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginEnd="@dimen/basic_pc_msg_margin_start" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/butv_c" layout="@layout/pb_item_share_big_card_right" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0dp" android:textColor="#666666" android:gravity="center" android:id="@id/tvTag" android:background="@drawable/shape_bg_share_card_tag" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="5.0dp" android:paddingStart="8.0dp" android:paddingEnd="7.0dp" app:layout_constraintEnd_toEndOf="@id/layoutCard" app:layout_constraintTop_toBottomOf="@id/layoutCard" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

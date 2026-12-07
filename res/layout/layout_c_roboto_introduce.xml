@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseBasicUserTitleView android:id="@id/butv_c" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:maxWidth="212.0dp" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/shape_challenge_win_7978fa" android:layout_width="260.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginStart="@dimen/basic_pc_msg_margin_start" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/butv_c">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_13sp" android:textStyle="bold" android:textColor="#222" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_8dp" android:text="@string/channel_roboto_introduce_title" android:layout_marginStart="@dimen/dist_10dp" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#999" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_8dp" android:layout_marginBottom="@dimen/dist_10dp" android:text="@string/channel_roboto_introduce_content" android:maxLines="2" android:layout_marginStart="@dimen/dist_10dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout>

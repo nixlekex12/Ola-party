@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="wrap_content" android:layout_height="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ff000000" android:gravity="center" android:id="@id/tvTabName" android:layout_width="wrap_content" android:layout_height="match_parent" android:textAlignment="center" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/vRedPoint" android:background="@drawable/shape_dress_mall_red_point" android:visibility="gone" android:layout_width="5.0dp" android:layout_height="5.0dp" android:layout_marginTop="4.0dp" android:layout_alignTop="@id/tvTabName" android:layout_marginEnd="6.0dp" android:layout_alignEnd="@id/tvTabName" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/vTabUnderLine" android:background="#ffffef16" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="2.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:layout_alignStart="@id/tvTabName" android:layout_alignEnd="@id/tvTabName" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

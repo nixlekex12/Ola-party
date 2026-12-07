@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="@dimen/activity_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/list_item_icon" android:padding="@dimen/medium_margin" android:layout_width="@dimen/normal_icon_size" android:layout_height="@dimen/normal_icon_size" android:src="@drawable/ic_folder_vector" android:layout_centerVertical="true" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:padding="@dimen/small_margin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/list_item_icon">
+        <com.yy.hiyo.camera.album.views.MyTextView android:ellipsize="end" android:id="@id/list_item_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <com.yy.hiyo.camera.album.views.MyTextView android:textSize="@dimen/smaller_text_size" android:ellipsize="end" android:id="@id/list_item_details" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/list_item_name" />
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

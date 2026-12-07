@@ -1,0 +1,124 @@
+.class public final Lcom/yy/hiyo/user/interest/InterestLabelService$b;
+.super Lcom/yy/hiyo/proto/callback/k;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/user/interest/InterestLabelService;->Od(Ljava/util/List;Lcom/yy/hiyo/user/interest/callback/c;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/yy/hiyo/proto/callback/k<",
+        "Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic g:Lcom/yy/hiyo/user/interest/callback/c;
+
+
+# direct methods
+.method constructor <init>(Lcom/yy/hiyo/user/interest/callback/c;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yy/hiyo/user/interest/InterestLabelService$b;->g:Lcom/yy/hiyo/user/interest/callback/c;
+
+    invoke-direct {p0}, Lcom/yy/hiyo/proto/callback/k;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic l(Ljava/lang/Object;JLjava/lang/String;)V
+    .locals 0
+
+    check-cast p1, Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/yy/hiyo/user/interest/InterestLabelService$b;->x(Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;JLjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public u(Ljava/lang/String;I)V
+    .locals 1
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1, p2}, Lcom/yy/hiyo/proto/callback/k;->u(Ljava/lang/String;I)V
+
+    iget-object v0, p0, Lcom/yy/hiyo/user/interest/InterestLabelService$b;->g:Lcom/yy/hiyo/user/interest/callback/c;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p2, p1}, Lcom/yy/hiyo/user/interest/callback/c;->onError(ILjava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public bridge synthetic w(Lcom/squareup/wire/AndroidMessage;JLjava/lang/String;)V
+    .locals 0
+
+    check-cast p1, Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;
+
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/yy/hiyo/user/interest/InterestLabelService$b;->x(Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;JLjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public x(Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;JLjava/lang/String;)V
+    .locals 1
+    .param p1    # Lnet/ihago/rec/srv/usertag/UpdateUserTagsRes;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    const-string v0, "res"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/yy/hiyo/proto/callback/k;->w(Lcom/squareup/wire/AndroidMessage;JLjava/lang/String;)V
+
+    invoke-static {p2, p3}, Lcom/yy/hiyo/proto/r;->u(J)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lcom/yy/hiyo/user/interest/InterestLabelService$b;->g:Lcom/yy/hiyo/user/interest/callback/c;
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {p1}, Lcom/yy/hiyo/user/interest/callback/c;->onSuccess()V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p1, p0, Lcom/yy/hiyo/user/interest/InterestLabelService$b;->g:Lcom/yy/hiyo/user/interest/callback/c;
+
+    if-eqz p1, :cond_1
+
+    long-to-int p3, p2
+
+    invoke-interface {p1, p3, p4}, Lcom/yy/hiyo/user/interest/callback/c;->onError(ILjava/lang/String;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method

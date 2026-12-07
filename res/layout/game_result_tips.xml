@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/game_result_tips_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/result_tips_icon" android:layout_width="55.0dp" android:layout_height="60.0dp" android:layout_marginLeft="5.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="#fefefe" android:layout_gravity="center_vertical" android:id="@id/result_tips_msg" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="72.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

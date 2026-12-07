@@ -1,0 +1,100 @@
+.class Lcom/yy/appbase/ui/widget/banner/Banner$d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnTouchListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yy/appbase/ui/widget/banner/Banner;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "d"
+.end annotation
+
+
+# instance fields
+.field private final a:Ljava/lang/ref/WeakReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ref/WeakReference<",
+            "Lcom/yy/appbase/ui/widget/banner/Banner;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/yy/appbase/ui/widget/banner/Banner;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, Lcom/yy/appbase/ui/widget/banner/Banner$d;->a:Ljava/lang/ref/WeakReference;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
+    .locals 3
+
+    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/yy/appbase/ui/widget/banner/Banner$d;->a:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/yy/appbase/ui/widget/banner/Banner;
+
+    instance-of v2, v0, Ljava/lang/Integer;
+
+    if-eqz v2, :cond_0
+
+    if-eqz v1, :cond_0
+
+    check-cast v0, Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Lcom/yy/appbase/ui/widget/banner/Banner;->qd(I)I
+
+    move-result v0
+
+    invoke-static {v1}, Lcom/yy/appbase/ui/widget/banner/Banner;->uc(Lcom/yy/appbase/ui/widget/banner/Banner;)Lcom/yy/appbase/ui/widget/banner/b;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    invoke-static {v1}, Lcom/yy/appbase/ui/widget/banner/Banner;->uc(Lcom/yy/appbase/ui/widget/banner/Banner;)Lcom/yy/appbase/ui/widget/banner/b;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0, p1, p2}, Lcom/yy/appbase/ui/widget/banner/b;->h(ILandroid/view/View;Landroid/view/MotionEvent;)Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method

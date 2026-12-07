@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:maxLevel="1">
+        <shape>
+            <solid android:color="#6ad046" />
+            <corners android:radius="24.0dp" />
+        </shape>
+    </item>
+    <item android:maxLevel="2">
+        <shape>
+            <solid android:color="#fa4e6b" />
+            <corners android:radius="24.0dp" />
+        </shape>
+    </item>
+    <item android:maxLevel="3">
+        <shape>
+            <solid android:color="#b3cecece" />
+            <corners android:radius="24.0dp" />
+        </shape>
+    </item>
+</level-list>

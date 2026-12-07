@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end" android:layout_width="90.0dp" android:layout_height="90.0dp" android:layout_marginTop="@dimen/dist_16dp" android:src="@drawable/finger_guide_swipe" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textColor="#0b0505" android:layout_gravity="end" android:id="@id/content" android:background="@drawable/shape_ffffff_8dp" android:paddingTop="@dimen/dist_10dp" android:paddingBottom="@dimen/dist_10dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/drawer_swipe_tips" android:paddingStart="@dimen/dist_16dp" android:paddingEnd="@dimen/dist_16dp" android:layout_marginEnd="75.0dp" />
+    </FrameLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

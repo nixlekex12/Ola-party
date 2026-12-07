@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="43.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYView android:background="#272735" android:layout_width="match_parent" android:layout_height="43.0dp" android:layout_marginTop="@dimen/dist_4dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:background="@drawable/bg_inner_pk_gift_panel" android:layout_width="match_parent" android:layout_height="43.0dp" android:layout_marginTop="@dimen/dist_4dp" android:rotationY="@integer/locale_rotate_icon" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="43.0dp" android:src="@drawable/icon_gift_receiver_panel_pk" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_receiver_header_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginStart="@dimen/dist_7dp" android:layout_alignParentStart="true" app:from_source="layout_inner_pk_gift_receiver_header_left" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_receiver_header_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_10dp" android:layout_marginEnd="@dimen/dist_7dp" android:layout_alignParentEnd="true" app:from_source="layout_inner_pk_gift_receiver_header_right" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_horizontal" android:id="@id/rv_detail_error" android:layout_width="200.0dp" android:layout_height="160.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#cccccc" android:layout_gravity="center_horizontal" android:id="@id/tv_detail_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_reply_null" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

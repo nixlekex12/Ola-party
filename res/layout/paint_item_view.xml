@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:padding="@dimen/dist_10dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/paintIcon" android:visibility="visible" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_40" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.imageloader.view.RecycleImageView android:id="@id/paintIconSelect" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/bg_palette_selected" app:layout_constraintBottom_toBottomOf="@id/paintIcon" app:layout_constraintEnd_toEndOf="@id/paintIcon" app:layout_constraintStart_toStartOf="@id/paintIcon" app:layout_constraintTop_toTopOf="@id/paintIcon" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

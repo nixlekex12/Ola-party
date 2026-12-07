@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="26.0dp" android:layout_height="26.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center" android:id="@id/genderIv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="end|bottom" android:id="@id/statusIv" android:layout_width="10.0dp" android:layout_height="10.0dp" />
+</merge>

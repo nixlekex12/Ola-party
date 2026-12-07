@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_0b0505" android:gravity="center" android:id="@id/hasAllPermissionHasFriendTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_13dp" android:text="@string/title_find_friend_share_channel" android:includeFontPadding="false" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_16sp" android:textStyle="bold" android:textColor="@color/color_0b0505" android:gravity="center" android:id="@id/hasAllPermissionNoFriendTv" android:paddingTop="@dimen/dist_30dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tips_find_friend_has_all_permission_no_friends" android:includeFontPadding="false" android:lineSpacingExtra="@dimen/dist_4dp" android:paddingStart="@dimen/dist_40dp" android:paddingEnd="@dimen/dist_40dp" />
+    <HorizontalScrollView android:layout_gravity="center" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_20dp" android:layout_marginBottom="@dimen/dist_20dp">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/share_channel_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/dist_20dp" android:paddingEnd="@dimen/dist_20dp" />
+    </HorizontalScrollView>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

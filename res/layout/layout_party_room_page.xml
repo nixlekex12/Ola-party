@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:paddingTop="10.0dp" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" app:elevation="0.0dp">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+            <com.yy.hiyo.channel.component.channelactivity.view.activity.ActModuleView android:id="@id/actView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/partyTitle" android:layout_width="match_parent" android:layout_height="42.0dp">
+            <com.yy.base.memoryrecycle.views.YYImageView android:background="@drawable/icon_general_party_room" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textStyle="bold" android:textColor="#0b0505" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tips_general_party_room_title" android:layout_marginStart="@dimen/dist_5dp" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.hiyo.channel.plugins.general.party.panel.room.EmptyPartyView android:id="@id/emptyLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/partyTitle" />
+        <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/partyTitle">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/partyListRv" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_party_room_panel" />
+        </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center|bottom" android:id="@id/createLayout" android:background="@drawable/bg_general_create_party_mask" android:visibility="gone" android:layout_width="match_parent" android:layout_height="80.0dp">
+        <com.yy.hiyo.channel.plugins.general.party.panel.room.CreatePartyBtn android:layout_gravity="center" android:id="@id/createBtn" android:layout_width="wrap_content" android:layout_height="42.0dp" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:background="@drawable/bg_voicecall" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/spreadLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.yy.hiyo.channel.plugins.general.seat.VoiceSeatView android:layout_gravity="center" android:id="@id/voice_seat_view" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="#999999" android:ellipsize="end" android:gravity="center" android:id="@id/spreadJoinTv" android:paddingTop="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="56.0dp" android:text="@string/btn_voicecall_spread_join" android:maxLines="1" android:includeFontPadding="false" android:drawableTop="@drawable/ico_voicecall_spread_join" android:drawablePadding="3.0dp" android:layout_marginStart="14.0dp" />
+            <com.yy.base.memoryrecycle.views.YYView android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:id="@id/foldBtn" android:background="@drawable/bg_voicecall_fold_btn" android:layout_width="20.0dp" android:layout_height="65.0dp" android:rotationY="@integer/locale_rotate_icon" android:layout_marginStart="12.0dp">
+                <com.yy.base.imageloader.view.RecycleImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ico_voicecall_more" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        <com.yy.hiyo.channel.plugins.general.seat.InterceptLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/foldLayout" android:layout_width="wrap_content" android:layout_height="65.0dp">
+            <com.yy.base.memoryrecycle.views.YYRecyclerView android:layout_gravity="center_horizontal" android:id="@id/foldRv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" app:from_source="layout_voice_room_chat_seat" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#11bb44" android:id="@id/foldJoinTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:text="@string/join" android:drawablePadding="5.0dp" android:drawableStart="@drawable/ico_voicecall_fold_join" android:layout_marginStart="25.0dp" android:layout_marginEnd="25.0dp" />
+            <com.yy.base.memoryrecycle.views.YYFrameLayout android:gravity="center" android:id="@id/VoiceOnContainer" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="9.0dp" android:layout_marginRight="15.0dp" />
+        </com.yy.hiyo.channel.plugins.general.seat.InterceptLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

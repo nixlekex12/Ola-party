@@ -1,0 +1,113 @@
+.class public final Lcom/yy/hiyo/teamup/list/player/TeamUpPlayerService$f;
+.super Lcom/yy/base/cache/e$c;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/yy/hiyo/teamup/list/player/TeamUpPlayerService;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/yy/base/cache/e$c<",
+        "Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/yy/base/cache/e$c;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic b(Lcom/yy/base/cache/h;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lcom/yy/hiyo/teamup/list/player/TeamUpPlayerService$f;->d(Lcom/yy/base/cache/h;)Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public c(Lcom/yy/base/cache/h;Lcom/yy/base/cache/i;)V
+    .locals 1
+    .param p1    # Lcom/yy/base/cache/h;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/yy/base/cache/i;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yy/base/cache/h;",
+            "Lcom/yy/base/cache/i<",
+            "Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "cacheKey"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p1, "cacheObject"
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public d(Lcom/yy/base/cache/h;)Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;
+    .locals 3
+    .param p1    # Lcom/yy/base/cache/h;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    const-string v0, "cacheKey"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;
+
+    invoke-direct {v0}, Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;-><init>()V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v1}, Lcom/yy/base/cache/h;->b(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string v1, "cacheKey.keyAt(0)"
+
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v1
+
+    iput-wide v1, v0, Lcom/yy/hiyo/teamup/list/bean/UserStatusBean;->uid:J
+
+    return-object v0
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.component.publicscreen.widge.BaseSelfUserTitleView android:id="@id/butv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:maxWidth="212.0dp" />
+    <include android:layout_width="260.0dp" android:layout_height="93.0dp" android:layout_marginTop="@dimen/basic_pc_msg_margin_top" android:layout_marginEnd="@dimen/basic_pc_msg_margin_start" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/butv_c" layout="@layout/team_up_game_card_common" />
+</com.yy.hiyo.component.publicscreen.theme.themeview.YYThemeConstraintLayout>

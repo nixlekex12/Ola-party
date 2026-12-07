@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/vcgs_failed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/bg_cloud_game_failed" android:layout_width="120.0dp" android:layout_height="120.0dp" android:layout_centerInParent="true">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <View android:background="@drawable/icon_cloud_game_failed" android:layout_width="@dimen/dist_16dp" android:layout_height="@dimen/dist_16dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="#ccffffff" android:ellipsize="end" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/game_loading_fail" android:paddingStart="3.0dp" android:paddingEnd="3.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/vcgs_loading" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <com.yy.weight.image.RoundConerImageView android:id="@id/vcgs_icon" android:layout_width="80.0dp" android:layout_height="80.0dp" app:border_radius="8.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="@color/black_333333" android:gravity="center" android:id="@id/vcgs_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="11.0dp" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textColor="@color/color_333333" android:gravity="center" android:id="@id/vcgs_percent_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" />
+            <com.yy.base.memoryrecycle.views.YYProgressBar android:id="@id/vcgs_percent_progress" android:layout_width="100.0dp" android:layout_height="6.0dp" android:layout_marginTop="4.0dp" android:max="100" android:progress="0" style="@style/cloudGameLoadingProgress" />
+            <com.yy.hiyo.channel.plugins.cloudgame.CloudGameTipsView android:id="@id/vcgs_flipper" android:layout_width="250.0dp" android:layout_height="50.0dp" android:layout_marginTop="10.0dp" android:inAnimation="@anim/slide_in_bottom" android:animateFirstView="false" />
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

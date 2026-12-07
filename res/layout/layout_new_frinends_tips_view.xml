@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:background="@drawable/shape_new_friends" android:layout_width="wrap_content" android:layout_height="25.0dp">
+        <com.yy.weight.image.CircleImageView android:id="@id/img_new_portrait" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginLeft="1.5dp" android:src="@drawable/icon_avatar_default_female" android:scaleType="centerCrop" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/new_friends_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:maxLines="1" android:singleLine="true" android:includeFontPadding="false" />
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/new_friends_arrow_right" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</merge>

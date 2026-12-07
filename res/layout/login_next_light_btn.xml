@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="@dimen/login_phone_next_btn_height" android:layout_marginLeft="@dimen/login_phone_window_leftpadding" android:layout_marginTop="@dimen/login_phone_next_btn_topmargin" android:layout_marginRight="@dimen/login_phone_window_leftpadding" android:layout_marginBottom="@dimen/login_phone_next_btn_bottommargin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.login.base.utils.NextBtn android:textSize="@dimen/login_phone_next_btn_textsize" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/btn" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="left|center" android:id="@id/btn_light" android:background="@drawable/download_finish_light" android:visibility="invisible" android:layout_width="80.0dp" android:layout_height="64.0dp" />
+</merge>

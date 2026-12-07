@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:id="@id/createBtn" android:background="@drawable/bg_ffef16_corner_5" android:layout_width="wrap_content" android:layout_height="45.0dp" android:minWidth="260.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ca_icon_create_pre" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#0b0505" android:gravity="center" android:id="@id/tvCreate" android:layout_width="wrap_content" android:layout_height="45.0dp" android:text="@string/ca_create_btn_text" android:layout_marginStart="3.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

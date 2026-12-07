@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:background="@drawable/bg_white_shadow_cr3" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dp" android:minWidth="110.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/popDeleteLl" android:background="@drawable/selector_white" android:layout_width="match_parent" android:layout_height="40.0dp">
+        <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/icon_im_delete" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_666666" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/im_delete_message" android:layout_weight="1.0" android:layout_marginStart="10.0dp" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

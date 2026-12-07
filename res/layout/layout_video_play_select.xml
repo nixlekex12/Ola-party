@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_17sp" android:textColor="@color/color_1b1b1b" android:layout_gravity="center_horizontal" android:paddingTop="@dimen/dist_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_23dp" android:text="@string/video_not_wifi_play" android:paddingStart="@dimen/game_left_user_left_margin" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp">
+        <CheckBox android:id="@id/checkbox" android:layout_width="@dimen/dist_23dp" android:layout_height="@dimen/dist_23dp" android:button="@drawable/video_play_select" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="@color/color_b3b3b3" android:paddingTop="@dimen/dist_5dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/current_month_notTips" android:paddingStart="@dimen/game_left_user_left_margin" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

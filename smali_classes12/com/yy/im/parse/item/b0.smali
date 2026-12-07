@@ -1,0 +1,266 @@
+.class public Lcom/yy/im/parse/item/b0;
+.super Lcom/yy/im/parse/a;
+.source "SourceFile"
+
+
+# instance fields
+.field private a:Lcom/yy/im/parse/b;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yy/im/parse/b;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/yy/im/parse/a;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/im/parse/item/b0;->a:Lcom/yy/im/parse/b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/yy/hiyo/im/base/o;)Lcom/yy/hiyo/im/base/data/f;
+    .locals 16
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    invoke-static/range {p1 .. p1}, Lcom/yy/hiyo/im/p;->c(Lcom/yy/hiyo/im/base/o;)Landroid/util/Pair;
+
+    move-result-object v0
+
+    iget-object v1, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v1, Lorg/json/JSONObject;
+
+    iget-object v0, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast v0, Lorg/json/JSONObject;
+
+    invoke-static {}, Lcom/yy/hiyo/im/base/data/f;->F()Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    if-eqz v1, :cond_1
+
+    const-string v4, "share"
+
+    invoke-virtual {v1, v4}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_1
+
+    const-string v4, "url"
+
+    invoke-virtual {v1, v4}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "id"
+
+    invoke-virtual {v1, v5}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "type"
+
+    invoke-virtual {v1, v6}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    const-string v7, "jump_url"
+
+    invoke-virtual {v1, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    const-string v8, "title"
+
+    invoke-virtual {v1, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const-string v9, "subtitle"
+
+    invoke-virtual {v1, v9}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    const-string v10, "content"
+
+    invoke-virtual {v1, v10}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    const-string v11, "smallUrl"
+
+    invoke-virtual {v1, v11}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const-string v12, "source"
+
+    invoke-virtual {v1, v12, v3}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;I)I
+
+    move-result v12
+
+    const-string v13, "is_circle"
+
+    invoke-virtual {v1, v13}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
+
+    move-result v13
+
+    const-string v14, "plugin_id"
+
+    const-string v15, ""
+
+    invoke-virtual {v1, v14, v15}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v14
+
+    const-string v15, "is_multi_video"
+
+    invoke-virtual {v1, v15}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
+
+    move-result v1
+
+    const/16 v15, 0x40
+
+    if-eqz v1, :cond_0
+
+    const/4 v13, 0x0
+
+    :cond_0
+    invoke-virtual {v2, v10}, Lcom/yy/hiyo/im/base/data/f;->k(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v5}, Lcom/yy/hiyo/im/base/data/f;->r(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v4}, Lcom/yy/hiyo/im/base/data/f;->s(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v7}, Lcom/yy/hiyo/im/base/data/f;->y(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v8}, Lcom/yy/hiyo/im/base/data/f;->f0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v9}, Lcom/yy/hiyo/im/base/data/f;->g0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v6}, Lcom/yy/hiyo/im/base/data/f;->h0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v14}, Lcom/yy/hiyo/im/base/data/f;->i0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v11}, Lcom/yy/hiyo/im/base/data/f;->n0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v13}, Lcom/yy/hiyo/im/base/data/f;->w(Z)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v12}, Lcom/yy/hiyo/im/base/data/f;->q(I)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual/range {p1 .. p1}, Lcom/yy/hiyo/im/base/o;->l()J
+
+    move-result-wide v4
+
+    invoke-virtual {v1, v4, v5}, Lcom/yy/hiyo/im/base/data/f;->j(J)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual/range {p1 .. p1}, Lcom/yy/hiyo/im/base/o;->l()J
+
+    move-result-wide v4
+
+    invoke-virtual {v1, v4, v5}, Lcom/yy/hiyo/im/base/data/f;->z0(J)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v3}, Lcom/yy/hiyo/im/base/data/f;->y0(Z)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual/range {p1 .. p1}, Lcom/yy/hiyo/im/base/o;->m()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lcom/yy/base/utils/p1;->P(Ljava/lang/String;)J
+
+    move-result-wide v4
+
+    invoke-virtual {v1, v4, v5}, Lcom/yy/hiyo/im/base/data/f;->D(J)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual/range {p1 .. p1}, Lcom/yy/hiyo/im/base/o;->n()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Lcom/yy/hiyo/im/base/data/f;->B0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v1, v4}, Lcom/yy/hiyo/im/base/data/f;->l(I)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual/range {p1 .. p1}, Lcom/yy/hiyo/im/base/o;->b()J
+
+    move-result-wide v4
+
+    invoke-virtual {v1, v4, v5}, Lcom/yy/hiyo/im/base/data/f;->K0(J)Lcom/yy/hiyo/im/base/data/f;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v15}, Lcom/yy/hiyo/im/base/data/f;->E(I)Lcom/yy/hiyo/im/base/data/f;
+
+    :cond_1
+    if-eqz v0, :cond_2
+
+    const-string v1, "set_id"
+
+    invoke-virtual {v0, v1}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {v0, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lcom/yy/hiyo/im/base/data/f;->C0(Ljava/lang/String;)Lcom/yy/hiyo/im/base/data/f;
+
+    :cond_2
+    move-object/from16 v0, p0
+
+    iget-object v1, v0, Lcom/yy/im/parse/item/b0;->a:Lcom/yy/im/parse/b;
+
+    const-string v4, "1017"
+
+    move-object/from16 v5, p1
+
+    invoke-interface {v1, v5, v4, v3}, Lcom/yy/im/parse/b;->a(Lcom/yy/hiyo/im/base/o;Ljava/lang/String;Z)V
+
+    return-object v2
+.end method

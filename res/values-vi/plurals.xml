@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="friend_number">
+        <item quantity="zero">Bạn bè %d</item>
+        <item quantity="one">Bạn bè %d</item>
+        <item quantity="other">Bạn bè %d</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="other">%d tệp</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="single_game_surpassed_friend">
+        <item quantity="zero">Bạn vừa vượt qua &lt;font color=#ffd800>%d&lt;/font> bạn bè</item>
+        <item quantity="one">Bạn vừa vượt qua &lt;font color=#ffd800>%d&lt;/font> bạn bè</item>
+        <item quantity="other">Bạn vừa vượt qua &lt;font color=#ffd800>%d&lt;/font> bạn bè</item>
+    </plurals>
+    <plurals name="single_game_surpassed_player">
+        <item quantity="zero">Bạn vừa vượt qua &lt;font color=#ffd800>%d&lt;/font> người chơi</item>
+        <item quantity="one">Bạn vừa vượt qua &lt;font color=#ffd800>%d&lt;/font> người chơi</item>
+        <item quantity="other">Bạn vừa vượt qua &lt;font color=#ffd800>%d&lt;/font> người chơi</item>
+    </plurals>
+    <plurals name="x_day_unit_plus">
+        <item quantity="zero">%1$d ngày</item>
+        <item quantity="one">%1$d ngày</item>
+        <item quantity="other">%1$d ngày</item>
+    </plurals>
+    <plurals name="x_hour_unit_plus">
+        <item quantity="zero">%1$d giờ</item>
+        <item quantity="one">%1$d giờ</item>
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="x_min_unit_plus">
+        <item quantity="zero">%1$d phút</item>
+        <item quantity="one">%1$d phút</item>
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="x_month_unit_plus">
+        <item quantity="zero">%1$d tháng</item>
+        <item quantity="one">%1$d tháng</item>
+        <item quantity="other">%1$d tháng</item>
+    </plurals>
+    <plurals name="x_second_unit_plus">
+        <item quantity="zero">%1$d giây</item>
+        <item quantity="one">%1$d giây</item>
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+</resources>

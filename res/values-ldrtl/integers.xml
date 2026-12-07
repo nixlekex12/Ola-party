@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="constraintCircleAngleEnd">270</integer>
+    <integer name="image_direction_locale">180</integer>
+    <integer name="locale_rotate_icon">180</integer>
+    <integer name="locale_rotate_icon_negative">-180</integer>
+</resources>

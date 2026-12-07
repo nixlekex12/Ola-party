@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_10" android:layout_marginEnd="@dimen/dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="center_vertical" android:id="@id/selectIcon" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" android:src="@drawable/dress_mall_icon_shopping_cart_uncheck" />
+    <com.duowan.hiyo.dress.innner.business.coupons.widget.DressCouponCardView android:id="@id/cardView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_10" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.bar.SimpleTitleBar android:id="@id/musicMasterTitleBar" android:layout_width="match_parent" android:layout_height="50.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYView android:id="@id/musicMasterDivider" android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="1.0px" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/musicMasterTitleBar" />
+    <com.yy.hiyo.bbs.bussiness.common.CommonPostListView android:id="@id/musicMasterList" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/musicMasterDivider" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

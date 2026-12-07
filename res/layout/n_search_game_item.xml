@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="match_parent" android:layout_height="78.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/nsgi_logo" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dist_15dp" android:layout_alignParentStart="true" app:borderRadius="5.0dp" />
+    <com.yy.hiyo.game.base.widget.GameDownloadingView android:id="@id/nsgi_download" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_alignTop="@id/nsgi_logo" android:layout_alignBottom="@id/nsgi_logo" android:layout_alignStart="@id/nsgi_logo" android:layout_alignEnd="@id/nsgi_logo" />
+    <View android:background="@drawable/icon_search_game_more" android:layout_width="@dimen/dist_15dp" android:layout_height="@dimen/dist_15dp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/dist_12dp" android:layout_alignParentEnd="true" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="37.0dp" android:layout_toEndOf="@id/nsgi_logo">
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_16sp" android:ellipsize="end" android:id="@id/nsgi_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_12sp" android:textColor="#999999" android:ellipsize="end" android:id="@id/nsgi_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dist_5dp" android:maxLines="1" android:lines="1" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    <View android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" android:layout_marginStart="73.0dp" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

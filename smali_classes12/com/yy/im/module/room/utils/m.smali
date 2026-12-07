@@ -1,0 +1,38 @@
+.class public final synthetic Lcom/yy/im/module/room/utils/m;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lme/drakeet/multitype/a;
+
+
+# instance fields
+.field public final synthetic a:Lcom/yy/im/chatim/OfficialContext;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/yy/im/chatim/OfficialContext;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yy/im/module/room/utils/m;->a:Lcom/yy/im/chatim/OfficialContext;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(ILjava/lang/Object;)Ljava/lang/Class;
+    .locals 1
+
+    iget-object v0, p0, Lcom/yy/im/module/room/utils/m;->a:Lcom/yy/im/chatim/OfficialContext;
+
+    check-cast p2, Lcom/yy/im/model/a;
+
+    invoke-static {v0, p1, p2}, Lcom/yy/im/module/room/utils/n;->a(Lcom/yy/im/chatim/OfficialContext;ILcom/yy/im/model/a;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_first_seat_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:id="@id/fl_style_common" android:layout_width="66.0dp" android:layout_height="wrap_content">
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="start" android:id="@id/rv_count_left" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="6.0dp" android:rotationY="@integer/locale_rotate_icon" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="end" android:id="@id/rv_count_right" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="6.0dp" android:rotationY="@integer/locale_rotate_icon" />
+        <com.yy.hiyo.tools.revenue.calculator.ui.ShimmerLayout android:layout_gravity="center_horizontal" android:id="@id/rl_first_light" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_first_seat_count" android:paddingTop="2.0dp" android:layout_width="wrap_content" android:layout_height="16.0dp" android:adjustViewBounds="true">
+                <com.yy.base.imageloader.view.RecycleImageView android:background="@drawable/first_charmvalue_icon" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="4.0dp" android:layout_marginStart="4.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/seat_first_number_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="6.0dp" android:maxLines="1" android:layout_marginStart="2.0dp" android:layout_marginEnd="6.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.hiyo.tools.revenue.calculator.ui.ShimmerLayout>
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_gravity="center_horizontal" android:id="@id/fl_style_special" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp">
+        <com.yy.hiyo.tools.revenue.calculator.ui.ShimmerLayout android:id="@id/rl_calculator_speacial" android:layout_width="60.0dp" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginStart="5.0dp">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="horizontal" android:id="@id/ll_first_seat_count_special" android:background="@drawable/calculator_special_bg" android:layout_width="match_parent" android:layout_height="16.0dp" android:adjustViewBounds="true">
+                <com.yy.base.imageloader.view.RecycleImageView android:layout_gravity="center_vertical" android:background="@drawable/first_charmvalue_icon" android:layout_width="10.0dp" android:layout_height="10.0dp" android:layout_marginLeft="12.0dp" android:layout_marginStart="12.0dp" />
+                <com.yy.base.memoryrecycle.views.YYTextView android:textSize="9.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/seat_first_number_view_special" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:maxLines="1" android:layout_marginStart="1.0dp" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.yy.hiyo.tools.revenue.calculator.ui.ShimmerLayout>
+        <com.yy.base.imageloader.view.RecycleImageView android:id="@id/rv_special" android:background="@drawable/calculator_special" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.yy.base.memoryrecycle.views.YYFrameLayout>
+    <com.yy.base.memoryrecycle.views.YYView android:layout_gravity="center_horizontal" android:id="@id/view_first_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="6.0dp" android:layout_marginRight="8.0dp" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

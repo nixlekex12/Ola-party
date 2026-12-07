@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:layout_width="match_parent" android:layout_height="54.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="@color/grey_999999" android:gravity="center" android:id="@id/tv_tips" android:background="@color/common_window_grey_bg" android:layout_width="match_parent" android:layout_height="54.0dp" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

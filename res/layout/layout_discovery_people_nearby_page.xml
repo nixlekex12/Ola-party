@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/lyRefresh" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMore="false">
+        <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/peopleRecycleView" android:layout_width="match_parent" android:layout_height="match_parent" app:from_source="layout_discovery_people_page" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <com.yy.hiyo.bbs.bussiness.discovery.DiscoverNearByAuthView android:id="@id/ldpnp_auth" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/white_corner_bg" android:layout_width="310.0dp" android:layout_height="370.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="18.0sp" android:textColor="@color/black_0b05" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="23.0dp" android:text="@string/hago_friends" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_close" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginRight="1.0dp" android:src="@drawable/ico_pop_close" android:layout_alignParentRight="true" />
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv_friends" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="15.0dp" android:layout_below="@id/tv_title" app:from_source="invite_pop_view" />
+    <com.yy.base.memoryrecycle.views.YYLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="49.0dp" android:layout_below="@id/tv_title" android:layout_centerHorizontal="true">
+        <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_friend_pop_empty" />
+        <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="@color/common_color_9" android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/no_friends" />
+    </com.yy.base.memoryrecycle.views.YYLinearLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

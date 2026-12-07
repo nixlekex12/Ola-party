@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_finger" android:layout_width="81.0dp" android:layout_height="80.0dp" android:src="@drawable/icon_party_item_front_guide_finger" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_new_operate_down" android:layout_marginStart="5.0dp" app:layout_constraintBottom_toTopOf="@id/iv_finger" app:layout_constraintStart_toStartOf="@id/iv_finger" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="14.0sp" android:textColor="#0b0505" android:id="@id/tv_text" android:background="@drawable/shape_white_8dp" android:paddingTop="@dimen/dist_9dp" android:paddingBottom="@dimen/dist_9dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="260.0dp" android:text="@string/tip_guide_party_item_front" android:paddingStart="@dimen/dist_15dp" android:paddingEnd="@dimen/dist_15dp" app:layout_constraintBottom_toTopOf="@id/iv_arrow" app:layout_constraintStart_toStartOf="parent" />
+</com.yy.base.memoryrecycle.views.YYConstraintLayout>

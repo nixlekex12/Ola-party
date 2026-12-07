@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <color android:color="@color/color_ffb717" />
+    </item>
+    <item android:id="@android:id/secondaryProgress">
+        <scale android:scaleHeight="100%" android:scaleGravity="bottom">
+            <color android:color="#252530" />
+        </scale>
+    </item>
+    <item android:id="@android:id/progress">
+        <scale android:scaleHeight="100%" android:scaleGravity="bottom">
+            <color android:color="#252530" />
+        </scale>
+    </item>
+</layer-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/game_new_tag_anim_stub" android:layout="@layout/game_card_svga" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_alignTop="@id/iv_bg_base" android:layout_alignRight="@id/iv_bg_base" android:layout_alignEnd="@id/iv_bg_base" />
+    <com.yy.hiyo.game.base.widget.GameTagView android:textSize="13.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/mode_tag" android:paddingLeft="4.0dp" android:paddingTop="2.0dp" android:paddingRight="6.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_alignTop="@id/iv_bg_base" android:layout_alignRight="@id/iv_bg_base" android:paddingStart="4.0dp" android:paddingEnd="6.0dp" android:layout_alignEnd="@id/iv_bg_base" />
+    <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/svga_guide" android:layout_width="120.0dp" android:layout_height="120.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</merge>

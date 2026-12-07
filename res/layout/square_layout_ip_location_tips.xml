@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:paddingBottom="@dimen/dist_1dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:id="@id/slilt_layout" android:paddingBottom="@dimen/dist_5dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@drawable/bg_ip_location_vh" android:layout_width="match_parent" android:layout_height="43.0dp" android:layout_marginStart="@dimen/dist_15dp" android:layout_marginEnd="@dimen/dist_15dp">
+            <View android:background="@drawable/bg_ip_location_vh_head" android:layout_width="46.0dp" android:layout_height="match_parent" />
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/slilt_icon" android:background="@drawable/icon_ip_location_tips" android:layout_width="@dimen/dist_20dp" android:layout_height="@dimen/dist_20dp" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_alignParentStart="true" />
+            <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/slilt_arrow" android:background="@drawable/icon_ip_location_arrow" android:layout_width="@dimen/dist_6dp" android:layout_height="@dimen/dist_9dp" android:layout_centerVertical="true" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/color_FFC102" android:id="@id/slilt_right_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="2.0dp" android:layout_toStartOf="@id/slilt_arrow" />
+            <ProgressBar android:id="@id/slilt_loading" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_centerVertical="true" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" style="@style/follow_loading_style" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="12.0sp" android:textColor="@color/color_999999" android:id="@id/slilt_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="7.0dp" android:layout_marginEnd="5.0dp" android:layout_toStartOf="@id/slilt_right_text" android:layout_toEndOf="@id/slilt_icon" />
+        </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

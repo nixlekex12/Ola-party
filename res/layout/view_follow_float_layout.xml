@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYConstraintLayout android:layout_gravity="end|bottom" android:id="@id/followLayout" android:background="@drawable/follow_float_view_bg" android:layout_width="wrap_content" android:layout_height="72.0dp" android:layout_marginBottom="@dimen/dist_15dp">
+        <com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dist_35dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.yy.base.imageloader.view.RecycleImageView android:id="@id/float_follow_light" android:background="@drawable/shockwave" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </com.yy.base.memoryrecycle.views.YYFrameLayout>
+        <com.yy.weight.image.RoundImageView android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/avatar_bg" android:scaleType="centerCrop" android:layout_marginStart="@dimen/dist_19dp" app:borderRadius="100.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yy.weight.RoundFrameLayout android:id="@id/roundLayout" android:layout_width="@dimen/dist_30dp" android:layout_height="@dimen/dist_30dp" android:layout_marginStart="@dimen/dist_20dp" app:RoundFrameLayout_radius="@dimen/dist_15dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <com.yy.hiyo.channel.module.recommend.v3.ui.follow.FollowImageSwitchView android:id="@id/imageSwitchView" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.yy.weight.RoundFrameLayout>
+        <com.yy.base.memoryrecycle.views.YYView android:id="@id/redPointView" android:visibility="gone" android:layout_width="@dimen/dist_10dp" android:layout_height="@dimen/dist_10dp" app:layout_constraintEnd_toEndOf="@id/roundLayout" app:layout_constraintTop_toTopOf="@id/roundLayout" />
+        <com.yy.base.imageloader.view.RecycleImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/avatar_mask" app:layout_constraintStart_toStartOf="@id/roundLayout" app:layout_constraintTop_toTopOf="@id/roundLayout" />
+        <com.yy.framework.core.ui.svga.YYSvgaImageView android:id="@id/avatar_live_svga" android:layout_width="@dimen/dist_15dp" android:layout_height="@dimen/dist_15dp" android:src="@drawable/avatar_live_icon" app:layout_constraintBottom_toBottomOf="@id/roundLayout" app:layout_constraintEnd_toEndOf="@id/roundLayout" app:layout_constraintStart_toStartOf="@id/roundLayout" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/dist_15dp" android:layout_marginStart="@dimen/dist_11dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/roundLayout" app:layout_constraintTop_toTopOf="parent">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_14sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/followTitle" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_11sp" android:textColor="@color/white" android:id="@id/followDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="in the party " />
+        </LinearLayout>
+    </com.yy.base.memoryrecycle.views.YYConstraintLayout>
+    <FrameLayout android:layout_gravity="end|bottom" android:id="@id/layout_history_entrance" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="72.0dp" android:layout_marginBottom="@dimen/dist_15dp">
+        <View android:layout_gravity="start|center" android:background="@drawable/shape_follow_float_white" android:layout_width="wrap_content" android:layout_height="42.0dp" />
+        <com.yy.weight.image.RoundImageView android:layout_gravity="start|center" android:clickable="false" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/home_icon_room_history" android:scaleType="centerCrop" android:layout_marginStart="@dimen/dist_5dp" app:borderRadius="100.0dp" />
+    </FrameLayout>
+</merge>

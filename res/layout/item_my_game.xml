@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:layout_width="73.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.weight.image.RoundImageView android:id="@id/icon_card_bg" android:layout_width="73.0dp" android:layout_height="73.0dp" app:borderRadius="6.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_coin" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="20.0dp" android:src="@drawable/icon_gold_coin_bottom_right" android:scaleType="centerCrop" android:layout_alignBottom="@id/icon_card_bg" android:layout_alignEnd="@id/icon_card_bg" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/iv_favourite" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/icon_my_game_favourite" android:layout_alignTop="@id/icon_card_bg" android:layout_alignStart="@id/icon_card_bg" />
+    <com.yy.weight.YYPlaceHolderView android:id="@id/game_download_view_holder" android:layout_width="73.0dp" android:layout_height="73.0dp" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="10.0sp" android:textColor="@color/color_999999" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:maxWidth="73.0dp" android:maxLines="1" android:includeFontPadding="false" android:layout_below="@id/icon_card_bg" />
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

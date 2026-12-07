@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle" android:useLevel="true">
+            <corners android:bottomLeftRadius="@dimen/ktv3d_popularity_progress_width_half" android:bottomRightRadius="@dimen/ktv3d_popularity_progress_width_half" />
+            <size android:height="@dimen/ktv3d_popularity_progress_width" android:width="@dimen/ktv3d_popularity_progress_width" />
+            <solid android:color="@color/transparent" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <scale android:scaleHeight="100%" android:scaleGravity="bottom">
+            <shape android:shape="rectangle" android:useLevel="false">
+                <corners android:bottomLeftRadius="@dimen/ktv3d_popularity_progress_width_half" android:bottomRightRadius="@dimen/ktv3d_popularity_progress_width_half" />
+                <gradient android:startColor="#ffe300" android:endColor="#ff00e5" android:angle="90.0" />
+                <size android:height="@dimen/ktv3d_popularity_progress_width" android:width="@dimen/ktv3d_popularity_progress_width" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

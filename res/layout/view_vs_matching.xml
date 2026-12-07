@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="35.0dp" android:layout_height="35.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="1.5dp" android:src="@drawable/icon_room_vs_matching_bottom_bg" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:id="@id/matching_progress_center_iv" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/icon_room_vs_matching_center" />
+    <com.yy.weight.CircleProgressView android:layout_gravity="center" android:id="@id/matching_progress_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:progress="50" app:progressNormalColor="@color/color_00ffffff" app:progressNormalSize="2.0dp" app:progressRadius="15.5dp" app:progressReachColor="@color/color_ffc102" app:progressReachSize="2.0dp" app:progressTextVisible="false" />
+</merge>

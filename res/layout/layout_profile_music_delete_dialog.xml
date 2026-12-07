@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textColor="@color/color_999999" android:gravity="center_vertical" android:id="@id/tvName" android:paddingLeft="@dimen/dist_15dp" android:paddingRight="@dimen/dist_15dp" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.yy.base.memoryrecycle.views.YYView android:background="@color/color_eeeeee" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:textSize="@dimen/size_15sp" android:textColor="@color/color_e02020" android:gravity="center_vertical" android:id="@id/tvDelete" android:paddingLeft="@dimen/dist_15dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/profile_delete_music" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

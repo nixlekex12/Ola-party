@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="#f3f4f7" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp" app:elevation="0.0dp">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsingToolbar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+            <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.yy.weight.YYPlaceHolderView android:id="@id/channel_drawer_top_place_holder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.yy.weight.YYPlaceHolderView android:id="@id/channel_info_layer_place_holder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <com.yy.weight.YYPlaceHolderView android:id="@id/teamup_game_place_holder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Space android:layout_width="match_parent" android:layout_height="@dimen/dist_10dp" />
+                <com.yy.hiyo.channel.component.channelactivity.view.activity.ActModuleView android:id="@id/actModuleView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </com.yy.base.memoryrecycle.views.YYLinearLayout>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:id="@id/listContentLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <ViewStub android:id="@id/channelPartyListPlaceholder" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <View android:id="@id/callBackView" android:layout_width="match_parent" android:layout_height="0.0dp" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

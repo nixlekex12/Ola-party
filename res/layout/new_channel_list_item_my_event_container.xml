@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.hiyo.newchannellist.v5.listui.eventtab.holder.EventBannerWrapper android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center_vertical" android:id="@id/title" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/new_channel_list_title_my_event" app:drawableEndCompat="@drawable/icon_arrow_right" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="90.0dp" android:nestedScrollingEnabled="false" />
+    <com.yy.hiyo.newchannellist.v5.listui.eventtab.views.EventIndicator android:layout_gravity="center_horizontal" android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="4.0dp" android:layout_marginTop="6.0dp" />
+</com.yy.hiyo.newchannellist.v5.listui.eventtab.holder.EventBannerWrapper>

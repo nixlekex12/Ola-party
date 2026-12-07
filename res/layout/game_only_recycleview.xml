@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.base.memoryrecycle.views.YYRecyclerView android:id="@id/rv" android:background="@color/color_272735" android:layout_width="match_parent" android:layout_height="140.0dp" app:from_source="game_only_recycleview" />
+    <include android:id="@id/layoutError" layout="@layout/layout_network_error" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>

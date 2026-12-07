@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYRelativeLayout android:orientation="vertical" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.im.ui.widget.ImTimeTextView android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+    <com.yy.base.memoryrecycle.views.YYRelativeLayout android:paddingLeft="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_time" android:layout_alignWithParentIfMissing="true">
+        <com.yy.appbase.ui.widget.headframe.HeadFrameImageView android:id="@id/iv_user_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" app:circleimageview_layout_width_height="20.0dp" app:is_max_size="false" />
+        <com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:id="@id/content" android:paddingLeft="12.0dp" android:paddingTop="6.0dp" android:paddingRight="12.0dp" android:paddingBottom="6.0dp" android:layout_width="254.0dp" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_toRightOf="@id/iv_user_avatar" android:layout_marginStart="7.0dp" android:layout_toEndOf="@id/iv_user_avatar">
+            <com.yy.base.memoryrecycle.views.YYTextView android:textSize="15.0sp" android:textColor="#0b0505" android:id="@id/tv_txt_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_alignBaseline="@id/iv_user_avatar" android:layout_alignTop="@id/iv_user_avatar" />
+            <com.yy.base.memoryrecycle.views.YYRelativeLayout android:background="@color/color_white" android:layout_width="210.0dp" android:layout_height="75.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="12.0dp" android:layout_below="@id/tv_txt_msg" android:layout_alignLeft="@id/tv_txt_msg" android:layout_alignWithParentIfMissing="true">
+                <com.yy.base.imageloader.view.RecycleImageView android:id="@id/iv_icon" android:layout_width="204.0dp" android:layout_height="69.0dp" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+            </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+        </com.yy.base.memoryrecycle.views.YYLinearLayout>
+    </com.yy.base.memoryrecycle.views.YYRelativeLayout>
+</com.yy.base.memoryrecycle.views.YYRelativeLayout>

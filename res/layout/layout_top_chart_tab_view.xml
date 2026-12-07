@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.appbase.ui.widget.tablayout.SlidingTabLayout android:id="@id/topChartSlidingTabs" android:background="@color/white" android:layout_width="match_parent" android:layout_height="42.0dp" android:elevation="1.0dp" app:tl_indicator_color="@color/color_ffc102" app:tl_indicator_height="3.0dp" app:tl_indicator_width="30.0dp" app:tl_tab_padding="15.0dp" app:tl_textBold="SELECT" app:tl_textSelectColor="@color/color_ffc102" app:tl_textSelectSize="14.0sp" app:tl_textUnselectColor="#999999" app:tl_textUnselectSize="12.0sp" app:tl_textsize="14.0sp" />
+    <com.yy.weight.viewpager.YYViewPager android:id="@id/topChartViewPager" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    <com.yy.base.memoryrecycle.views.YYTextView android:layout_width="match_parent" android:layout_height="42.0dp" android:text="12345" />
+</merge>

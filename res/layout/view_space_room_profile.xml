@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYLinearLayout android:orientation="vertical" android:background="@drawable/bg_space_room_profile" android:layout_width="match_parent" android:layout_height="550.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yy.hiyo.channel.component.spaceroomprofile.SpaceRoomProfileIndicator android:id="@id/vsrp_indicator" android:layout_width="match_parent" android:layout_height="45.0dp" />
+    <com.yy.weight.viewpager.YYViewPager android:id="@id/vsrp_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.yy.base.memoryrecycle.views.YYLinearLayout>

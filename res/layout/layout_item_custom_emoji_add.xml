@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yy.base.memoryrecycle.views.YYFrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yy.base.memoryrecycle.views.YYView android:background="@drawable/shape_3dp_rectangle_f3f3f3" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="15.0dp" android:layout_marginBottom="15.0dp" android:layout_marginStart="15.0dp" />
+    <com.yy.base.memoryrecycle.views.YYImageView android:layout_gravity="right|top" android:id="@id/mEditAdd" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/emjio_setting_icon" />
+</com.yy.base.memoryrecycle.views.YYFrameLayout>
